@@ -70,7 +70,7 @@ En la parte inferior de la pantalla se encuentra el panel y a la izquierda el **
 
 Navegue por ellos y descubra todas las aplicaciones disponibles.
 
-# Navegación de carpetas #
+# <a name="Navegacion"/>Navegación de carpetas #
 {{ :desktops:lxde-gecos-archivos2.png?280|}}
 Con el gestor de archivos **PCManFM** podrá **navegar sus carpetas** y hacer operaciones con sus ficheros. Su directorio personal se encuentra en la ruta ''/home/nombredeusuario'' (siendo ''nombredeusuario'' el nombre que escogió durante la instalación). Dentro de este directorio, que se mostrará al abrir el gestor de archivos, existe una estructura de carpetas que puede servirle para organizar sus ficheros, aunque si no le gusta puede modificarla completamente.
 
