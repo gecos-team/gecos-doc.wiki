@@ -23,7 +23,7 @@ Para **añadir** alguno de los **elementos** disponibles (excepto los puestos de
 |  {{:gecoscc:elementos.png?600|El menú de creación de elementos}}  |
 |  El menú de creación de elementos.  |
 
-Puede organizarlos a su vez en unidades organizativas y grupos conformando un árbol. Podrá aplicar [[:gecoscc:políticas|políticas]] sobre ellos individualmente o sobre conjuntos de ellos.
+Puede organizarlos a su vez en unidades organizativas y grupos conformando un árbol. Podrá aplicar [políticas](https://github.com/gecos-team/gecos-doc/wiki/politicasPoliticas) sobre ellos individualmente o sobre conjuntos de ellos.
 
 # <a name="Puestos" /> Puestos de trabajo #
 {{ :gecoscc:elementos-computer2.png?250|Hardware del puesto inventariado automáticamente}}
@@ -31,7 +31,7 @@ Los **puestos de trabajo** son las máquinas donde se identifican y trabajan los
 
 Además, cierta información es **inventariada automáticamente** por GECOS Centro de Control, como los usuarios que se han conectado alguna vez, el tiempo que lleva en funcionamiento,  la última ejecución de políticas y el fabricante y modelo del equipo. Entre las características que se recopilan están el modelo de CPU, memoria RAM, tarjeta gráfica y discos duros.
 
-Estos elementos son creados automáticamente cuando un puesto de trabajo se vincula a través del [[gecos-tec:firstboot|Asistente de Configuración de GECOS]].
+Estos elementos son creados automáticamente cuando un puesto de trabajo se vincula a través del [Asistente de Configuración de GECOS](https://github.com/gecos-team/gecos-doc/wiki/firstboot);.
 
 # <a name="Asistente" /> Asistente  #
 |  {{:gecoscc:elementos-computer.png?600|Asistente para el elemento puesto de trabajo}}  |
@@ -62,7 +62,7 @@ Los **usuarios** son las personas que pueden identificarse y trabajar en los pue
 
 # <a name="Unidades" />Unidades organizativas #
 {{ :gecoscc:elementos-ou.png?150|Elemento unidad organizativa}}
-Las **unidades organizativas** son las estructuras que contienen a los demás elementos y también otras unidades. Los campos disponibles son el nombre y uno para información adicional. Cuando vaya a vincular un puesto de trabajo a GECOS Centro de Control con el [[:gecos-tec:firstboot|Asistente de Configuración de GECOS]], deberá escoger una de las unidades organizativas que haya creado.
+Las **unidades organizativas** son las estructuras que contienen a los demás elementos y también otras unidades. Los campos disponibles son el nombre y uno para información adicional. Cuando vaya a vincular un puesto de trabajo a GECOS Centro de Control con el [Asistente de Configuración de GECOS](https://github.com/gecos-team/gecos-doc/wiki/firstboot), deberá escoger una de las unidades organizativas que haya creado.
 
 Cuando se **elimina** una unidad organizativa, se eliminan **todos los elementos** que estén contenidos en ella, muévalos a otra unidad si no desea perderlos.
 
@@ -157,7 +157,7 @@ La **visibilidad de los elementos** entre sí no es total, sino que tiene un cie
 Para hacer efectiva esta visibilidad, debe utilizar las siguientes **políticas**:
   * **[[gecoscc:políticas:printer_can_view|printer_can_view]]**: establece para un puesto de trabajo, unidad organizativa o grupo la visibilidad de una **impresora**.
   * **[[gecoscc:políticas:repository_can_view|repository_can_view]]**: establece para un puesto de trabajo, unidad organizativa o grupo la visibilidad de un **repositorio de software**.
-  * **[[gecoscc:políticas:storage_can_view|storage_can_view]]**: establece para un usuario o grupo la visibilidad de un **almacenamiento remoto**.
+  * **[storage_can_view](https://github.com/gecos-team/gecos-doc/wiki/Politicasstorage_can_view)**: establece para un usuario o grupo la visibilidad de un **almacenamiento remoto**.
 
 Las impresoras, repositorios y almacenamientos debe haberlos creado previamente siguiendo las instrucciones indicadas en las secciones anteriores. Cuando abra el asistente de estas políticas, aparecerá un listado con los elementos visibles desde esa posición del árbol.
 
