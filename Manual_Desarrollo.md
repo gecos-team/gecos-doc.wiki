@@ -8,8 +8,8 @@ Los repositorios de desarrollo se encuentran en [Github](https://github.com/geco
 
 ^  Repositorio  ^ Descripción ^ Tag ^
 |  **[gecoscc-ui](https://github.com/gecos-team/gecos-doc/wiki/gecoscc-ui)**  | Interfaz de usuario del GCC | 2.1.8 |
-|  **[gecos-ad-sync](https://github.com/gecos-team/gecos-ad-sync|)**  | Sincronizador de Directorio Activo con GCC | 0.2.0 |
-|  **[gecos-ldap-sync](https://github.com/gecos-team/gecos-ldap-sync|)**  | Sincronizador de LDAP con GCC | 0.1.0 |
+|  **[gecos-ad-sync](https://github.com/gecos-team/gecos-ad-sync)**  | Sincronizador de Directorio Activo con GCC | 0.2.0 |
+|  **[gecos-ldap-sync](https://github.com/gecos-team/gecos-ldap-sync)**  | Sincronizador de LDAP con GCC | 0.1.0 |
 
 # 1.2 Instalador y cookbooks (GCC) #
 
@@ -18,33 +18,33 @@ Los repositorios de desarrollo se encuentran en [Github](https://github.com/geco
 |  **[cookbook-gecosccui]()**  | Cookbook de instalación de la interfaz de usuario GCC | 0.7.0 |
 |  **[gecoscc-chef-server-cookbook]()**  | Cookbook de instalación del servidor de chef | 0.1.1 |
 |  **[gecos-workstation-management-cookbook]()**  | Cookbook para administrar puestos. Configuraciones de red, escritorio, repositorios, etc | 0.3.9 |
-|  **[gecos-workstation-ohai-cookbook](https://github.com/gecos-team/gecos-workstation-ohai-cookbook|)**  | Cookbook para obtener los datos de un puesto: RAM, CPU, distribución, etc | 1.9.5 |
+|  **[gecos-workstation-ohai-cookbook](https://github.com/gecos-team/gecos-workstation-ohai-cookbook)**  | Cookbook para obtener los datos de un puesto: RAM, CPU, distribución, etc | 1.9.5 |
 
 # 1.3 Paquetes de asistentes #
 
 ^  Repositorio  ^ Descripción ^ Tag ^
-|  **[gecosws-config-assistant](https://github.com/gecos-team/gecosws-config-assistant|)**  | Paquete que contiene el asistente para vincular un puesto gecos a un centro de control | 0.8.0-0gecos4 |
-|  **[gecosws-firstart](https://github.com/gecos-team/gecosws-firstart|)**  | Paquete que contiene el asistente de primer arranque |0.10-0gecos1  |
-|  **[gecosws-chef-snitch](https://github.com/gecos-team/gecosws-chef-snitch|)**  | Paquete que contiene el demonio de actualizaciones automáticas |  1.0gecos15trusty23|
+|  **[gecosws-config-assistant](https://github.com/gecos-team/gecosws-config-assistant)**  | Paquete que contiene el asistente para vincular un puesto gecos a un centro de control | 0.8.0-0gecos4 |
+|  **[gecosws-firstart](https://github.com/gecos-team/gecosws-firstart)**  | Paquete que contiene el asistente de primer arranque |0.10-0gecos1  |
+|  **[gecosws-chef-snitch](https://github.com/gecos-team/gecosws-chef-snitch)**  | Paquete que contiene el demonio de actualizaciones automáticas |  1.0gecos15trusty23|
 
 # 1.4 Paquetes distro #
 
 ^  Repositorio  ^ Descripción ^ Tag ^
-|  **[gecosws-meta](https://github.com/gecos-team/gecosws-meta|)**  | Paquete que contiene todas las dependencias para instalar un sistema gecos completo | 2.0gecos58trusty72 |
-|  **[gecosws-light-meta](https://github.com/gecos-team/gecosws-light-meta|)**  | Paquete que contiene todas las dependencias para instalar un sistema gecos lite completo |2.0gecos36trusty44 |
-|  **[gecosws-system-conf](https://github.com/gecos-team/gecosws-cinnamon-conf|)**  | Paquete que contiene las configuraciones del sistema | 2.0gecos7trusty9 |
-|  **[java-nss-fix](https://github.com/gecos-team/java-nss-fix|)**  | Paquete que soluciona un error de NSS de Java | 2.0gecos1trusty4 |
-|  **[gecosws-mdm-theme](https://github.com/gecos-team/gecosws-mdm-theme|)**  | Paquete que contiene el tema de MDM | 2.0gecos11trusty4 |
-|  **[gecosws-skel-conf](https://github.com/gecos-team/gecosws-skel-conf|)**  | Paquete que contiene el esqueleto del home de un usuario | 2.0gecos12trusty13 |
-|  **[gecosws-xdg-ruby](https://github.com/gecos-team/gecosws-xdg-ruby|)**  | Paquete que contiene la gema xdg de ruby | 2.0gecos10trusty10 |
-|  **[gecosws-ubiquity](https://github.com/gecos-team/gecosws-xdg-ruby|)**  | Paquete que contiene personalizaciones del instalador (ubiquity) del SO | 1.0gecos8trusty8 |
-|  **[gecosws-cinnamon-conf](https://github.com/gecos-team/gecosws-cinnamon-conf|)**  | Paquete que contiene las personalizaciones realizadas al escritorio cinnamon | 2.0gecos10trusty24 |
-|  **[gecosws-light-artwork](https://github.com/gecos-team/gecosws-light-artwork|)**  | Paquete que contiene las personalizaciones de artwork de la versión lite | 2.0gecos31trusty29 |
-|  **[gecosws-mint-artwork-cinnamon-conf](https://github.com/gecos-team/gecosws-mint-artwork-cinnamon-conf|)**  | Paquete que contiene las personalizaciones de artwork para el escritorio cinnamon | 2.0gecos17trusty20 |
-|  **[gecosws-light-lxde-common-conf](https://github.com/gecos-team/gecosws-light-lxde-common-conf|)**  | Paquete que contiene las personalizaciones del escritorio lxde (versión lite) | 2.0gecos3trusty2 |
-|  **[gecosws-mint-artwork-common-conf](https://github.com/gecos-team/gecosws-mint-artwork-common-conf|)**  | Paquete que contiene modificaciones del artwork de Linux Mint | 2.0gecos6trusty6 |
-|  **[gecosws-icon-theme](https://github.com/gecos-team/gecosws-icon-theme|)**  | Paquete que contiene el tema de iconos | 2.0gecos7trusty9 |
-|  **[gecosws-mint-x-icons-conf](https://github.com/gecos-team/gecosws-mint-x-icons-conf|)**  | Paquete que contiene las personalizaciones del paquete mint-x-icons | 2.0gecos4trusty4 |
+|  **[gecosws-meta](https://github.com/gecos-team/gecosws-meta)**  | Paquete que contiene todas las dependencias para instalar un sistema gecos completo | 2.0gecos58trusty72 |
+|  **[gecosws-light-meta](https://github.com/gecos-team/gecosws-light-meta)**  | Paquete que contiene todas las dependencias para instalar un sistema gecos lite completo |2.0gecos36trusty44 |
+|  **[gecosws-system-conf](https://github.com/gecos-team/gecosws-cinnamon-conf)**  | Paquete que contiene las configuraciones del sistema | 2.0gecos7trusty9 |
+|  **[java-nss-fix](https://github.com/gecos-team/java-nss-fix)**  | Paquete que soluciona un error de NSS de Java | 2.0gecos1trusty4 |
+|  **[gecosws-mdm-theme](https://github.com/gecos-team/gecosws-mdm-theme)**  | Paquete que contiene el tema de MDM | 2.0gecos11trusty4 |
+|  **[gecosws-skel-conf](https://github.com/gecos-team/gecosws-skel-conf)**  | Paquete que contiene el esqueleto del home de un usuario | 2.0gecos12trusty13 |
+|  **[gecosws-xdg-ruby](https://github.com/gecos-team/gecosws-xdg-ruby)**  | Paquete que contiene la gema xdg de ruby | 2.0gecos10trusty10 |
+|  **[gecosws-ubiquity](https://github.com/gecos-team/gecosws-xdg-ruby)**  | Paquete que contiene personalizaciones del instalador (ubiquity) del SO | 1.0gecos8trusty8 |
+|  **[gecosws-cinnamon-conf](https://github.com/gecos-team/gecosws-cinnamon-conf)**  | Paquete que contiene las personalizaciones realizadas al escritorio cinnamon | 2.0gecos10trusty24 |
+|  **[gecosws-light-artwork](https://github.com/gecos-team/gecosws-light-artwork)**  | Paquete que contiene las personalizaciones de artwork de la versión lite | 2.0gecos31trusty29 |
+|  **[gecosws-mint-artwork-cinnamon-conf](https://github.com/gecos-team/gecosws-mint-artwork-cinnamon-conf)**  | Paquete que contiene las personalizaciones de artwork para el escritorio cinnamon | 2.0gecos17trusty20 |
+|  **[gecosws-light-lxde-common-conf](https://github.com/gecos-team/gecosws-light-lxde-common-conf)**  | Paquete que contiene las personalizaciones del escritorio lxde (versión lite) | 2.0gecos3trusty2 |
+|  **[gecosws-mint-artwork-common-conf](https://github.com/gecos-team/gecosws-mint-artwork-common-conf)**  | Paquete que contiene modificaciones del artwork de Linux Mint | 2.0gecos6trusty6 |
+|  **[gecosws-icon-theme](https://github.com/gecos-team/gecosws-icon-theme)**  | Paquete que contiene el tema de iconos | 2.0gecos7trusty9 |
+|  **[gecosws-mint-x-icons-conf](https://github.com/gecos-team/gecosws-mint-x-icons-conf)**  | Paquete que contiene las personalizaciones del paquete mint-x-icons | 2.0gecos4trusty4 |
 
 
 
@@ -73,39 +73,39 @@ Tras una petición de creación, modificación o borrado de un conjunto de objec
 # 2.1 Frameworks #
 
 ^  Framework  ^ Uso ^
-|  **[Pyramid](http://www.pylonsproject.org/|)**  | Framework Python usado para back-end del centro de control: CRUD, gestión de usuarios, informes, etc |
-|  **[Celery](http://www.celeryproject.org/|)**  | Framework Python usado para comunicar el back-end del centro de control con el servidor Chef |
-|  **[Backbonejs](http://backbonejs.org/|)**  | Framework JS usado para front-end del centro de control para crear las vistas y modelos |
-|  **[Marionettejs](http://marionettejs.com/|)**  | Framework JS usado para front-end del centro de control como extensión de backbone, envolviendo este último |
-|  **[Bootstrap 3](http://getbootstrap.com/|)**  | Framework CSS usado para front-end del centro de control para estilos, modales, etc |
+|  **[Pyramid](http://www.pylonsproject.org/)**  | Framework Python usado para back-end del centro de control: CRUD, gestión de usuarios, informes, etc |
+|  **[Celery](http://www.celeryproject.org/)**  | Framework Python usado para comunicar el back-end del centro de control con el servidor Chef |
+|  **[Backbonejs](http://backbonejs.org/)**  | Framework JS usado para front-end del centro de control para crear las vistas y modelos |
+|  **[Marionettejs](http://marionettejs.com/)**  | Framework JS usado para front-end del centro de control como extensión de backbone, envolviendo este último |
+|  **[Bootstrap 3](http://getbootstrap.com/)**  | Framework CSS usado para front-end del centro de control para estilos, modales, etc |
 
 # 2.2 Lenguajes #
 
 ^  Lenguaje  ^ Uso ^
-|  **[Python](http://python.org/|)**  | Usado en el back-end y en celery |
-|  **[JavaScript](http://es.wikipedia.org/wiki/JavaScript|)**  | Usado en el front-end |
+|  **[Python](http://python.org/)**  | Usado en el back-end y en celery |
+|  **[JavaScript](http://es.wikipedia.org/wiki/JavaScript)**  | Usado en el front-end |
 # 2.3 Esquema de permisos. Visibilidad. #
 
-Ver en  [gecoscc:elementos&#visibilidad_de_los_elementos|Visibilidad de los elementos]()
+Ver en  [Visibilidad de los elementos](https://github.com/gecos-team/gecos-doc/wiki/elementos#Visibilidad)
 # 2.4 Modificaciones y ampliaciones: Informes. #
 
-Todo lo relacionado a los informes se encuentran en el archivo [reports](https://github.com/gecos-team/gecoscc-ui/blob/master/gecoscc/views/reports.py|)
+Todo lo relacionado a los informes se encuentran en el archivo [reports](https://github.com/gecos-team/gecoscc-ui/blob/master/gecoscc/views/reports.py)
 
-Ver más en [gecoscc:informes|Informes]()
+Ver más en [Informes](https://github.com/gecos-team/gecos-doc/wiki/Informes)
 # 2.5 Internacionalización #
 
 Lo primero que tenemos que hacer antes de empezar a traducir es identificar si nuestra cadena es un literal proveniente de los catálogos de traducciones de la UI, un literal de una política emisora, o un literal de una política (no emisora)
 
 # 2.5.1 Internacionalización de literales de GCC-UI #
 
-Para las i18n en el GCC-UI usamos [Gettext](http://es.wikipedia.org/wiki/Gettext|), el cual crea catálogos //.po//
+Para las i18n en el GCC-UI usamos [Gettext](http://es.wikipedia.org/wiki/Gettext), el cual crea catálogos //.po//
 
 En nuestro sistema tenemos dos catálogos con lo que el literal que queramos traducir debe de estar en uno de ellos (o en los dos):
 
-  - [Catálogo de traducciones para ficheros python](https://github.com/gecos-team/gecoscc-ui/blob/master/gecoscc/locale/es/LC_MESSAGES/gecoscc.po|)
-  - [Catálogo de traducciones para ficheros javascript](https://github.com/gecos-team/gecoscc-ui/blob/master/gecoscc/locale/es/LC_MESSAGES/gecoscc_js.po|)
+  - [Catálogo de traducciones para ficheros python](https://github.com/gecos-team/gecoscc-ui/blob/master/gecoscc/locale/es/LC_MESSAGES/gecoscc.po)
+  - [Catálogo de traducciones para ficheros javascript](https://github.com/gecos-team/gecoscc-ui/blob/master/gecoscc/locale/es/LC_MESSAGES/gecoscc_js.po)
 
-Una vez encontrado solo tendremos que cambiar el //msgstr// asociado y ejecutar el comando [compilemessages](https://github.com/gecos-team/gecoscc-ui/blob/master/compilemessages.sh|)
+Una vez encontrado solo tendremos que cambiar el //msgstr// asociado y ejecutar el comando [compilemessages](https://github.com/gecos-team/gecoscc-ui/blob/master/compilemessages.sh)
 
 <code bash>
 
@@ -113,7 +113,7 @@ Una vez encontrado solo tendremos que cambiar el //msgstr// asociado y ejecutar 
 
 </code>
 
-Si hemos añadido un nuevo literal a nuestro GCC, por ejemplo porque hayamos creado una nueva página, deberemos ejecutar el comando [makemessages](https://github.com/gecos-team/gecoscc-ui/blob/master/makemessages.sh|): 
+Si hemos añadido un nuevo literal a nuestro GCC, por ejemplo porque hayamos creado una nueva página, deberemos ejecutar el comando [makemessages](https://github.com/gecos-team/gecoscc-ui/blob/master/makemessages.sh): 
 
 <code bash>
 
@@ -121,12 +121,12 @@ Si hemos añadido un nuevo literal a nuestro GCC, por ejemplo porque hayamos cre
 
 </code>
 
-Y tras esto volver a realizar el proceso anterior: buscar el literal en los catálogos, rellenar el //msgstr// asociado y ejecutar el comando [compilemessages](https://github.com/gecos-team/gecoscc-ui/blob/master/compilemessages.sh|)
+Y tras esto volver a realizar el proceso anterior: buscar el literal en los catálogos, rellenar el //msgstr// asociado y ejecutar el comando [compilemessages](https://github.com/gecos-team/gecoscc-ui/blob/master/compilemessages.sh)
 
 
 # 2.5.2 Internacionalización de las políticas #
 
-La i18n de las políticas al igual que su esquema viene en el [metadata](https://github.com/gecos-team/gecos-workstation-management-cookbook/blob/master/metadata.rb|), en los campos title, title_es, description y description_es.
+La i18n de las políticas al igual que su esquema viene en el [metadata](https://github.com/gecos-team/gecos-workstation-management-cookbook/blob/master/metadata.rb), en los campos title, title_es, description y description_es.
 
 Lo óptimo es cambiar estas cadenas en este archivo, subirlas al Chef Server y luego importarlas al centro de control, Ver el apartado de [#politicas_y_recetas|Políticas y Recetas]().
 
@@ -137,11 +137,11 @@ Hay cuatro políticas especiales: [Impresoras disponibles](https://github.com/ge
 
 | {{ :gecoscc:políticas:gecoscc-printercanview.png?600px|}} |
 
-En las políticas emisoras se seleccionan nodos del árbol (impresoras, repositorios y almacenamientos), pero después en Chef se guardan los datos de estos, con lo que los literales que se muestran en estas políticas son totalmente diferentes a los que podemos encontrar en el [metadata](https://github.com/gecos-team/gecos-workstation-management-cookbook/blob/master/metadata.rb|).
+En las políticas emisoras se seleccionan nodos del árbol (impresoras, repositorios y almacenamientos), pero después en Chef se guardan los datos de estos, con lo que los literales que se muestran en estas políticas son totalmente diferentes a los que podemos encontrar en el [metadata](https://github.com/gecos-team/gecos-workstation-management-cookbook/blob/master/metadata.rb).
 
 Con la política de Perfiles de Software disponibles, pasa exactamente igual. Aunque no utilice nodos del árbol, se seleccionan perfiles y después en Chef se guarda una lista de paquetes.
 
-Con lo que lo más sencillo si queremos cambiar un literal es cambiarlo directamente en el [importador de políticas](https://github.com/gecos-team/gecoscc-ui/blob/master/gecoscc/commands/import_policies.py|) y ejecutar después una importación ([Ver más](https://github.com/gecos-team/gecos-doc/wiki/Instalaci%C3%B3n_GECOSCC#Importación de políticas)):
+Con lo que lo más sencillo si queremos cambiar un literal es cambiarlo directamente en el [importador de políticas](https://github.com/gecos-team/gecoscc-ui/blob/master/gecoscc/commands/import_policies.py) y ejecutar después una importación ([Ver más](https://github.com/gecos-team/gecos-doc/wiki/Instalaci%C3%B3n_GECOSCC#Importación de políticas)):
 
 <code bash>
 $GECOSCC_HOME/bin/pmanage $GECOSCC_HOME/gecoscc.ini import_policies -a admin -k /etc/chef-server/admin.pem
@@ -150,33 +150,33 @@ $GECOSCC_HOME/bin/pmanage $GECOSCC_HOME/gecoscc.ini import_policies -a admin -k 
 
 # 3. Políticas y Recetas #
 
-El sistema de GECOS  se basa en [Chef](https://www.chef.io/chef/|) para poder aplicar remotamente las políticas.
+El sistema de GECOS  se basa en [Chef](https://www.chef.io/chef/) para poder aplicar remotamente las políticas.
 Chef es un sistema de gestión de configuraciones que permite aplicar configuraciones a distintos clientes de manera remota, éste está escrito en el lenguaje de programación Ruby.
 
-Para saber más de Chef es muy aconsejable leer la [documentación que aporta Opscode](https://docs.chef.io|), donde explican ampliamente su uso.
+Para saber más de Chef es muy aconsejable leer la [documentación que aporta Opscode](https://docs.chef.io), donde explican ampliamente su uso.
 
 En GECOS cuando tratamos una política esta se ve reflejada en Chef como un recurso, a continuación veremos esto de forma más extendida y cómo funciona.
 
 # 3.1 Esquema del cookbook gecos_ws_mgmt #
 
-En nuestro caso concreto de GECOS, tenemos por detrás un único [recetario (cookbook)](https://docs.chef.io/cookbooks.html|) el cual contendrá toda la inforamción de todas las políticas, éste se llama [gecos_ws_mgmt](https://github.com/gecos-team/gecos-workstation-management-cookbook|).
+En nuestro caso concreto de GECOS, tenemos por detrás un único [recetario (cookbook)](https://docs.chef.io/cookbooks.html) el cual contendrá toda la inforamción de todas las políticas, éste se llama [gecos_ws_mgmt](https://github.com/gecos-team/gecos-workstation-management-cookbook).
 
 La estructura de un cookbok es la siguiente:
 
-  * [files](https://docs.chef.io/files.html|)
+  * [files](https://docs.chef.io/files.html)
     * Esta carpeta contendrá los ficheros estáticos que cada política usará para dejar finalmente en el puesto
-  * [templates](https://docs.chef.io/templates.html|)
+  * [templates](https://docs.chef.io/templates.html)
     * Esta carpeta contendrá los ficheros dinámicos que cada política usará para dejar finalmente en el puesto
-  * [resources](https://docs.chef.io/resources.html|)
+  * [resources](https://docs.chef.io/resources.html)
     * Esta carpeta contendrá la definición de cada uno de las políticas
-  * [attributes](https://docs.chef.io/attributes.html|)
+  * [attributes](https://docs.chef.io/attributes.html)
     * Esta carpeta contendrá los atributos por defecto que tiene que usar cada una de las políticas
-  * [recipes](https://docs.chef.io/recipes.html|)
+  * [recipes](https://docs.chef.io/recipes.html)
     * Esta carpeta contendrá las recetas, que son la ejecución de las políticas agrupadas y siguiendo un orden
-  * [providers](https://docs.chef.io/resources.html|)
+  * [providers](https://docs.chef.io/resources.html)
     * Esta carpeta contendrá la programación de cada una de las políticas
-  * [metadata.rb](https://docs.chef.io/cookbook_repo.html|)
-    * Este fichero contendrá la definición de la política para que GECOS CC sea capaz de pintar el formulario con los datos pertinentes, para ésta escribir éstas definiciones usamos [JSON Schema](http://json-schema.org/|)
+  * [metadata.rb](https://docs.chef.io/cookbook_repo.html)
+    * Este fichero contendrá la definición de la política para que GECOS CC sea capaz de pintar el formulario con los datos pertinentes, para ésta escribir éstas definiciones usamos [JSON Schema](http://json-schema.org/)
 # 3.2 Creación de una nueva política #
 
 Para crear una política tenemos que crear un recurso de Chef, para ello es necesario crear y modificar varios ficheros. 
@@ -420,43 +420,43 @@ En este apartado explicaremos un poco la nomenclatura típica que usamos en GECO
 Las recetas de Chef en GECOS podemos definirlas de la siguiente manera
 
   * **network_mgmt**: Receta que se encarga de ejecutar todas las políticas relativas a la red
-    * [gecoscc:politicas:network| network_res ]()
-    * [gecoscc:politicas:forticlientvpn| forticlientvpn_res]()
-    * [gecoscc:politicas:mobile_broadband|mobile_broadband_res]()
+    * [network_res ](https://github.com/gecos-team/gecos-doc/wiki/politicasnetwork)
+    * [forticlientvpn_res](https://github.com/gecos-team/gecos-doc/wiki/forticlientvpn)
+    * [mobile_broadband_res](https://github.com/gecos-team/gecos-doc/wiki/mobile_broadband)
   * **misc_mgmt**: Receta que se encarga de ejecutar todas las políticas de configuración del puesto
-    * [gecoscc:politicas:tz_date|tz_date_res]()
-    * [gecoscc:politicas:scripts_launch|scripts_launch_res]()
-    * [gecoscc:politicas:local_users|local_users_res]()
-    * [gecoscc:politicas:local_file|local_file_res]()
-    * [gecoscc:politicas:auto_updates|auto_updates_res]()
-    * [gecoscc:politicas:local_groups|local_groups_res]()
-    * [gecoscc:politicas:power_conf|power_conf_res]()
-    * [gecoscc:politicas:local_admin_users|local_admin_users_res]()
-    * [gecoscc:politicas:remote_shutdown|remote_shutdown_res]()
-    * [gecoscc:politicas:cert|cert_res]()
+    * [tz_date_res](https://github.com/gecos-team/gecos-doc/wiki/politicasAdministracion)
+    * [scripts_launch_res](https://github.com/gecos-team/gecos-doc/wiki/politicasScripts_launch)
+    * [local_users_res](https://github.com/gecos-team/gecos-doc/wiki/Politicaslocal_users)
+    * [local_file_res](https://github.com/gecos-team/gecos-doc/wiki/politicasLocalFile)
+    * [auto_updates_res](https://github.com/gecos-team/gecos-doc/wiki/politicasauto_updates)
+    * [local_groups_res](https://github.com/gecos-team/gecos-doc/wiki/Politicaslocal_groups)
+    * [power_conf_res](https://github.com/gecos-team/gecos-doc/wiki/Politicaspower_conf)
+    * [local_admin_users_res](https://github.com/gecos-team/gecos-doc/wiki/Politicaslocal_admin_users)
+    * [|remote_shutdown_res](https://github.com/gecos-team/gecos-doc/wiki/Politicasremote_shutdown)
+    * [cert_res](https://github.com/gecos-team/gecos-doc/wiki/Politicascert)
   * **software_mgmt**: Receta que se encarga de ejecutar todas las políticas relacionadas con el software del puesto
-    * [gecoscc:politicas:software_sources|software_sources_res]()
-    * [gecoscc:politicas:package|package_res]()
-    * [gecoscc:politicas:package_profile|package_profile_res]()
-    * [gecoscc:politicas:app_config|app_config_res]()
+    * [software_sources_res](https://github.com/gecos-team/gecos-doc/wiki/politicasSoftware)
+    * [package_res](https://github.com/gecos-team/gecos-doc/wiki/politicas)
+    * [package_profile_res](https://github.com/gecos-team/gecos-doc/wiki/politicaspackage_profile)
+    * [app_config_res](https://github.com/gecos-team/gecos-doc/wiki/politicasapp_config)
   * **printers_mgmt**: Receta que se encargan de ejecutar todas las políticas relacionadas con las impresoras del puesto
-    * [gecoscc:politicas:printer_can_view|printers_res]()
+    * [printers_res](https://github.com/gecos-team/gecos-doc/wiki/printer_can_view)
   * **users_mgmt**: Recetas que se encargan lanzar políticas de usuario
-    * [gecoscc:politicas:storage_can_view|user_shared_folders_res]()
-    * [gecoscc:politicas:web_browser|web_browser_res]()
-    * [gecoscc:politicas:email_client|email_client_res]()
-    * [gecoscc:politicas:file_browser|file_browser_res]()
-    * [gecoscc:politicas:user_alerts|user_alerts_res]()
-    * [gecoscc:politicas:user_launchers|user_launchers_res]()
-    * [gecoscc:politicas:desktop_background|desktop_background_res]()
-    * [gecoscc:politicas:desktop_menu|desktop_menu_res]()
-    * [gecoscc:politicas:desktop_control|desktop_control_res]()
-    * [gecoscc:politicas:user_apps_autostart|user_apps_autostart_res]()
-    * [gecoscc:politicas:screensaver|screensaver_res]()
-    * [gecoscc:politicas:folder_sync|folder_sync_res]()
-    * [gecoscc:politicas:user_mount|user_mount_res]()
-    * [gecoscc:politicas:user_modify_nm|user_modify_nm_res]()
-    * [gecoscc:politicas:shutdown_options|shutdown_options_res]()
+    * [user_shared_folders_res](https://github.com/gecos-team/gecos-doc/wiki/Politicasstorage_can_view)
+    * [web_browser_res](https://github.com/gecos-team/gecos-doc/wiki/Politicasweb_browser)
+    * [email_client_res](https://github.com/gecos-team/gecos-doc/wiki/Politicasemail_client)
+    * [file_browser_res](https://github.com/gecos-team/gecos-doc/wiki/Politicasfile_browser)
+    * [user_alerts_res](https://github.com/gecos-team/gecos-doc/wiki/Politicasuser_alerts)
+    * [user_launchers_res](https://github.com/gecos-team/gecos-doc/wiki/Politicasuser_launchers)
+    * [desktop_background_res](https://github.com/gecos-team/gecos-doc/wiki/Politicasdesktop_background)
+    * [desktop_menu_res](https://github.com/gecos-team/gecos-doc/wiki/Politicasdesktop_menu)
+    * [desktop_control_res](https://github.com/gecos-team/gecos-doc/wiki/Politicasdesktop_control)
+    * [user_apps_autostart_res](https://github.com/gecos-team/gecos-doc/wiki/user_apps_autostart)
+    * [screensaver_res](https://github.com/gecos-team/gecos-doc/wiki/Politicasscreensaver)
+    * [folder_sync_res](https://github.com/gecos-team/gecos-doc/wiki/Politicasfolder_sync)
+    * [user_mount_res](https://github.com/gecos-team/gecos-doc/wiki/Politicasuser_mount)
+    * [user_modify_nm_res](https://github.com/gecos-team/gecos-doc/wiki/Politicasuser_modify_nm)
+    * [shutdown_options_res](https://github.com/gecos-team/gecos-doc/wiki/Politicasshutdown_options)
 
 Aparte de éstas también tenemos las siguientes recetas
   * **default**: Receta que se encarga de importar las demás recetas
@@ -689,7 +689,7 @@ Todas las políticas de usuarios tendrán una propiedad <code>users</code> que h
 
 # 3.5 Importación #
 
-Ver en [gecoscc:instalar#importacion_de_politicas|Importación de políticas]()
+Ver en [Importación de políticas](https://github.com/gecos-team/gecos-doc/wiki/Instalaci%C3%B3n_GECOSCC#Importación de políticas)
 # 3.6 Depuración #
 
 Para depurar código de ejecución de Chef en GECOS, no es posible realizar puntos de ruptura con lo cual debemos de depurar mediante la impresión en logs de los datos necesarios.
@@ -721,7 +721,7 @@ Es recomendable ejecutar estos sincronizadores en modo mantenimiento, dado que e
 
 # 4.1.1 De AD a GCC #
 
-Para exportar los nodos de un AD al GCC editamos el comando [https://github.com/gecos-team/gecos-ad-sync/blob/master/exporter/ad-export.ps1|ad-export]()
+Para exportar los nodos de un AD al GCC editamos el comando [ad-export](https://github.com/gecos-team/gecos-ad-sync/blob/master/exporter/ad-export.ps1)
 
 ^  Parametros  ^ Descripción ^
 |  **$GecosCCAPIUrl**  | URL de la API del centro de control que recibe un zip con todo el árbol del AD |
@@ -735,7 +735,7 @@ Para exportar los nodos de un AD al GCC editamos el comando [https://github.com/
 .\ad-export.ps1
 </code>
 
-Para exportar las políticas de un AD al GCC editamos el comando [https://github.com/gecos-team/gecos-ad-sync/blob/master/exporter/gpo-export.ps1|gpo-export]()
+Para exportar las políticas de un AD al GCC editamos el comando [gpo-export](https://github.com/gecos-team/gecos-ad-sync/blob/master/exporter/gpo-export.ps1)
 
 ^  Parametros  ^ Descripción ^
 |  **$GecosCCAPIUrl**  | URL de la API del centro de control que recibe un zip con todo el árbol del AD |
@@ -749,16 +749,16 @@ Para exportar las políticas de un AD al GCC editamos el comando [https://github
 </code>
 
 Las políticas que ahora mismo es capaz de convertir el GCC son las siguientes:
-  * [gecoscc:politicas:auto_updates|Reglas de actualizaciones automáticas]()
-  * [gecoscc:politicas:desktop_background|Fondo de escritorio]()
-  * [gecoscc:politicas:file_browser|Explorador de archivos]()
-  * [gecoscc:politicas:folder_sharing|Permisos para compartir]()
-  * [gecoscc:politicas:shutdown_options|Opciones de apagado]()
-  * [gecoscc:politicas:user_mount|Montaje de unidades externas]()
+  * [Reglas de actualizaciones automáticas](https://github.com/gecos-team/gecos-doc/wiki/politicasauto_updates)
+  * [Fondo de escritorio](https://github.com/gecos-team/gecos-doc/wiki/Politicasdesktop_background)
+  * [Explorador de archivos](https://github.com/gecos-team/gecos-doc/wiki/Politicasfile_browser)
+  * [Permisos para compartir](https://github.com/gecos-team/gecos-doc/wiki/Politicasfolder_sharing)
+  * [Opciones de apagado](https://github.com/gecos-team/gecos-doc/wiki/Politicasshutdown_options)
+  * [Montaje de unidades externas](https://github.com/gecos-team/gecos-doc/wiki/Politicasuser_mount)
 
 # 4.1.2 De GCC a AD #
 
-Para importar los nodos del GCC a un AD editamos el comando [https://github.com/gecos-team/gecos-ad-sync/blob/master/importer/mongo2AD.rb|mongo2AD]()
+Para importar los nodos del GCC a un AD editamos el comando [mongo2AD](https://github.com/gecos-team/gecos-ad-sync/blob/master/importer/mongo2AD.rb)
 
 ^  Parametros  ^ Descripción ^
 |  **mongo_id_root**  | Id del dominio desde donde importar los datos |
@@ -787,7 +787,7 @@ ruby mongo2AD.rb
 
 # 4.2.1 De LDAP a GCC #
 
-Para exportar los nodos de un LDAP al GCC podemos editar el comando [https://github.com/gecos-team/gecos-ldap-sync/blob/master/exporter/export_ldap.py|export_ldap]()
+Para exportar los nodos de un LDAP al GCC podemos editar el comando [export_ldap](https://github.com/gecos-team/gecos-ldap-sync/blob/master/exporter/export_ldap.py)
 
 ^  Parametros  ^ Descripción ^
 |  **GECOSCC_API_URL**  | URL de la API del centro de control que recibe un zip con todo el árbol del LDAP |
@@ -842,7 +842,7 @@ export_ldap  -l ldap://localhost:389 -p 1234 -g http://localhost/api/ad_import/ 
 
 # 4.2.2 De GCC a LDAP #
 
-Para importar los nodos del GCC a un LDAP editamos el comando [https://github.com/gecos-team/gecos-ldap-sync/blob/master/importer/mongo2ldap.rb|mongo2AD]()
+Para importar los nodos del GCC a un LDAP editamos el comando [mongo2AD](https://github.com/gecos-team/gecos-ldap-sync/blob/master/importer/mongo2ldap.rb)
 
 ^  Parametros  ^ Descripción ^
 |  **mongo_id_root**  | Id del dominio desde donde importar los datos |
