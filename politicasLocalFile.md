@@ -11,7 +11,7 @@ La política **Archivos locales** hace **operaciones con ficheros** locales, com
 
 # Parámetros #
 <WRAP right round info 30%>
-Políticas relacionadas: [older_sync](https://github.com/gecos-team/gecos-doc/wiki/Politicasfolder_sync)
+Políticas relacionadas: [folder_sync](https://github.com/gecos-team/gecos-doc/wiki/Politicasfolder_sync)
 </WRAP>
 * Opción de **copiar fichero**.
 
