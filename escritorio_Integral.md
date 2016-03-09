@@ -69,16 +69,16 @@ Los **iconos o lanzadores** permiten abrir aplicaciones rápidamente. Puede crea
 |  En ambos casos los lanzadores quedarán\\ agregados al escritorio.  |
 # <a name="Menú" />Menú #
 {{ :desktops:cinnamon-gecos-menu.png?300|}}
-En la parte inferior de la pantalla se encuentra el panel y a la izquierda el **menú principal**. Si pulsa sobre él se desplegará mostrando todas las [[desktops:cinnamon gecos aplicaciones|aplicaciones y componentes incluidos]]. Se encuentra dividido en:
+En la parte inferior de la pantalla se encuentra el panel y a la izquierda el **menú principal**. Si pulsa sobre él se desplegará mostrando todas las [desktops:cinnamon gecos aplicaciones|aplicaciones y componentes incluidos](https://github.com/gecos-team/gecos-doc/wiki/escritorio_Integral_Aplicaciones). Se encuentra dividido en:
 
-  * [[desktops:cinnamon gecos aplicaciones#Accesorios|Accesorios]]
-  * [[desktops:cinnamon gecos aplicaciones#Gráficos|Gráficos]]
-  * [[desktops:cinnamon gecos aplicaciones#Internet|Internet]]
-  * [[desktops:cinnamon gecos aplicaciones#Oficina|Oficina]]
-  * [[desktops:cinnamon gecos aplicaciones#Preferencias|Preferencias]]
-  * [[desktops:cinnamon gecos aplicaciones#Administración|Administración]]
-  * [[desktops:cinnamon gecos aplicaciones#Lugares|Lugares]]
-  * [[desktops:cinnamon gecos aplicaciones#Archivos recientes|Archivos recientes]]
+  * [Accesorios](https://github.com/gecos-team/gecos-doc/wiki/escritorio_Integral_Aplicaciones#Accesorios)
+  * [Gráficos](https://github.com/gecos-team/gecos-doc/wiki/escritorio_Integral_Aplicaciones#Gráficos)
+  * [Internet](https://github.com/gecos-team/gecos-doc/wiki/escritorio_Integral_Aplicaciones#Internet)
+  * [Oficina](https://github.com/gecos-team/gecos-doc/wiki/escritorio_Integral_Aplicaciones#Oficina)
+  * [Preferencias](https://github.com/gecos-team/gecos-doc/wiki/escritorio_Integral_Aplicaciones#Preferencias)
+  * [Administración](https://github.com/gecos-team/gecos-doc/wiki/escritorio_Integral_Aplicaciones#Administración)
+  * [Lugares](https://github.com/gecos-team/gecos-doc/wiki/escritorio_Integral_Aplicaciones#Lugares)
+  * [Archivos recientes](https://github.com/gecos-team/gecos-doc/wiki/escritorio_Integral_Aplicaciones#Archivos recientes)
 
 Navegue por ellos y descubra todas las aplicaciones disponibles. En la parte superior hay una **caja de búsqueda** donde puede teclear el nombre del programa que busque, si no recuerda en qué submenú se encuentra.
 
@@ -130,7 +130,7 @@ Por defecto, el escritorio trae un **panel** en la zona inferior de la pantalla.
 |  {{ :desktops:cinnamon-gecos-panel1.png?280 |}}  |  {{ :desktops:cinnamon-gecos-panel2.png?280 |}}  |
 |  Paso 1: Haciendo clic derecho sobre el\\ panel inferior puede acceder a su\\ configuración y agregar o quitar elementos.  |  Paso 2: Configuración del panel, ocultado\\ automático y su tamaño.  |
 
-# <a name="Menú"/>Applets #
+# <a name="Applets"/>Applets #
 
 Existe una gran variedad de //**applets**// o //**desklets**// que puede agregar a su escritorio. 
 
