@@ -98,7 +98,7 @@ Finalmente, deberá **aplicar los cambios** y **reiniciar** el puesto de trabajo
 
 Si revisa la interfaz de GECOS Centro de Control, podrá ver el puesto de trabajo dentro de la unidad organizativa elegida.
 <WRAP right round info 40%>
-Para controlar los puestos de trabajo consulte «[[gecoscc:indice|Manual de GECOS Centro de Control]]»
+Para controlar los puestos de trabajo consulte «[Manual de GECOS Centro de Control](https://github.com/gecos-team/gecos-doc/wiki/:gecoscc:indice)»
 </WRAP>
 |  {{ :gecos-tec:firstboot-gecoscc2.png?280 |}}  |
 |  El puesto de trabajo aparece en GECOS CC.  |
