@@ -26,7 +26,7 @@ Los **servicios que presta GECOS pueden ampliarse o adaptarse con facilidad** gr
 
 # Instalación de GECOS CC #
 {{ :gecoscc:gecoscc-vacia.png?300|Interfaz de GECOS Centro de Control recién instalado.}}
-El proceso de **instalación de GECOS Centro de Control** se ha probado en CentOS 6.5. Recuerde que la máquina debe tener unos requisitos mínimos. ([[:gecoscc:Instalar|Seguir leyendo...]])
+El proceso de **instalación de GECOS Centro de Control** se ha probado en CentOS 6.5. Recuerde que la máquina debe tener unos requisitos mínimos. ([Seguir leyendo...](https://github.com/gecos-team/gecos-doc/wiki/Instalación_GECOSCC)
 
 # Uso de la interfaz #
 
@@ -38,44 +38,44 @@ La pantalla principal se compone de cuatro zonas bien diferenciadas. En la izqui
 # Administradores #
 {{ :gecoscc:gecoscc-admin3.png?300|Control de administradores}}
 
-En esta pestaña situada en la zona superior derecha podrá gestionar los **administradores** de GECOS Centro de Control. Existen tres tipos con capacidades distintas. ([[:gecoscc:administradores|Seguir leyendo...]])
+En esta pestaña situada en la zona superior derecha podrá gestionar los **administradores** de GECOS Centro de Control. Existen tres tipos con capacidades distintas. ([Seguir leyendo...](https://github.com/gecos-team/gecos-doc/wiki/administradores))
 # Autoconfiguración #
 
-Para simplificar el [[gecos-tec:firstboot|primer arranque y configuración]] tras la instalación de GECOS en los puestos de trabajo, en GECOS Centro de Control dispone de un editor de **autoconfiguración** que permite almacenar parámetros comunes para descargarlos en los puestos de trabajo a través de la red. ([[:gecoscc:Autoconfig|Seguir leyendo...]])
+Para simplificar el [[gecos-tec:firstboot|primer arranque y configuración]] tras la instalación de GECOS en los puestos de trabajo, en GECOS Centro de Control dispone de un editor de **autoconfiguración** que permite almacenar parámetros comunes para descargarlos en los puestos de trabajo a través de la red. ([Seguir leyendo...](https://github.com/gecos-team/gecos-doc/wiki/Autoconfig))
 
 # Elementos #
 {{ :gecoscc:elementos.png?300|Elementos que se pueden añadir}}
 
 Los **elementos** disponibles en GECOS Centro de Control se clasifican en los siguientes tipos:
 
-  * **[[:gecoscc:Elementos#Puestos de trabajo|Puestos de trabajo]]**: las máquinas donde se identifican y trabajan los usuarios. Estos elementos son creados automáticamente cuando un puesto de trabajo se vincula con GECOS Centro de Control.
-  * **[[:gecoscc:Elementos#Usuarios|Usuarios]]**: las personas que pueden identificarse y trabajar en los puestos de trabajo.
-  * **[[:gecoscc:Elementos#Unidades organizativas|Unidades organizativas]]**: estructura que contiene a los demás elementos.
-  * **[[:gecoscc:Elementos#Grupos|Grupos]]**: estructura para organizar elementos que compartan alguna característica.
-  * **[[:gecoscc:Elementos#Impresoras|Impresoras]]**: dispositivos de impresión.
-  * **[[:gecoscc:Elementos#Almacenamientos remotos|Almacenamientos remotos]]**: sistemas de almacenamiento en red.
-  * **[[:gecoscc:Elementos#Repositorios de software|Repositorios de software]]**: catálogos de aplicaciones para su uso por los puestos de trabajo.
+  * **[Puestos de trabajo](https://github.com/gecos-team/gecos-doc/wiki/Elementos#Puestos_Trabajo)**: las máquinas donde se identifican y trabajan los usuarios. Estos elementos son creados automáticamente cuando un puesto de trabajo se vincula con GECOS Centro de Control.
+  * **[Usuarios](https://github.com/gecos-team/gecos-doc/wiki/Elementos#Usuarios)**: las personas que pueden identificarse y trabajar en los puestos de trabajo.
+  * **[Unidades organizativas](https://github.com/gecos-team/gecos-doc/wiki/Elementos#UnidadesOrganizativas)**: estructura que contiene a los demás elementos.
+  * **[Grupos](https://github.com/gecos-team/gecos-doc/wiki/Elementos#Grupos)**: estructura para organizar elementos que compartan alguna característica.
+  * **[Impresoras](https://github.com/gecos-team/gecos-doc/wiki/Elementos#Impresoras)**: dispositivos de impresión.
+  * **[Almacenamientos remotos](https://github.com/gecos-team/gecos-doc/wiki/Elementos#AlmacenamientosRemotos)**: sistemas de almacenamiento en red.
+  * **[Repositorios de software](https://github.com/gecos-team/gecos-doc/wiki/Elementos#RepositoriosSoftware)**: catálogos de aplicaciones para su uso por los puestos de trabajo.
 
-Puede organizarlos a su vez en unidades organizativas y grupos conformando un árbol. Podrá aplicar políticas sobre ellos individualmente o sobre conjuntos de ellos. ([[:gecoscc:elementos|Seguir leyendo...]])
+Puede organizarlos a su vez en unidades organizativas y grupos conformando un árbol. Podrá aplicar políticas sobre ellos individualmente o sobre conjuntos de ellos. ([Seguir leyendo...](https://github.com/gecos-team/gecos-doc/wiki/Elementos))
 # Políticas #
 {{ :gecoscc:políticas:gecoscc-filebrowser.png?300|Ejemplo de política}}
 Las **políticas** son instrucciones y parámetros que se aplican a un puesto de trabajo (u otros elementos o grupos de ellos) para hacer que se comporten de una manera determinada. Están clasificadas en:
 
-  * **[[:gecoscc:politicas#Control de puestos|Control de puestos]]**: fondos de escritorio, operaciones con ficheros, usuarios y grupos, lanzamiento de scripts, sincronización de fecha y hora, etc.
-  * **[[:gecoscc:politicas#Control de usuarios|Control de usuarios]]**: modificación de menú, lanzadores, panel, navegador web y más.
-  * **[[:gecoscc:politicas#Control de software|Control de software]]**: actualizaciones automáticas, instalación y desinstalación de aplicaciones, configuraciones especiales y fuentes de software.
-  * **[[:gecoscc:politicas#Control de redes|Control de redes]]**: configuración de conexiones.
-  * **[[:gecoscc:politicas#Control de impresoras|Control de impresoras]]**: configuración de impresión.
-  * **[[:gecoscc:politicas#Visibilidad|Visibilidad]]**: control de la visibilidad de impresoras, repositorios, almacenamientos externos por otros elementos.
-  * **[[:gecoscc:politicas#Otras|Otras]]**: políticas usadas internamente por GECOS.
+  * **[Control de puestos](https://github.com/gecos-team/gecos-doc/wiki/Politicas#politicas)**: fondos de escritorio, operaciones con ficheros, usuarios y grupos, lanzamiento de scripts, sincronización de fecha y hora, etc.
+  * **[Control de usuarios](https://github.com/gecos-team/gecos-doc/wiki/Politicas#ControlUsuarios)**: modificación de menú, lanzadores, panel, navegador web y más.
+  * **[Control de software](https://github.com/gecos-team/gecos-doc/wiki/Politicas#ControlSoftware)**: actualizaciones automáticas, instalación y desinstalación de aplicaciones, configuraciones especiales y fuentes de software.
+  * **[Control de redes](https://github.com/gecos-team/gecos-doc/wiki/Politicas#ControlRedes)**: configuración de conexiones.
+  * **[Control de impresoras](https://github.com/gecos-team/gecos-doc/wiki/Politicas#ControlImpresoras)**: configuración de impresión.
+  * **[Visibilidad](https://github.com/gecos-team/gecos-doc/wiki/Politicas#Visibilidad)**: control de la visibilidad de impresoras, repositorios, almacenamientos externos por otros elementos.
+  * **[Otras](https://github.com/gecos-team/gecos-doc/wiki/Politicas#Otras)**: políticas usadas internamente por GECOS.
 
-GECOS es software libre. Usted puede desarrollar nuevas políticas o adaptar las existentes. Durante la gestión de su parque informático con GECOS Centro de Control se encontrará con una serie de [[:gecoscc:politicas#Conceptos|conceptos]] que conviene conocer. ([[:gecoscc:políticas|Seguir leyendo...]])
+GECOS es software libre. Usted puede desarrollar nuevas políticas o adaptar las existentes. Durante la gestión de su parque informático con GECOS Centro de Control se encontrará con una serie de [Conceptos](https://github.com/gecos-team/gecos-doc/wiki/Politicas#Conceptos) que conviene conocer. ([Seguir leyendo...](https://github.com/gecos-team/gecos-doc/wiki/Politicas))
 
 # Eventos y cola #
 {{ :gecoscc:gecoscc-eventoscola.png?300|}}
 GECOS Centro de Control mantiene un registro de **eventos y cola** visible en la parte inferior izquierda de la interfaz. Podrá ver las políticas, los elementos a los que afectan y su estado.
 
-Dispone de dos botones, uno para actualizar el progreso y otro para ampliar la zona a pantalla completa. Si pulsa en este último, podrá observar el registro con todos sus campos y una serie de filtros que le ayudarán a conocer de un vistazo el estado de la red. ([[:gecoscc:eventos_y_cola|Seguir leyendo...]])
+Dispone de dos botones, uno para actualizar el progreso y otro para ampliar la zona a pantalla completa. Si pulsa en este último, podrá observar el registro con todos sus campos y una serie de filtros que le ayudarán a conocer de un vistazo el estado de la red. ([Seguir leyendo...](https://github.com/gecos-team/gecos-doc/wiki/Tareas))
 
 # Informes #
 {{ :gecoscc:gecoscc-informe.png?300|}}
