@@ -48,7 +48,7 @@ Puede **probar GECOS** en su equipo **sin necesidad de instalarlo** y **sin ries
 
 # <a name="instalacion_de_gecos">Instalación de GECOS
 
-La **instalación de GECOS** es sencilla, un asistente le guiará a través de todo el proceso. Se le pedirá que indique el idioma, en que zona del disco duro se instalará, franja horaria, distribución de teclado y otras opciones. ([Seguir leyendo...](https://github.com/gecos-team/gecos-doc/wiki/Instalacion_GECOS))
+La **instalación de GECOS** es sencilla, un asistente le guiará a través de todo el proceso. Se le pedirá que indique el idioma, en que zona del disco duro se instalará, franja horaria, distribución de teclado y otras opciones. ([Seguir leyendo...](https://github.com/gecos-team/gecos-doc/wiki/Probar_GECOS_sin_instalarlo#Instalar))
 
 # Primer arranque y configuración #
 {{ :gecos-tec:firstboot-network.png?250|Asistente de Configuración de GECOS}}
@@ -73,10 +73,10 @@ Para la **actualización del sistema** a una nueva versión de GECOS deberá seg
 # Solución de problemas #
 
 Durante el uso del sistema se le puede presentar algún problema. A continuación se describen posibles **soluciones a los problemas** más frecuentes:
-  * **[Problemas de pantalla](https://github.com/gecos-team/gecos-doc/wiki/Problemas_pantalla)**
-  * **[Problemas de red](https://github.com/gecos-team/gecos-doc/wiki/Problemas_red)**
-  * **[Problemas de rendimiento](https://github.com/gecos-team/gecos-doc/wiki/Problemas_rendimiento)**
-  * **[Problemas de sonido](https://github.com/gecos-team/gecos-doc/wiki/Problemas_sonido)**
+  * **[Problemas de pantalla](https://github.com/gecos-team/gecos-doc/wiki/Soluci%C3%B3nProblemas#Problemas_pantalla)**
+  * **[Problemas de red](https://github.com/gecos-team/gecos-doc/wiki/Soluci%C3%B3nProblemas#Problemas_red)**
+  * **[Problemas de rendimiento](https://github.com/gecos-team/gecos-doc/wiki/Soluci%C3%B3nProblemas#Problemas_rendimiento)**
+  * **[Problemas de sonido](https://github.com/gecos-team/gecos-doc/wiki/Soluci%C3%B3nProblemas#Problemas_sonido)**
 
 También le proporcionamos unas nociones de [comandos útiles para diagnóstico](https://github.com/gecos-team/gecos-doc/wiki/solucion_problemas). Para problemas no incluidos en este manual puede consultar la ayuda de cada aplicación (disponible generalmente en el **menú Ayuda** o pulsando la tecla **F1**). También puede preguntar en los [foros](http://www.guadalinex.org/participa/foros).
 
