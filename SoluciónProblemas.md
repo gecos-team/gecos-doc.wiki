@@ -2,7 +2,7 @@
 
 Durante el uso del sistema se le puede presentar algún problema, bien relacionado con la pantalla, redes, el rendimiento del equipo, sonido u otros. A continuación se describen posibles **soluciones a los problemas** más frecuentes y unas nociones sobre comandos y herramientas de diagnóstico que le serán útiles en estas tareas.
 
-# Problemas de pantalla #
+# <a name="Problemas de pantalla" />Problemas de pantalla #
 
 Los **problemas de pantalla** pueden estar relacionados con los drivers, la resolución y la aceleración.
 
@@ -34,7 +34,7 @@ Puede modificar la **resolución** de pantalla y la tasa de refresco desde el me
 |  Paso 1: Vaya a «Ajustes de monitor» en el menú «Preferencias».  |  Paso 2: Elija la resolución y la tasa de refresco en el desplegable.  |  Otra opción es usar el comando <code>xrandr</code>.  |
 
 También es posible hacerlo con el comando <code>xrandr</code> desde la consola. Para ello debe indicar el monitor afectado y la nueva resolución, por ejemplo: <code><nowiki>xrandr --output default --mode 1024x768</nowiki></code>.
-# Problemas de red #
+# <a name="Problemas de red" />Problemas de red #
 
 Entre los **problemas de red** más comunes está el que no funcione la conexión ethernet o wifi, que puede estar causado porque el sistema no haya reconocido la tarjeta o que no esté bien configurada. También a veces aún existiendo una conexión establecida, pueden no funcionar las páginas web, el correo, etc. A continuación se explican algunas nociones para diagnóstico de red y configuración de redes.
 
@@ -67,7 +67,7 @@ El **comando <code>ping</code>** sirve para comprobar si un equipo de la red loc
 
 Deberían ir apareciendo líneas indicando los milisegundos que tarda en llegar la señal. Basta dejar funcionando el comando unos segundos para ver este proceso y terminarlo con la combinación de teclas <code>Ctrl-C</code>. El resumen final debería indicar que se han perdido el 0% de los paquetes (0% packet loss) o un porcentaje muy bajo, ya que si es medio o alto significará que la conexión no es estable.
 
-# Problemas de rendimiento #
+# <a name="Problemas de rendimiento" />Problemas de rendimiento #
 
 Los **problemas de rendimiento** pueden estar relacionados con algún proceso que esté consumiendo demasiados ciclos de CPU, memoria o que se haya quedado bloqueado. Puede bajarle la prioridad para que no afecte a los demás procesos o también detenerlo, finalizarlo o matarlo.
 
@@ -109,7 +109,7 @@ Una vez dentro de <code>top</code> si presiona las siguientes teclas podrá real
 
 Si el sistema se ha vuelto inestable y el escritorio gráfico no responde, puede intentar cambiar a modo consola abriendo una <code>tty</code>. Esto se hace con la combinación de teclas <code>Ctrl-Alt-F1</code> (desde F1 hasta F6) y podrá introducir comandos para cerrar los procesos que estén provocando los problemas. Si en algún momento quiere volver al escritorio gráfico, use <code>Ctrl-Alt-F7</code>.
 
-# Problemas de sonido #
+# <a name="Problemas de sonido" />Problemas de sonido #
 
 No suelen producirse muchos **problemas de sonido**, ya que la mayoría de las tarjetas de sonido son configuradas automáticamente durante la instalación. Si no es así, puede conocer el modelo exacto de su tarjeta con el comando <code>lspci</code>, en las entradas que comienzan por «Audio». Con esto podrá buscar una solución específica para su tarjeta.
 
