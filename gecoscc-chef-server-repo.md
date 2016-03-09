@@ -13,7 +13,7 @@ Repositorio del instalador del Centro de Control GECOS.
   * Carga los cookbooks de GECOS en el Centro de Control
 
 
-<code>gecoscc-chef-server-repo/cookbooks/</code> contiene los cookbooks que realizan la instalación y configuración de cada servicio necesario. Son enlaces a submódulos de git con versiones concretas de estos cookbooks.
+<code>gecoscc-chef-server-repo/cookbooks/</code>contiene los cookbooks que realizan la instalación y configuración de cada servicio necesario. Son enlaces a submódulos de git con versiones concretas de estos cookbooks.
 
 
 
