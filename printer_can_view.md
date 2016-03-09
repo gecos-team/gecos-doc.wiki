@@ -2,7 +2,7 @@
 
 # Impresoras disponibles #
 
-La política **Impresoras disponibles** permite configurar una o varias [impresoras](https://github.com/gecos-team/gecos-doc/wiki/impresoras)para que se encuentre disponible para el uso en un puesto o conjunto de puestos. Se mostrará un desplegable con las impresoras que haya creado y que se puedan [visibilizar](https://github.com/gecos-team/gecos-doc/wiki/elementos#visibilizar) desde ese lugar del árbol.
+La política **Impresoras disponibles** permite configurar una o varias [impresoras](https://github.com/gecos-team/gecos-doc/wiki/elementos#impresoras)para que se encuentre disponible para el uso en un puesto o conjunto de puestos. Se mostrará un desplegable con las impresoras que haya creado y que se puedan [visibilizar](https://github.com/gecos-team/gecos-doc/wiki/elementos#visibilizar) desde ese lugar del árbol.
 
 # Asistente #
 
