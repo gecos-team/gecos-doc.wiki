@@ -40,11 +40,11 @@ En caso de que la suma de verificación no coincida, deberá volver a bajar el f
 
 # Grabación en un DVD o memoria USB #
 
-**Antes de [probar](#probar_gecos_sin_instalarlo) o [instalar GECOS]](#instalacion_de_gecos)** en su equipo, necesita **grabar** en un [DVD](https://github.com/gecos-team/gecos-doc/wiki/opcion_1grabacion_en_un_dvd) o [memoria USB](https://github.com/gecos-team/gecos-doc/wiki/memoria_usb) el fichero **.iso** que ha descargado. No sirve arrastrar directamente el fichero al dispositivo, debe grabarlo de un modo especial. ([Seguir leyendo...](https://github.com/gecos-team/gecos-doc/wiki/grabar_en_un_soporte))
+**Antes de [probar](#probar_gecos_sin_instalarlo) o [instalar GECOS](#instalacion_de_gecos)** en su equipo, necesita **grabar** en un [DVD](https://github.com/gecos-team/gecos-doc/wiki/opcion_1grabacion_en_un_dvd#opcion_1grabacion_en_un_dvd) o [memoria USB](https://github.com/gecos-team/gecos-doc/wiki/opcion_1grabacion_en_un_dvd#opcion_2grabacion_en_una_memoria_usb) el fichero **.iso** que ha descargado. No sirve arrastrar directamente el fichero al dispositivo, debe grabarlo de un modo especial. ([Seguir leyendo...](https://github.com/gecos-team/gecos-doc/wiki/opcion_1grabacion_en_un_dvd))
 
 # <a name="probar_gecos_sin_instalarlo"></a>Probar GECOS sin instalarlo
 {{ :gecos-tec:probar-gecos-lite1.png?250|Puede escoger entre probar o instalar GECOS}}
-Puede **probar GECOS** en su equipo **sin necesidad de instalarlo** y **sin riesgo** alguno. Esto puede servirle para comprobar que GECOS es compatible con su ordenador o simplemente para descubrir cómo es el sistema operativo. ([Seguir leyendo...](https://github.com/gecos-team/gecos-doc/wiki/Probar_GECOS_sin_instalarlo)
+Puede **probar GECOS** en su equipo **sin necesidad de instalarlo** y **sin riesgo** alguno. Esto puede servirle para comprobar que GECOS es compatible con su ordenador o simplemente para descubrir cómo es el sistema operativo. ([Seguir leyendo...](https://github.com/gecos-team/gecos-doc/wiki/Probar_GECOS_sin_instalarlo))
 
 # <a name="instalacion_de_gecos">Instalación de GECOS
 
