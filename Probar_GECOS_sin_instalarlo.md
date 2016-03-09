@@ -16,4 +16,4 @@ Si tras probar GECOS le ha gustado y quiere instalarlo en su equipo, en el escri
 # Versión Integral #
 
 |  {{ :gecos-tec:probar-gecos-integral1.png?280 |}}  |  {{ :gecos-tec:probar-gecos-integral2.png?280 |}}  |  {{ :gecos-tec:probar-gecos-integral3.png?280 |}}  |
-|  Paso 1: Escoja la opción «Probar GECOS».  |  Paso 2: En unos momentos aparecerá el \\ [escritorio Integral](https://github.com/gecos-team/gecos-doc/wiki/escritorio_Integral).  |  Paso 3: Haga pruebas, abra aplicaciones, explore los menús, etc.  |
+|  Paso 1: Escoja la opción «Probar GECOS».  |  Paso 2: En unos momentos aparecerá el \\ [escritorio Integral](https://github.com/gecos-team/gecos-doc/wiki/escritorio_Integral_Completo).  |  Paso 3: Haga pruebas, abra aplicaciones, explore los menús, etc.  |
