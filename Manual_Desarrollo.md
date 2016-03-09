@@ -14,10 +14,10 @@ Los repositorios de desarrollo se encuentran en [Github](https://github.com/geco
 # 1.2 Instalador y cookbooks (GCC) #
 
 ^  Repositorio  ^ Descripción ^ Tag ^
-|  **[gecoscc-chef-server-repo]()**  | Repositorio con todos los componentes necesarios para instalar un GCC | 0.7.0 |
-|  **[cookbook-gecosccui]()**  | Cookbook de instalación de la interfaz de usuario GCC | 0.7.0 |
-|  **[gecoscc-chef-server-cookbook]()**  | Cookbook de instalación del servidor de chef | 0.1.1 |
-|  **[gecos-workstation-management-cookbook]()**  | Cookbook para administrar puestos. Configuraciones de red, escritorio, repositorios, etc | 0.3.9 |
+|  **[gecoscc-chef-server-repo](https://github.com/gecos-team/gecos-doc/wiki/gecoscc-chef-server-repo)**  | Repositorio con todos los componentes necesarios para instalar un GCC | 0.7.0 |
+|  **[cookbook-gecosccui](https://github.com/gecos-team/gecos-doc/wiki/cookbook-gecosccui)**  | Cookbook de instalación de la interfaz de usuario GCC | 0.7.0 |
+|  **[gecoscc-chef-server-cookbook](https://github.com/gecos-team/gecos-doc/wiki/gecoscc-chef-server-cookbook)**  | Cookbook de instalación del servidor de chef | 0.1.1 |
+|  **[gecos-workstation-management-cookbook](https://github.com/gecos-team/gecos-doc/wiki/gecos-workstation-management-cookbook)**  | Cookbook para administrar puestos. Configuraciones de red, escritorio, repositorios, etc | 0.3.9 |
 |  **[gecos-workstation-ohai-cookbook](https://github.com/gecos-team/gecos-workstation-ohai-cookbook)**  | Cookbook para obtener los datos de un puesto: RAM, CPU, distribución, etc | 1.9.5 |
 
 # 1.3 Paquetes de asistentes #
