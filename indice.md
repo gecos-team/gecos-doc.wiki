@@ -42,11 +42,11 @@ En caso de que la suma de verificación no coincida, deberá volver a bajar el f
 
 **Antes de [probar](#probar_gecos_sin_instalarlo) o [instalar GECOS]](#instalacion_de_gecos)** en su equipo, necesita **grabar** en un [DVD](https://github.com/gecos-team/gecos-doc/wiki/opcion_1grabacion_en_un_dvd) o [memoria USB](https://github.com/gecos-team/gecos-doc/wiki/memoria_usb) el fichero **.iso** que ha descargado. No sirve arrastrar directamente el fichero al dispositivo, debe grabarlo de un modo especial. ([Seguir leyendo...](https://github.com/gecos-team/gecos-doc/wiki/grabar_en_un_soporte))
 
-# Probar GECOS sin instalarlo  {#probar_gecos_sin_instalarlo}
+# <a name="probar_gecos_sin_instalarlo"></a>Probar GECOS sin instalarlo
 {{ :gecos-tec:probar-gecos-lite1.png?250|Puede escoger entre probar o instalar GECOS}}
 Puede **probar GECOS** en su equipo **sin necesidad de instalarlo** y **sin riesgo** alguno. Esto puede servirle para comprobar que GECOS es compatible con su ordenador o simplemente para descubrir cómo es el sistema operativo. ([Seguir leyendo...](https://github.com/gecos-team/gecos-doc/wiki/Probar_GECOS_sin_instalarlo)
 
-# Instalación de GECOS # {#instalacion_de_gecos}
+# <a name="instalacion_de_gecos">Instalación de GECOS # 
 
 La **instalación de GECOS** es sencilla, un asistente le guiará a través de todo el proceso. Se le pedirá que indique el idioma, en que zona del disco duro se instalará, franja horaria, distribución de teclado y otras opciones. ([Seguir leyendo...](https://github.com/gecos-team/gecos-doc/wiki/Instalacion_GECOS))
 
@@ -54,7 +54,7 @@ La **instalación de GECOS** es sencilla, un asistente le guiará a través de t
 {{ :gecos-tec:firstboot-network.png?250|Asistente de Configuración de GECOS}}
 Cuando haya instalado GECOS en el puesto de trabajo y reinicie por primera vez, se mostrará automáticamente el **Asistente de Configuración de GECOS**. Este asistente le ayudará a incluir el equipo nuevo en la red de su organización, vinculándolo a un servidor de credenciales (LDAP o Directorio Activo) y/o a un servidor GECOS. ([Seguir leyendo...](https://github.com/gecos-team/gecos-doc/wiki/Primer_arranque_configuracion))
 
-# Instalación de aplicaciones # {#instalación_de_aplicaciones}
+# <a name="instalación_de_aplicaciones">Instalación de aplicaciones # 
 
 La **instalación de aplicaciones** es sencilla y puede realizarse de varias maneras. Con **GECOS Control Center** puede hacerlo de forma remota. Si desea hacerlo localmente, de forma visual puede usar **Synaptic** o **gdebi-gtk**, mientras que si prefiere la **consola** puede emplear el comando **apt-get** o **gdebi**. ([Seguir leyendo...](https://github.com/gecos-team/gecos-doc/wiki/Instalacion_aplicaciones))
 
@@ -73,10 +73,10 @@ Para la **actualización del sistema** a una nueva versión de GECOS deberá seg
 # Solución de problemas #
 
 Durante el uso del sistema se le puede presentar algún problema. A continuación se describen posibles **soluciones a los problemas** más frecuentes:
-  ' **[Problemas de pantalla](https://github.com/gecos-team/gecos-doc/wiki/Problemas_pantalla)**
-  ' **[Problemas de red](https://github.com/gecos-team/gecos-doc/wiki/Problemas_red)**
-  ' **[Problemas de rendimiento](https://github.com/gecos-team/gecos-doc/wiki/Problemas_rendimiento)**
-  ' **[Problemas de sonido](https://github.com/gecos-team/gecos-doc/wiki/Problemas_sonido)**
+  * **[Problemas de pantalla](https://github.com/gecos-team/gecos-doc/wiki/Problemas_pantalla)**
+  * **[Problemas de red](https://github.com/gecos-team/gecos-doc/wiki/Problemas_red)**
+  * **[Problemas de rendimiento](https://github.com/gecos-team/gecos-doc/wiki/Problemas_rendimiento)**
+  * **[Problemas de sonido](https://github.com/gecos-team/gecos-doc/wiki/Problemas_sonido)**
 
 También le proporcionamos unas nociones de [comandos útiles para diagnóstico](https://github.com/gecos-team/gecos-doc/wiki/solucion_problemas). Para problemas no incluidos en este manual puede consultar la ayuda de cada aplicación (disponible generalmente en el **menú Ayuda** o pulsando la tecla **F1**). También puede preguntar en los [foros](http://www.guadalinex.org/participa/foros).
 
