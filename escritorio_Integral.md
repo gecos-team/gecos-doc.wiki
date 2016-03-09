@@ -69,7 +69,7 @@ Los **iconos o lanzadores** permiten abrir aplicaciones rápidamente. Puede crea
 |  En ambos casos los lanzadores quedarán\\ agregados al escritorio.  |
 # <a name="Menú" />Menú #
 {{ :desktops:cinnamon-gecos-menu.png?300|}}
-En la parte inferior de la pantalla se encuentra el panel y a la izquierda el **menú principal**. Si pulsa sobre él se desplegará mostrando todas las [desktops:cinnamon gecos aplicaciones|aplicaciones y componentes incluidos](https://github.com/gecos-team/gecos-doc/wiki/escritorio_Integral_Aplicaciones). Se encuentra dividido en:
+En la parte inferior de la pantalla se encuentra el panel y a la izquierda el **menú principal**. Si pulsa sobre él se desplegará mostrando todas las [aplicaciones y componentes incluidos](https://github.com/gecos-team/gecos-doc/wiki/escritorio_Integral_Aplicaciones). Se encuentra dividido en:
 
   * [Accesorios](https://github.com/gecos-team/gecos-doc/wiki/escritorio_Integral_Aplicaciones#Accesorios)
   * [Gráficos](https://github.com/gecos-team/gecos-doc/wiki/escritorio_Integral_Aplicaciones#Gráficos)
@@ -84,7 +84,7 @@ Navegue por ellos y descubra todas las aplicaciones disponibles. En la parte sup
 
 Finalmente en la izquierda hay un **menú flotante** con accesos a Mozilla Firefox, el gestor de archivos, Mozilla Thunderbird, bloquear pantalla, cerrar sesión y salir.
 
-# Navegación de carpetas #
+# <a name="Navegacion"/>Navegación de carpetas #
 {{ :desktops:cinnamon-gecos-archivos.png?280|}}
 Con el gestor de archivos **Nemo** podrá **navegar sus carpetas** y hacer operaciones con sus ficheros. Su directorio personal se encuentra en la ruta ''/home/nombredeusuario'' (siendo ''nombredeusuario'' el nombre que escogió durante la instalación). Dentro de este directorio, que se mostrará al abrir el gestor de archivos, existe una estructura de carpetas que puede servirle para organizar sus ficheros, aunque si no le gusta puede modificarla completamente.
 
