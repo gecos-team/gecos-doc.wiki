@@ -36,9 +36,9 @@ A la hora de **particionar** su disco duro, tenga cuidado de **no borrar ninguna
 |  {{ :gecos-tec:gecos-instalar-lite10.png?280 |}}  |  {{ :gecos-tec:gecos-instalar-lite11.png?280 |}}  |  {{ :gecos-tec:gecos-instalar-lite12.png?280 |}}  |
 |  Paso 10: Le pedirá que retire el DVD o la memoria USB y pulse la tecla «intro».  |  Paso 11: Una vez haya reiniciado, le pedirá su usuario y contraseña.  |  Paso 12: Si los introduce correctamente, en breve podrá ver el escritorio LXDE de GECOS.  |
 
-Para aprender a manejar este escritorio, vaya a la sección «[[desktops:lite gecos|Escritorio Lite]]».
+Para aprender a manejar este escritorio, vaya a la sección «[Escritorio Lite](https://github.com/gecos-team/gecos-doc/wiki/escritorio_Lite)».
 # Versión Integral #
 
 El procedimiento para **instalar la versión Integral** es exactamente el mismo, pero al final del proceso se mostrará el escritorio Cinnamon.
 
-Para aprender a utilizar este escritorio, vaya a la sección «[[desktops:integral gecos|Escritorio Integral]]».
+Para aprender a utilizar este escritorio, vaya a la sección «[Escritorio Integral](https://github.com/gecos-team/gecos-doc/wiki/escritorio_Integral)».
