@@ -65,7 +65,7 @@ A continuación se detallan las políticas y una descripción con las acciones q
 ^  Política  ^  Descripción  ^
 |  **[user_launchers](https://github.com/gecos-team/gecos-doc/wiki/Politicasuser_launchers)**  | Establece **lanzadores de aplicaciones** en el escritorio. |
 |  **[user_alerts](https://github.com/gecos-team/gecos-doc/wiki/Politicasuser_alerts)**  | Establece **mensajes de alerta** para el usuario. |
-|  **[storage_can_view](https://github.com/gecos-team/gecos-doc/wiki/Politicasstorage_can_view)**  | Establece para un usuario o grupo la visibilidad de un **[[:gecoscc:elementos#almacenamientos_remotos|almacenamiento remoto](https://github.com/gecos-team/gecos-doc/wiki/Politicasalmacenamiento_remoto)**. |
+|  **[storage_can_view](https://github.com/gecos-team/gecos-doc/wiki/Politicasstorage_can_view)**  | Establece para un usuario o grupo la visibilidad de un **[almacenamiento remoto](https://github.com/gecos-team/gecos-doc/wiki/Politicasalmacenamiento_remoto)**. |
 |  **[autostart_applications](https://github.com/gecos-team/gecos-doc/wiki/Politicasautostart_applications)**  | Añade **aplicaciones al inicio**. |
 |  **[folder_sync](https://github.com/gecos-team/gecos-doc/wiki/Politicasfolder_sync)**  | **Sincroniza** los contenidos locales de un usuario con una unidad en red. |
 |  **[user_modify_nm](https://github.com/gecos-team/gecos-doc/wiki/Politicasuser_modify_nm)**  | Establece **Permisos de red** al usuario. |
