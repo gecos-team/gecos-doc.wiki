@@ -91,7 +91,7 @@ A continuación se detallan las políticas y una descripción con las acciones q
 |  **[package](https://github.com/gecos-team/gecos-doc/wiki/politicas#Package)**  | Instala o desinstala **paquetes** de software. |
 |  **[package_profile](https://github.com/gecos-team/gecos-doc/wiki/politicaspackage_profile)**  | Instala o desinstala **paquetes** de software. |
 |  **[app_config](https://github.com/gecos-team/gecos-doc/wiki/politicasapp_config)**  | Establece **configuraciones especiales** para determinadas aplicaciones. |
-|  **[available_repositories](https://github.com/gecos-team/gecos-doc/wiki/politicasavailable_repositories)**  | Establece para un puesto de trabajo, unidad organizativa o grupo la visibilidad de un **[repositorio de software](https://github.com/gecos-team/gecos-doc/wiki/politicasrepositorio de software)**. |
+|  **[available_repositories](https://github.com/gecos-team/gecos-doc/wiki/repository_can_view)**  | Establece para un puesto de trabajo, unidad organizativa o grupo la visibilidad de un **[repositorio de software](https://github.com/gecos-team/gecos-doc/wiki/elementos#Repositorio)**. |
 
 
 # <a name="redes"/>Control de redes #
