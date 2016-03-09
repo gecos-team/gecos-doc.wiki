@@ -130,7 +130,7 @@ Si dispone de **varias tarjetas** de sonido, por ejemplo una interna o integrada
 |  Selección del «Dispositivo de salida». En\\ este caso sólo hay una opción disponible.  |
 
 
-# Comandos para diagnóstico #
+# <a name="Comandos para diagnóstico"/>Comandos para diagnóstico #
 
 Entre los **comandos para diagnóstico** que le pueden resultar útiles a la hora de resolver problemas, se encuentran los siguientes:
 
