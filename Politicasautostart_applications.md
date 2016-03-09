@@ -11,7 +11,7 @@ La política **Aplicaciones que se ejecutarán al inicio** permite añadir **apl
 
 # Parámetros #
 <WRAP right round info 30%>
-Políticas relacionadas:  [[:gecoscc:políticas:scripts_launch|scripts_launch]]
+Políticas relacionadas:  [scripts_launch](https://github.com/gecos-team/gecos-doc/wiki/politicasScripts_launch)
 </WRAP>
 ^  Parámetro  ^ Descripción ^
 |  **Aplicaciones**  | Nombres de los ficheros de tipo ''.desktop'' (incluyendo dicha extensión) de las aplicaciones a lanzar durante el inicio. |
