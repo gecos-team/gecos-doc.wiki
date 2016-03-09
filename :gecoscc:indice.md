@@ -41,7 +41,7 @@ La pantalla principal se compone de cuatro zonas bien diferenciadas. En la izqui
 En esta pestaña situada en la zona superior derecha podrá gestionar los **administradores** de GECOS Centro de Control. Existen tres tipos con capacidades distintas. ([Seguir leyendo...](https://github.com/gecos-team/gecos-doc/wiki/administradores))
 # Autoconfiguración #
 
-Para simplificar el [[gecos-tec:firstboot|primer arranque y configuración]] tras la instalación de GECOS en los puestos de trabajo, en GECOS Centro de Control dispone de un editor de **autoconfiguración** que permite almacenar parámetros comunes para descargarlos en los puestos de trabajo a través de la red. ([Seguir leyendo...](https://github.com/gecos-team/gecos-doc/wiki/Autoconfig))
+Para simplificar el [primer arranque y configuración](https://github.com/gecos-team/gecos-doc/wiki/firstboot) tras la instalación de GECOS en los puestos de trabajo, en GECOS Centro de Control dispone de un editor de **autoconfiguración** que permite almacenar parámetros comunes para descargarlos en los puestos de trabajo a través de la red. ([Seguir leyendo...](https://github.com/gecos-team/gecos-doc/wiki/Autoconfig))
 
 # Elementos #
 {{ :gecoscc:elementos.png?300|Elementos que se pueden añadir}}
