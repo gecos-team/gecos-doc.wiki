@@ -26,7 +26,7 @@ Los **servicios que presta GECOS pueden ampliarse o adaptarse con facilidad** gr
 
 # Instalación de GECOS CC #
 {{ :gecoscc:gecoscc-vacia.png?300|Interfaz de GECOS Centro de Control recién instalado.}}
-El proceso de **instalación de GECOS Centro de Control** se ha probado en CentOS 6.5. Recuerde que la máquina debe tener unos requisitos mínimos. ([Seguir leyendo...](https://github.com/gecos-team/gecos-doc/wiki/Instalación_GECOSCC)
+El proceso de **instalación de GECOS Centro de Control** se ha probado en CentOS 6.5. Recuerde que la máquina debe tener unos requisitos mínimos. ([Seguir leyendo...](https://github.com/gecos-team/gecos-doc/wiki/Instalación_GECOSCC))
 
 # Uso de la interfaz #
 
