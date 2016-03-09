@@ -19,20 +19,20 @@ Existen **dos versiones de GECOS** disponibles, una **ligera** o **Lite** para e
 # ¿Cómo conseguir GECOS? #
 
 <WRAP right round download 30%>
-[[http://www.guadalinex.org/descargador/index.php?nombre=GECOS-v2-32B-latest.iso|Descargar GECOS v2]]
+[Descargar GECOS v2](http://www.guadalinex.org/descargador/index.php?nombre=GECOS-v2-32B-latest.iso)
 </WRAP>
 
-**GECOS se encuentra disponible gratuitamente para ser descargado.** En la [[http://www.guadalinex.org/descargador/index.php?nombre=GECOS-v2-32B-latest.iso|dirección de descarga]] encontrará los archivos necesarios para la instalación.
+**GECOS se encuentra disponible gratuitamente para ser descargado.** En la [dirección de descarga](http://www.guadalinex.org/descargador/index.php?nombre=GECOS-v2-32B-latest.iso) encontrará los archivos necesarios para la instalación.
 
-El más importante es el fichero **.iso** que contiene el sistema operativo y las aplicaciones. Se puede [grabar en un DVD](https://github.com/gecos-team/gecos-doc/wiki/grabar_en_un_DVD) o en una [memoria USB](https://github.com/gecos-team/gecos-doc/wiki/hh) y puede instalarlo en tantos ordenadores como desee.
+El más importante es el fichero **.iso** que contiene el sistema operativo y las aplicaciones. Se puede [grabar en un DVD](https://github.com/gecos-team/gecos-doc/wiki/grabar_en_un_DVD) o en una [memoria USB](https://github.com/gecos-team/gecos-doc/wiki/memoria_usb) y puede instalarlo en tantos ordenadores como desee.
 
 Con la suma de verificación **MD5SUM** podrá comprobar que la descarga ha sido correcta.
 
 # Comprobación de la suma de verificación #
 
-Antes de grabar el fichero **.iso** descargado, es recomendable **comprobar que la suma de verificación** (o //hash// [[wp>es:MD5|MD5]]) coincide con la proporcionada en la página de descarga. Esto sirve para verificar que el archivo se ha bajado correctamente.
+Antes de grabar el fichero **.iso** descargado, es recomendable **comprobar que la suma de verificación** (o //hash// [MD5](https://es.wikipedia.org/wiki/MD5) coincide con la proporcionada en la página de descarga. Esto sirve para verificar que el archivo se ha bajado correctamente.
 
-Si se encuentra en Windows, puede utilizar el programa [[http://sourceforge.net/projects/md5summer/|MD5summer]] ([[http://sourceforge.net/projects/md5summer/files/md5summer/md5summer%20v1.2.0.05/md5v12005.zip/download|enlace directo]]). Este software no requiere instalación, simplemente descárguelo y ejecútelo. Con el menú del programa, busque el directorio donde se encuentra el fichero **.iso**, elija «Create sums», seleccione el fichero con el botón «Add» y haga clic en «OK». El //hash// aparecerá en unos segundos y podrá verificar si coincide con el proporcionado.
+Si se encuentra en Windows, puede utilizar el programa [MD5summer](http://sourceforge.net/projects/md5summer/) [(enlace directo)](http://sourceforge.net/projects/md5summer/files/md5summer/md5summer%20v1.2.0.05/md5v12005.zip/download). Este software no requiere instalación, simplemente descárguelo y ejecútelo. Con el menú del programa, busque el directorio donde se encuentra el fichero **.iso**, elija «Create sums», seleccione el fichero con el botón «Add» y haga clic en «OK». El //hash// aparecerá en unos segundos y podrá verificar si coincide con el proporcionado.
 
 Si se encuentra en GNU/Linux, desde la consola vaya al directorio donde tenga el fichero **.iso** y ejecute el siguiente comando: **md5sum nombre-del-fichero.iso**. Compruebe que el //hash// que se muestra coincide con el proporcionado.
 
@@ -40,43 +40,43 @@ En caso de que la suma de verificación no coincida, deberá volver a bajar el f
 
 # Grabación en un DVD o memoria USB #
 
-**Antes de [[#probar_gecos_sin_instalarlo|probar]] o [[#instalacion_de_gecos|instalar GECOS]]** en su equipo, necesita **grabar** en un [[:grabar_en_un_soporte#opcion_1grabacion_en_un_dvd|DVD]] o [[:grabar_en_un_soporte#opcion_2grabacion_en_una_memoria_usb|memoria USB]] el fichero **.iso** que ha descargado. No sirve arrastrar directamente el fichero al dispositivo, debe grabarlo de un modo especial. ([[:Grabar en un soporte|Seguir leyendo...]])
+**Antes de [probar](#probar_gecos_sin_instalarlo) o [instalar GECOS]](#instalacion_de_gecos)** en su equipo, necesita **grabar** en un [DVD](https://github.com/gecos-team/gecos-doc/wiki/opcion_1grabacion_en_un_dvd) o [memoria USB](https://github.com/gecos-team/gecos-doc/wiki/memoria_usb) el fichero **.iso** que ha descargado. No sirve arrastrar directamente el fichero al dispositivo, debe grabarlo de un modo especial. ([Seguir leyendo...](https://github.com/gecos-team/gecos-doc/wiki/grabar_en_un_soporte))
 
-# Probar GECOS sin instalarlo #
+# Probar GECOS sin instalarlo  {#probar_gecos_sin_instalarlo}
 {{ :gecos-tec:probar-gecos-lite1.png?250|Puede escoger entre probar o instalar GECOS}}
-Puede **probar GECOS** en su equipo **sin necesidad de instalarlo** y **sin riesgo** alguno. Esto puede servirle para comprobar que GECOS es compatible con su ordenador o simplemente para descubrir cómo es el sistema operativo. ([[:gecos-tec:Probar|Seguir leyendo...]])
+Puede **probar GECOS** en su equipo **sin necesidad de instalarlo** y **sin riesgo** alguno. Esto puede servirle para comprobar que GECOS es compatible con su ordenador o simplemente para descubrir cómo es el sistema operativo. ([Seguir leyendo...](https://github.com/gecos-team/gecos-doc/wiki/Probar_GECOS_sin_instalarlo)
 
-# Instalación de GECOS #
+# Instalación de GECOS # {#instalacion_de_gecos}
 
-La **instalación de GECOS** es sencilla, un asistente le guiará a través de todo el proceso. Se le pedirá que indique el idioma, en que zona del disco duro se instalará, franja horaria, distribución de teclado y otras opciones. ([[:gecos-tec:Instalar|Seguir leyendo...]])
+La **instalación de GECOS** es sencilla, un asistente le guiará a través de todo el proceso. Se le pedirá que indique el idioma, en que zona del disco duro se instalará, franja horaria, distribución de teclado y otras opciones. ([Seguir leyendo...](https://github.com/gecos-team/gecos-doc/wiki/Instalacion_GECOS))
 
 # Primer arranque y configuración #
 {{ :gecos-tec:firstboot-network.png?250|Asistente de Configuración de GECOS}}
-Cuando haya instalado GECOS en el puesto de trabajo y reinicie por primera vez, se mostrará automáticamente el **Asistente de Configuración de GECOS**. Este asistente le ayudará a incluir el equipo nuevo en la red de su organización, vinculándolo a un servidor de credenciales (LDAP o Directorio Activo) y/o a un servidor GECOS. ([[:gecos-tec:FirstBoot|Seguir leyendo...]])
+Cuando haya instalado GECOS en el puesto de trabajo y reinicie por primera vez, se mostrará automáticamente el **Asistente de Configuración de GECOS**. Este asistente le ayudará a incluir el equipo nuevo en la red de su organización, vinculándolo a un servidor de credenciales (LDAP o Directorio Activo) y/o a un servidor GECOS. ([Seguir leyendo...](https://github.com/gecos-team/gecos-doc/wiki/Primer_arranque_configuracion))
 
 # Instalación de aplicaciones # {#instalación_de_aplicaciones}
 
-La **instalación de aplicaciones** es sencilla y puede realizarse de varias maneras. Con **GECOS Control Center** puede hacerlo de forma remota. Si desea hacerlo localmente, de forma visual puede usar **Synaptic** o **gdebi-gtk**, mientras que si prefiere la **consola** puede emplear el comando **apt-get** o **gdebi**. ([[:Instalar aplicaciones gecos|Seguir leyendo...]])
+La **instalación de aplicaciones** es sencilla y puede realizarse de varias maneras. Con **GECOS Control Center** puede hacerlo de forma remota. Si desea hacerlo localmente, de forma visual puede usar **Synaptic** o **gdebi-gtk**, mientras que si prefiere la **consola** puede emplear el comando **apt-get** o **gdebi**. ([Seguir leyendo...](https://github.com/gecos-team/gecos-doc/wiki/Instalacion_aplicaciones))
 
 # Migración de datos de aplicaciones #
 
-En esta sección se explican los pasos que debe dar para hacer la **migración de datos de aplicaciones** del sistema anterior al nuevo. Esto incluye cuentas de correo electrónico, datos del navegador web (favoritos, proxy, certificados), documentos, accesos directos y fondos de pantalla. ([[:Migración|Seguir leyendo...]])
+En esta sección se explican los pasos que debe dar para hacer la **migración de datos de aplicaciones** del sistema anterior al nuevo. Esto incluye cuentas de correo electrónico, datos del navegador web (favoritos, proxy, certificados), documentos, accesos directos y fondos de pantalla. ([Seguir leyendo...](https://github.com/gecos-team/gecos-doc/wiki/MigracionDatosAplicaciones))
 
 # Copias de seguridad #
 
-Realizar **copias de seguridad** periódicas es fundamental para disponer de un respaldo de los datos en caso de pérdida. A continuación se dan unas instrucciones básicas para salvaguardar los datos más importantes. ([[:gecos-tec:Backup|Seguir leyendo...]])
+Realizar **copias de seguridad** periódicas es fundamental para disponer de un respaldo de los datos en caso de pérdida. A continuación se dan unas instrucciones básicas para salvaguardar los datos más importantes. ([Seguir leyendo...](https://github.com/gecos-team/gecos-doc/wiki/Copias_Seguridad))
 
 # Actualización del sistema #
 
-Para la **actualización del sistema** a una nueva versión de GECOS deberá seguir estos pasos. ([[:gecos-tec:Actualizar|Seguir leyendo...]])
+Para la **actualización del sistema** a una nueva versión de GECOS deberá seguir estos pasos. ([Seguir leyendo...](https://github.com/gecos-team/gecos-doc/wiki/ActualizacionSistema))
 
 # Solución de problemas #
 
 Durante el uso del sistema se le puede presentar algún problema. A continuación se describen posibles **soluciones a los problemas** más frecuentes:
-  ' **[[:solucion de problemas#Problemas de pantalla|Problemas de pantalla]]**
-  ' **[[:solucion de problemas#Problemas de red|Problemas de red]]**
-  ' **[[:solucion de problemas#Problemas de rendimiento|Problemas de rendimiento]]**
-  ' **[[:solucion de problemas#Problemas de sonido|Problemas de sonido]]**
+  ' **[Problemas de pantalla](https://github.com/gecos-team/gecos-doc/wiki/Problemas_pantalla)**
+  ' **[Problemas de red](https://github.com/gecos-team/gecos-doc/wiki/Problemas_red)**
+  ' **[Problemas de rendimiento](https://github.com/gecos-team/gecos-doc/wiki/Problemas_rendimiento)**
+  ' **[Problemas de sonido](https://github.com/gecos-team/gecos-doc/wiki/Problemas_sonido)**
 
-También le proporcionamos unas nociones de [[:solucion de problemas#Comandos para diagnóstico|comandos útiles para diagnóstico]]. Para problemas no incluidos en este manual puede consultar la ayuda de cada aplicación (disponible generalmente en el **menú Ayuda** o pulsando la tecla **F1**). También puede preguntar en los [[http://www.guadalinex.org/participa/foros|foros]].
+También le proporcionamos unas nociones de [comandos útiles para diagnóstico](https://github.com/gecos-team/gecos-doc/wiki/solucion_problemas). Para problemas no incluidos en este manual puede consultar la ayuda de cada aplicación (disponible generalmente en el **menú Ayuda** o pulsando la tecla **F1**). También puede preguntar en los [foros](http://www.guadalinex.org/participa/foros).
 
