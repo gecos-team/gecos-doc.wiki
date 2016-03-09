@@ -11,7 +11,7 @@ La política **Administración de paquetes** permite instalar o desinstalar **pa
 
 # <a name="parametros"/>Parámetros #
 <WRAP right round info 30%>
-Políticas relacionadas: [app_config](https://github.com/gecos-team/gecos-doc/wiki/politicasConfiguracion), [[:gecoscc:políticas:auto_updates|auto_updates](https://github.com/gecos-team/gecos-doc/wiki/politicasReglas) y [software_sources](https://github.com/gecos-team/gecos-doc/wiki/politicasSoftware#software_sources)
+Políticas relacionadas: [app_config](https://github.com/gecos-team/gecos-doc/wiki/politicasConfiguracion), [auto_updates](https://github.com/gecos-team/gecos-doc/wiki/politicasReglas) y [software_sources](https://github.com/gecos-team/gecos-doc/wiki/politicasSoftware#software_sources)
 </WRAP>
 ^  Parámetro  ^ Descripción ^
 |  **Lista de paquetes para instalar**  | Lista de los nombres de paquetes a instalar. |
