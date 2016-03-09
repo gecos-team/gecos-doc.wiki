@@ -75,7 +75,7 @@ Instalación
 Descargue el disco de instalación del puesto GECOS (en formato ***ISO***) y cópielo a un ***DVD*** o cree una memoria ***USB*** a partir del archivo. Instale este sistema base en tantos puestos como desee.
 
 
-[Instalación del puesto GECOS] (http://forja.guadalinex.org/webs/gecos/doc/v2/doku.php?id=gecos-tec:indice) (última versión: 2.1)
+[Instalación del puesto GECOS] (https://github.com/gecos-team/gecos-doc/wiki/indice) (última versión: 2.1)
 
 
 [Instalación del Centro de Control GECOS] (http://forja.guadalinex.org/webs/gecos/doc/v2/doku.php?id=gecoscc:instalar) (última versión 0.7.1)
