@@ -13,7 +13,7 @@ Si se edita la política (sin necesidad de modificar nada) y se aplican los camb
 
 # Parámetros #
 <WRAP right round info 30%>
-Políticas relacionadas: [[:gecoscc:políticas:local_groups|local_groups]] y [[:gecoscc:políticas:local_users|local_users]]
+Políticas relacionadas: [local_groups](https://github.com/gecos-team/gecos-doc/wiki/Politicaslocal_groups) y [local_users](https://github.com/gecos-team/gecos-doc/wiki/politicasUsuarios)
 </WRAP>
 ^  Parámetro  ^ Descripción ^
 |  **Cuerpo**  | Descripción a mostrar en el mensaje de alerta. |
