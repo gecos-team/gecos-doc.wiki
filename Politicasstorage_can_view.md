@@ -1,0 +1,22 @@
+# Políticas #
+
+# Almacenamientos disponibles #
+
+La política **Almacenamientos disponibles** permite establecer la visibilidad de uno o varios [almacenamientos remotos](https://github.com/gecos-team/gecos-doc/wiki/elementos#almacenamientos_remotos) para una serie de usuarios. Se mostrará un desplegable con los almacenamientos remotos que haya creado y que se puedan [visibilizar](https://github.com/gecos-team/gecos-doc/wiki/elementos#visibilizar) desde ese lugar del árbol.
+
+# Asistente #
+
+|  {{ :gecoscc:políticas:gecoscc-storagecanview.png?600px|}}  |
+
+
+# Parámetros #
+<WRAP right round info 30%>
+Políticas relacionadas: [printer_can_view](https://github.com/gecos-team/gecos-doc/wiki/PoliticasImpresoras) y [repository_can_view](https://github.com/gecos-team/gecos-doc/wiki/repository_can_view)
+</WRAP>
+^  Parámetro  ^ Descripción ^
+|  **Lista de Almacenamientos**  | Lista de almacenamientos remotos disponibles. |
+
+Puede añadir tantos como desee.
+# Implicaciones de retirar la política #
+
+El almacenamiento remoto deja de ser visible para los usuarios afectados por la política.
