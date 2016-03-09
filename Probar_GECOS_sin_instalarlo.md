@@ -8,7 +8,7 @@ Probar GECOS no hará ningún cambio en su equipo, ya que funciona desde el DVD 
 Inserte el [DVD o la memoria USB](https://github.com/gecos-team/gecos-doc/wiki/opcion_1grabacion_en_un_dvd) de GECOS en su ordenador y reinicie. Su ordenador arrancará utilizando GECOS en vez del sistema operativo que tenga en su disco duro. En breve verá un menú con las opciones «**Probar GECOS**» e «**Instalar GECOS**». Escoja la opción «Probar GECOS» y en unos momentos se iniciará, mostrando el escritorio.
 
 Si tras probar GECOS le ha gustado y quiere instalarlo en su equipo, en el escritorio dispone de un icono para lanzar la [instalación](https://github.com/gecos-team/gecos-doc/wiki/instalacion).
-# Versión Lite #
+# <a name="Instalar"/>Versión Lite #
 
 |  {{ :gecos-tec:probar-gecos-lite1.png?280 |}}  |  {{ :gecos-tec:probar-gecos-lite2.png?280 |}}  |  {{ :gecos-tec:probar-gecos-lite3.png?280 |}}  |
 |  Paso 1: Escoja la opción «Probar GECOS».  |  Paso 2: En unos momentos aparecerá el \\ [escritorio Lite](https://github.com/gecos-team/gecos-doc/wiki/escritorio_Lite).  |  Paso 3: Haga pruebas, abra aplicaciones, explore los menús, etc.  |
