@@ -2,7 +2,7 @@
 
 # Almacenamientos disponibles #
 
-La política **Almacenamientos disponibles** permite establecer la visibilidad de uno o varios [almacenamientos remotos](https://github.com/gecos-team/gecos-doc/wiki/elementos#almacenamientos_remotos) para una serie de usuarios. Se mostrará un desplegable con los almacenamientos remotos que haya creado y que se puedan [visibilizar](https://github.com/gecos-team/gecos-doc/wiki/elementos#visibilizar) desde ese lugar del árbol.
+La política **Almacenamientos disponibles** permite establecer la visibilidad de uno o varios [almacenamientos remotos](https://github.com/gecos-team/gecos-doc/wiki/elementos#Almacenamientos) para una serie de usuarios. Se mostrará un desplegable con los almacenamientos remotos que haya creado y que se puedan [visibilizar](https://github.com/gecos-team/gecos-doc/wiki/elementos#Visibilidad) desde ese lugar del árbol.
 
 # Asistente #
 
