@@ -11,14 +11,18 @@ Esta política no tendrá efecto hasta que el usuario no vuelva a autenticarse. 
 
 # Asistente #
 
-|  {{ :gecoscc:politicas:gecoscc-sharing.png?600px|}}  |
+||
+| ---- |
+|  {{ :gecoscc:politicas:gecoscc-sharing.png?600px}}  |
 
 
 # Parámetros #
 <WRAP right round info 30%>
 Políticas relacionadas: [user_mount](https://github.com/gecos-team/gecos-doc/wiki/Politicasuser_mount)
 </WRAP>
-^  Parámetro  ^ Descripción ^
+
+|  Parámetro  | Descripción |
+| -------- | --------- |
 |  **¿Puede compartir?**  | Casilla para marcar si el usuario puede compartir recursos en red. |
 
 
