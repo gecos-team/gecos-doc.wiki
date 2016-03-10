@@ -13,9 +13,11 @@ La política **Archivos locales** hace **operaciones con ficheros** locales, com
 <WRAP right round info 30%>
 Políticas relacionadas: [folder_sync](https://github.com/gecos-team/gecos-doc/wiki/Politicasfolder_sync)
 </WRAP>
+
 * Opción de **copiar fichero**.
 
-^  Parámetro  ^ Descripción ^ Valor por defecto (1) ^
+|  Parámetro  | Descripción | Valor por defecto (1) |
+| -------------| --------------| -------------|
 |  **Usuario**  | Usuario al que pertenecerá el fichero. | root (2) |
 |  **Grupo**  | Grupo al que pertenecerá el fichero. | El grupo principal del usuario |
 |  **URL del archivo**  | Dirección donde se encuentra el fichero. | Parámetro obligatorio |
@@ -33,7 +35,8 @@ Políticas relacionadas: [folder_sync](https://github.com/gecos-team/gecos-doc/w
 
 * Opción de **borrar fichero**.
 
-^  Parámetro  ^ Descripción ^
+|  Parámetro  | Descripción |
+| ------------ | ------------ |
 |  **¿Crear copia de seguridad?**  | Crea una copia de seguridad del fichero en ''/var/chef/backup''. |
 |  **Archivo**  | Fichero a borrar. |
 
