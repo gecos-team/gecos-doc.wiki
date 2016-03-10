@@ -9,12 +9,54 @@ Con este **manual técnico de GECOS** aprenderá a instalar y configurar los pue
 
 Existen **dos versiones de GECOS** disponibles, una **ligera** o **Lite** para equipos con prestaciones reducidas y una **completa** o **Integral** para equipos más potentes. La diferencia entre ambas es el entorno de escritorio utilizado (LXDE para la versión Lite y Cinnamon para la Integral) y el número de aplicaciones que vienen instaladas de serie. No obstante, con posterioridad podrá [instalar o desinstalar las aplicaciones](#instalación_de_aplicaciones) que desee.
 
-|                   ^  Versión Lite  ^^  Versión Integral  ^^
-|                   ^  Requisitos mínimos  ^  Requisitos recomendados  ^  Requisitos mínimos  ^  Requisitos recomendados  ^
-^  Procesador       |  Intel/AMD con 1 núcleo  |  Intel/AMD con 1 núcleo  |  Intel/AMD con 1 núcleo  |  Intel/AMD con 2 núcleos  |
-^  Memoria RAM      |  256 MB  |  512 MB  |  512 MB  |  1 GB  |
-^  Disco duro       |  2 GB  |  5 GB  |  3 GB  |  5 GB  |
-^  Tarjeta gráfica  |  SVGA  |  SVGA ATI, Nvidia o Intel  |  Con aceleración 3D y 32 MB\\ Nvidia, AMD/ATI, Intel\\ (Modelos del 2006 en adelante)  |  Con aceleración 3D y 256 MB\\ Nvidia, AMD/ATI, Intel\\ (Modelos del 2008 en adelante)  |
+<style type="text/css">
+.tg  {border-collapse:collapse;border-spacing:0;}
+.tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+.tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+.tg .tg-yw4l{vertical-align:top}
+</style>
+<table class="tg">
+  <tr>
+    <th class="tg-yw4l"><br></th>
+    <th class="tg-yw4l" colspan="2">Versión Lite<br></th>
+    <th class="tg-yw4l" colspan="2">Versión Integral<br></th>
+  </tr>
+  <tr>
+    <td class="tg-yw4l"><br></td>
+    <td class="tg-yw4l">Requisitos mínimos</td>
+    <td class="tg-yw4l">Requisitos recomendados</td>
+    <td class="tg-yw4l">Requisitos mínimos</td>
+    <td class="tg-yw4l">Requisitos recomendados</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Procesador</td>
+    <td class="tg-yw4l">Intel/AMD con 1 núcleo</td>
+    <td class="tg-yw4l">Intel/AMD con 1 núcleo</td>
+    <td class="tg-yw4l">Intel/AMD con 1 núcleo</td>
+    <td class="tg-yw4l">Intel/AMD con 2 núcleos</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Memoria RAM</td>
+    <td class="tg-yw4l">256 MB</td>
+    <td class="tg-yw4l">512 MB</td>
+    <td class="tg-yw4l">512 MB</td>
+    <td class="tg-yw4l">1 GB</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Disco duro</td>
+    <td class="tg-yw4l">2 GB</td>
+    <td class="tg-yw4l">2 GB</td>
+    <td class="tg-yw4l">5 GB</td>
+    <td class="tg-yw4l">3 GB</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Tarjeta gráfica</td>
+    <td class="tg-yw4l">SVGA</td>
+    <td class="tg-yw4l">SVGA ATI, Nvidia o Intel</td>
+    <td class="tg-yw4l">Con aceleración 3D y 32 MBNvidia, AMD/ATI, Intel(Modelos del 2006 en adelante)</td>
+    <td class="tg-yw4l">Con aceleración 3D y 256 MB<br>Nvidia, AMD/ATI, Intel<br>(Modelos del 2008 en adelante)</td>
+  </tr>
+</table>
 
 # ¿Cómo conseguir GECOS? #
 
