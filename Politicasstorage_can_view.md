@@ -13,7 +13,7 @@ La política **Almacenamientos disponibles** permite establecer la visibilidad d
 
 # Parámetros #
 <WRAP right round info 30%>
-Políticas relacionadas: [printer_can_view](https://github.com/gecos-team/gecos-doc/wiki/PoliticasImpresoras) y [repository_can_view](https://github.com/gecos-team/gecos-doc/wiki/repository_can_view)
+Políticas relacionadas: [printer_can_view](https://github.com/gecos-team/gecos-doc/wiki/printer_can_view) y [repository_can_view](https://github.com/gecos-team/gecos-doc/wiki/repository_can_view)
 </WRAP>
 
 |  Parámetro  | Descripción |
