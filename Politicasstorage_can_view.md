@@ -6,6 +6,8 @@ La política **Almacenamientos disponibles** permite establecer la visibilidad d
 
 # Asistente #
 
+| |
+|----|
 |  {{ :gecoscc:políticas:gecoscc-storagecanview.png?600px|}}  |
 
 
@@ -13,7 +15,9 @@ La política **Almacenamientos disponibles** permite establecer la visibilidad d
 <WRAP right round info 30%>
 Políticas relacionadas: [printer_can_view](https://github.com/gecos-team/gecos-doc/wiki/PoliticasImpresoras) y [repository_can_view](https://github.com/gecos-team/gecos-doc/wiki/repository_can_view)
 </WRAP>
-^  Parámetro  ^ Descripción ^
+
+|  Parámetro  | Descripción |
+| --- | --- |
 |  **Lista de Almacenamientos**  | Lista de almacenamientos remotos disponibles. |
 
 Puede añadir tantos como desee.
