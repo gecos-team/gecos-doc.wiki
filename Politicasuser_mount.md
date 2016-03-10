@@ -7,14 +7,17 @@ La política **Montaje de unidades externas** permite establecer si un usuario p
 En un puesto GECOS vinculado a un Centro de Control, el usuario no puede montar unidades externas hasta no concederle este permiso.
 # Asistente #
 
-|  {{ :gecoscc:politicas:gecoscc-usermount.png?600px|}}  |
+||
+|---|
+|  {{ :gecoscc:politicas:gecoscc-usermount.png?600px}}  |
 
 
 # Parámetros #
 <WRAP right round info 30%>
 Políticas relacionadas: [folder_sharing](https://github.com/gecos-team/gecos-doc/wiki/Politicasfolder_sharing)
 </WRAP>
-^  Parámetro  ^ Descripción ^
+
+|  Parámetro  | Descripción |
 |  **¿Puede montar?**  | Casilla que establece si el usuario puede acceder a unidades de almacenamiento externas. |
 
 # Implicaciones de retirar la política #
