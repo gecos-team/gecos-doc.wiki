@@ -134,7 +134,7 @@ Y tras esto volver a realizar el proceso anterior: buscar el literal en los cat�
 
 La i18n de las políticas al igual que su esquema viene en el [metadata](https://github.com/gecos-team/gecos-workstation-management-cookbook/blob/master/metadata.rb), en los campos title, title_es, description y description_es.
 
-Lo óptimo es cambiar estas cadenas en este archivo, subirlas al Chef Server y luego importarlas al centro de control, Ver el apartado de [#politicas_y_recetas|Políticas y Recetas](https://github.com/gecos-team/gecos-doc/wiki/Manual_Desarrollo#Politicas).
+Lo óptimo es cambiar estas cadenas en este archivo, subirlas al Chef Server y luego importarlas al centro de control, Ver el apartado de [Políticas y Recetas](https://github.com/gecos-team/gecos-doc/wiki/Manual_Desarrollo#Politicas).
 
 
 # 2.5.3 Internacionalización de las políticas emisoras (y perfil de software) #
