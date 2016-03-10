@@ -12,7 +12,8 @@ El escalado de frecuencia en la CPU sólo funciona en procesadores relativamente
 
 # Parámetros #
 
-^  Parámetro  ^ Descripción ^
+|  Parámetro  | Descripción |
+| ------------ | ------------ |
 |  **Control de la frecuencia de la CPU**  | Los modos de frecuencia de CPU que admite son: ''userspace'' (frecuencia configurada manualmente por el usuario), ''powersave'' (funciona a la velocidad mínima), ''conservative'' (parecido a ''ondemand'' pero con cambios más suaves), ''ondemand'' (en función de la carga del sistema) y ''performance'' (a la máxima frecuencia). |
 |  **Suspensión automática de USB**  | Elegiremos si los puertos USB se desactivaran para ahorrar consumo. ¡Ojo! en algunos equipos puede causar la pérdida de los primeros caracteres escritos tras una pausa. |
 |  **Hora**  | Hora (en formato 24 horas) a la que apagar automáticamente el equipo. |
