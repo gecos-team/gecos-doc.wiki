@@ -16,7 +16,9 @@ La política **Gestión de Certificados** permite la gestión de certificados di
 |  **Almacenes de claves de Java**  | Ruta con el almacén de claves de java. |
 
 # Certificados raíces de Autoridades de Certificación (CA) #
-^  Parámetro  ^ Descripción ^
+
+|  Parámetro  | Descripción |
+| ------------ | ------------ |
 |  **Nombre**  | Nombre del certificado digital. |
 |  **Uri del certificado**  | Dirección donde se encuentra el certificado. |
 
