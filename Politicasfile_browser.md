@@ -6,12 +6,15 @@ La política **file_browser** permite configurar el **navegador de archivos**. P
 
 # Asistente #
 
-|  {{ :gecoscc:politicas:gecoscc-filebrowser.png?600px|}}  |
+||
+|----|
+|  {{ :gecoscc:politicas:gecoscc-filebrowser.png?600px}}  |
 
 
 # Parámetros #
 
-^  Parámetro  ^ Descripción ^
+|  Parámetro  | Descripción |
+|----| ---- |
 |  **Política de click**  | Número de clics para realizar una acción, puede ser único o doble clic. |
 |  **Confirmar al vaciar la papelera**  | Establece si se pide confirmación a la hora de vaciar la papelera. |
 |  **Mostrar archivos ocultos**  | Establece si se muestran los ficheros ocultos. |
