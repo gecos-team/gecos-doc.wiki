@@ -17,8 +17,9 @@ Como esta política permite al administrador ver o cambiar la contraseña del us
 <WRAP right round info 30%>
 Políticas relacionadas: [local_admin_users](https://github.com/gecos-team/gecos-doc/wiki/Politicaslocal_admin_users) y [local_groups](https://github.com/gecos-team/gecos-doc/wiki/Politicaslocal_groups)
 </WRAP>
-^  Parámetro  ^ Descripción ^
 
+|  Parámetro  | Descripción |
+| ---------| ----------- | 
 |  **Acción**  | La acción a realizar sobre el usuario: crear, modificar o eliminar. |
 |  **Usuario**  | El nombre del usuario. |
 |  **Contraseña**  | La contraseña del usuario. |
