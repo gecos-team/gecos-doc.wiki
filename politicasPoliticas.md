@@ -15,12 +15,39 @@ GECOS es software libre. Usted puede desarrollar nuevas políticas o adaptar las
 
 Además del término **política** definido anteriormente, durante la gestión de su parque informático con GECOS Centro de Control se encontrará con una serie de **conceptos** que conviene conocer. A continuación se explican los más importantes.
 
-^  Nodo (Workstation)  ^  Usuario (User)  ^
-| Un **nodo** es un puesto de trabajo. El [Asistente de Configuración de GECOS](https://github.com/gecos-team/gecos-doc/wiki/firstboot) instala automáticamente el cliente necesario y lo configura para que el puesto de trabajo se conecte con el servidor periódicamente y revise la lista de políticas asignadas. | Un **usuario** es una persona que utiliza un puesto de trabajo de manera habitual, en exclusiva o compartido. Se identifican localmente en cada puesto de trabajo, o contra un sistema central de tipo LDAP o Directorio Activo. |
-^  Idempotencia (Idempotence)  ^  «Desvigilancia»  ^
-| El término **idempotencia** hace referencia a que toda política se aplica y luego se supervisa que se cumple mientras esté asignada al puesto de trabajo o grupo. Si la política implica, por ejemplo, una instalación de paquetes o la creación de un fichero, cada vez que la runlist se ejecute, Chef comprobará que el estado de esos paquetes o ficheros es el correcto. Si no es así, volverá a instalar los paquetes o a crear los ficheros para hacer cumplir la política. | La «**desvigilancia**» se produce cuando se retira una política. La acción que dicha política hubiera hecho sobre el puesto de trabajo o grupo **no es revertida**, la política deja de aplicarse simplemente. Si se quisiera revertir lo que hizo la política, habría que preparar una que hiciera justo lo contrario. Por ejemplo, si ha aplicado una política para instalar un paquete de software y quiere desinstalarlo, no basta con retirar la política de instalación, tiene que crear una que desinstale dicho paquete. |
-^  Lista de ejecución (Runlist)  ^  Grupos (Groups)  ^
-| La **lista de ejecución** contiene las políticas que un puesto de trabajo tiene asignadas y que se ejecutarán con periodicidad. | Un **grupo** se compone de varios puestos de trabajo que tengan un mismo perfil para facilitar su gestión. Los puestos de trabajo tienen prioridad sobre los grupos. |
+<style type="text/css">
+.tg  {border-collapse:collapse;border-spacing:0;}
+.tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+.tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+.tg .tg-yw4l{vertical-align:top}
+</style>
+<table class="tg">
+  <tr>
+    <th class="tg-yw4l">Nodo (Workstation)</th>
+    <th class="tg-yw4l">Usuario (User)</th>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Un **nodo** es un puesto de trabajo. El [Asistente de Configuración de GECOS](https://github.com/gecos-team/gecos-doc/wiki/firstboot) instala automáticamente el cliente necesario y lo configura para que el puesto de trabajo se conecte con el servidor periódicamente y revise la lista de políticas asignadas.</td>
+    <td class="tg-yw4l">Un **usuario** es una persona que utiliza un puesto de trabajo de manera habitual, en exclusiva o compartido. Se identifican localmente en cada puesto de trabajo, o contra un sistema central de tipo LDAP o Directorio Activo.</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Idempotencia (Idempotence)</td>
+    <td class="tg-yw4l">«Desvigilancia»</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">El término **idempotencia** hace referencia a que toda política se aplica y luego se supervisa que se cumple mientras esté asignada al puesto de trabajo o grupo. Si la política implica, por ejemplo, una instalación de paquetes o la creación de un fichero, cada vez que la runlist se ejecute, Chef comprobará que el estado de esos paquetes o ficheros es el correcto. Si no es así, volverá a instalar los paquetes o a crear los ficheros para hacer cumplir la política.</td>
+    <td class="tg-yw4l">La «**desvigilancia**» se produce cuando se retira una política. La acción que dicha política hubiera hecho sobre el puesto de trabajo o grupo **no es revertida**, la política deja de aplicarse simplemente. Si se quisiera revertir lo que hizo la política, habría que preparar una que hiciera justo lo contrario. Por ejemplo, si ha aplicado una política para instalar un paquete de software y quiere desinstalarlo, no basta con retirar la política de instalación, tiene que crear una que desinstale dicho paquete.</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Lista de ejecución (Runlist)</td>
+    <td class="tg-yw4l">Grupos (Groups)</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">La **lista de ejecución** contiene las políticas que un puesto de trabajo tiene asignadas y que se ejecutarán con periodicidad.</td>
+    <td class="tg-yw4l">Un **grupo** se compone de varios puestos de trabajo que tengan un mismo perfil para facilitar su gestión. Los puestos de trabajo tienen prioridad sobre los grupos.</td>
+  </tr>
+</table>
+
 # Políticas disponibles #
 <WRAP right round info 40%>
 Si está haciendo pruebas y desea aplicar inmediatamente las políticas a un puesto de trabajo, puede hacerlo desde la consola de ese puesto con el comando: ''sudo chef-client''
@@ -29,8 +56,24 @@ Las **políticas disponibles** sirven para controlar puestos, usuarios, grupos, 
 
 Los **puestos de trabajo tienen prioridad sobre los grupos** y unidades organizativas. Una política puede aplicarse a un grupo y también a uno de sus puestos de trabajo, pero si se han configurado con parámetros distintos se aplicarán los del puesto. En el caso de que sean listas de parámetros, se fusionarán ambas.
 
-|  {{ :gecoscc:gecoscc-politicas.png?280 |}}  |  {{ :gecoscc:gecoscc-politicas1.png?280 |}}  |  {{ :gecoscc:gecoscc-politicas2.png?280 |}}  |
-|  Los elementos cuentan con una pestaña «políticas» donde se enumeran las que están disponibles.  |  Puede navegar por el listado de varias páginas o utilizar el buscador...  |  ... escoger la que desee y rellenar su asistente. Tras ello tendrá que encolarla.  |
+<style type="text/css">
+.tg  {border-collapse:collapse;border-spacing:0;}
+.tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+.tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+.tg .tg-yw4l{vertical-align:top}
+</style>
+<table class="tg">
+  <tr>
+    <th class="tg-031e">{{ :gecoscc:gecoscc-politicas.png?280 |}}</th>
+    <th class="tg-yw4l">{{ :gecoscc:gecoscc-politicas1.png?280 |}}</th>
+    <th class="tg-yw4l">{{ :gecoscc:gecoscc-politicas2.png?280 |}}</th>
+  </tr>
+  <tr>
+    <td class="tg-031e">Los elementos cuentan con una pestaña «políticas» donde se enumeran las que están disponibles.</td>
+    <td class="tg-yw4l">Puede navegar por el listado de varias páginas o utilizar el buscador...</td>
+    <td class="tg-yw4l">... escoger la que desee y rellenar su asistente. Tras ello tendrá que encolarla.</td>
+  </tr>
+</table>
 
 A continuación se detallan las políticas y una descripción con las acciones que realizan. Puede encontrar información adicional sobre cómo usarlas en la página de cada política.
 
@@ -40,82 +83,82 @@ A continuación se detallan las políticas y una descripción con las acciones q
 
 # <a name="puestos"/>Control de puestos #
 
-^  Política  ^  Descripción  ^
-|  **[Date/Time_Manager](https://github.com/gecos-team/gecos-doc/wiki/politicasAdministracion)**  | **Sincroniza** la fecha y hora con un servidor de tiempo NTP. |
-|  **[Scripts_Launcher](https://github.com/gecos-team/gecos-doc/wiki/politicasScripts_launch)**  | Establece el **lanzamiento de scripts** durante el arranque o apagado del sistema. |
-|  **[local_users](https://github.com/gecos-team/gecos-doc/wiki/politicasUsuarios)**  | Hace operaciones con **usuarios** locales. |
-|  **[local_files](https://github.com/gecos-team/gecos-doc/wiki/politicasLocalFile)**  | Hace operaciones con **ficheros** locales. |
-|  **[auto_updates](https://github.com/gecos-team/gecos-doc/wiki/politicasauto_updates)**  | Proporciona **actualizaciones automáticas** en el equipo indicado. |
-|  **[local_groups](https://github.com/gecos-team/gecos-doc/wiki/Politicaslocal_groups)**  | Hace operaciones con **grupos** locales. |
-|  **[power_conf](https://github.com/gecos-team/gecos-doc/wiki/Politicaspower_conf)**  | Establece la **frecuencia** de la CPU y el apagado automático. |
-|  **[local_admin_users](https://github.com/gecos-team/gecos-doc/wiki/Politicaslocal_admin_users)**  | Da **privilegios de administrador** a los usuarios indicados. |
-|  **[remote_shutdown](https://github.com/gecos-team/gecos-doc/wiki/Politicasremote_shutdown)**  | Permite el **apagado remoto** al equipo indicado. |
-|  **[cert](https://github.com/gecos-team/gecos-doc/wiki/Politicascert)**  | Permite la **gestión de certificados digitales** al equipo indicado. |
-
-
-
-
-
+| Política  | Descripción |
+|-----------|-------------|
+| **[Date/Time_Manager](https://github.com/gecos-team/gecos-doc/wiki/politicasAdministracion)**    | **Sincroniza** la fecha y hora con un servidor de tiempo NTP. |                      |
+| **[Scripts_Launcher](https://github.com/gecos-team/gecos-doc/wiki/politicasScripts_launch)**     | Establece el **lanzamiento de scripts** durante el arranque o apagado del sistema. | |
+| **[local_users](https://github.com/gecos-team/gecos-doc/wiki/politicasUsuarios)**                | Hace operaciones con **usuarios** locales. |                                         |
+| **[local_files](https://github.com/gecos-team/gecos-doc/wiki/politicasLocalFile)**               | Hace operaciones con **ficheros** locales. |                                         |
+| **[auto_updates](https://github.com/gecos-team/gecos-doc/wiki/politicasauto_updates)**           | Proporciona **actualizaciones automáticas** en el equipo indicado. |                 |
+| **[local_groups](https://github.com/gecos-team/gecos-doc/wiki/Politicaslocal_groups)**           | Hace operaciones con **grupos** locales. |                                           |
+| **[power_conf](https://github.com/gecos-team/gecos-doc/wiki/Politicaspower_conf)**               | Establece la **frecuencia** de la CPU y el apagado automático. |                     |
+| **[local_admin_users](https://github.com/gecos-team/gecos-doc/wiki/Politicaslocal_admin_users)** | Da **privilegios de administrador** a los usuarios indicados. |                      |
+| **[remote_shutdown](https://github.com/gecos-team/gecos-doc/wiki/Politicasremote_shutdown)**     | Permite el **apagado remoto** al equipo indicado. |                                  |
+| **[cert](https://github.com/gecos-team/gecos-doc/wiki/Politicascert)**                           | Permite la **gestión de certificados digitales** al equipo indicado. |               |
 
 
 
 
 # <a name="usuarios"/>Control de usuarios #
 
-^  Política  ^  Descripción  ^
-|  **[user_launchers](https://github.com/gecos-team/gecos-doc/wiki/Politicasuser_launchers)**  | Establece **lanzadores de aplicaciones** en el escritorio. |
-|  **[user_alerts](https://github.com/gecos-team/gecos-doc/wiki/Politicasuser_alerts)**  | Establece **mensajes de alerta** para el usuario. |
-|  **[storage_can_view](https://github.com/gecos-team/gecos-doc/wiki/Politicasstorage_can_view)**  | Establece para un usuario o grupo la visibilidad de un **[almacenamiento remoto](https://github.com/gecos-team/gecos-doc/wiki/elementos#Almacenamientos)**. |
-|  **[autostart_applications](https://github.com/gecos-team/gecos-doc/wiki/Politicasautostart_applications)**  | Añade **aplicaciones al inicio**. |
-|  **[folder_sync](https://github.com/gecos-team/gecos-doc/wiki/Politicasfolder_sync)**  | **Sincroniza** los contenidos locales de un usuario con una unidad en red. |
-|  **[user_modify_nm](https://github.com/gecos-team/gecos-doc/wiki/Politicasuser_modify_nm)**  | Establece **Permisos de red** al usuario. |
-|  **[email_client](https://github.com/gecos-team/gecos-doc/wiki/Politicasemail_client)**  | Establece la configuración de una cuenta de **correo electrónico**. |
-|  **[file_browser](https://github.com/gecos-team/gecos-doc/wiki/Politicasfile_browser)**  | Configura el **navegador de archivos**. |
-|  **[desktop_background](https://github.com/gecos-team/gecos-doc/wiki/Politicasdesktop_background)**  | Establece un **fondo** de escritorio. |
-|  **[desktop_menu](https://github.com/gecos-team/gecos-doc/wiki/Politicasdesktop_menu)**  | Modifica las entradas del **menú de aplicaciones**. |
-|  **[user_mount](https://github.com/gecos-team/gecos-doc/wiki/Politicasuser_mount)**  | Establecer si un usuario puede o no acceder a **unidades de almacenamiento externas**.  |
-|  **[web_browser](https://github.com/gecos-team/gecos-doc/wiki/Politicasweb_browser)**  | Define favoritos, página de inicio, plugins, certificados y diversas opciones de **configuración del navegador**. |
-|  **[shutdown_options](https://github.com/gecos-team/gecos-doc/wiki/Politicasshutdown_options)**  | Establece las acciones disponibles al intentar **apagar** el puesto de trabajo. |
-|  **[desktop_control](https://github.com/gecos-team/gecos-doc/wiki/Politicasdesktop_control)**  | Añade o elimina microaplicaciones al **panel de control**. |
-|  **[folder_sharing](https://github.com/gecos-team/gecos-doc/wiki/Politicasfolder_sharing)**  | Establece si un usuario puede o no **compartir recursos** en red.  |
-|  **[screensaver](https://github.com/gecos-team/gecos-doc/wiki/Politicasscreensaver)**  | Establece un **salvapantallas**, el retardo y si hay bloqueo con contraseña. |
 
-
-
+| Política                                                                                                   | Descripción                                                                                                                                                     |
+|------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **[user_launchers](https://github.com/gecos-team/gecos-doc/wiki/Politicasuser_launchers)**                 | Establece **lanzadores de aplicaciones** en el escritorio. |                                                                                                  |
+| **[user_alerts](https://github.com/gecos-team/gecos-doc/wiki/Politicasuser_alerts)**                       | Establece **mensajes de alerta** para el usuario. |                                                                                                           |
+| **[storage_can_view](https://github.com/gecos-team/gecos-doc/wiki/Politicasstorage_can_view)**             | Establece para un usuario o grupo la visibilidad de un **[almacenamiento remoto](https://github.com/gecos-team/gecos-doc/wiki/elementos#Almacenamientos)**. |
+| **[autostart_applications](https://github.com/gecos-team/gecos-doc/wiki/Politicasautostart_applications)** | Añade **aplicaciones al inicio**. |                                                                                                                           |
+| **[folder_sync](https://github.com/gecos-team/gecos-doc/wiki/Politicasfolder_sync)**                       | **Sincroniza** los contenidos locales de un usuario con una unidad en red. |                                                                                  |
+| **[user_modify_nm](https://github.com/gecos-team/gecos-doc/wiki/Politicasuser_modify_nm)**                 | Establece **Permisos de red** al usuario. |                                                                                                                   |
+| **[email_client](https://github.com/gecos-team/gecos-doc/wiki/Politicasemail_client)**                     | Establece la configuración de una cuenta de **correo electrónico**. |                                                                                         |
+| **[file_browser](https://github.com/gecos-team/gecos-doc/wiki/Politicasfile_browser)**                     | Configura el **navegador de archivos**. |                                                                                                                     |
+| **[desktop_background](https://github.com/gecos-team/gecos-doc/wiki/Politicasdesktop_background)**         | Establece un **fondo** de escritorio. |                                                                                                                       |
+| **[desktop_menu](https://github.com/gecos-team/gecos-doc/wiki/Politicasdesktop_menu)**                     | Modifica las entradas del **menú de aplicaciones**. |                                                                                                         |
+| **[user_mount](https://github.com/gecos-team/gecos-doc/wiki/Politicasuser_mount)**                         | Establecer si un usuario puede o no acceder a **unidades de almacenamiento externas**.                                                                        |
+| **[web_browser](https://github.com/gecos-team/gecos-doc/wiki/Politicasweb_browser)**                       | Define favoritos, página de inicio, plugins, certificados y diversas opciones de **configuración del navegador**. |                                           |
+| **[shutdown_options](https://github.com/gecos-team/gecos-doc/wiki/Politicasshutdown_options)**             | Establece las acciones disponibles al intentar **apagar** el puesto de trabajo. |                                                                             |
+| **[desktop_control](https://github.com/gecos-team/gecos-doc/wiki/Politicasdesktop_control)**               | Añade o elimina microaplicaciones al **panel de control**. |                                                                                                  |
+| **[folder_sharing](https://github.com/gecos-team/gecos-doc/wiki/Politicasfolder_sharing)**                 | Establece si un usuario puede o no **compartir recursos** en red.                                                                                             |
+| **[screensaver](https://github.com/gecos-team/gecos-doc/wiki/Politicasscreensaver)**                       | Establece un **salvapantallas**, el retardo y si hay bloqueo con contraseña. |                                                                                |                                                            |
 
 
 # <a name="software"/>Control de software #
 
-^  Política  ^  Descripción  ^
-|  **[software_sources](https://github.com/gecos-team/gecos-doc/wiki/politicasSoftware)**  | Añade o elimina **repositorios de software**. |
-|  **[package](https://github.com/gecos-team/gecos-doc/wiki/politicas#Package)**  | Instala o desinstala **paquetes** de software. |
-|  **[package_profile](https://github.com/gecos-team/gecos-doc/wiki/politicaspackage_profile)**  | Instala o desinstala **paquetes** de software. |
-|  **[app_config](https://github.com/gecos-team/gecos-doc/wiki/politicasapp_config)**  | Establece **configuraciones especiales** para determinadas aplicaciones. |
-|  **[available_repositories](https://github.com/gecos-team/gecos-doc/wiki/repository_can_view)**  | Establece para un puesto de trabajo, unidad organizativa o grupo la visibilidad de un **[repositorio de software](https://github.com/gecos-team/gecos-doc/wiki/elementos#Repositorio)**. |
-
+| Política                                                                                       | Descripción                                                                                                                                                                                |
+|------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **[software_sources](https://github.com/gecos-team/gecos-doc/wiki/politicasSoftware)**         | Añade o elimina **repositorios de software**. |                                                                                                                                            |
+| **[package](https://github.com/gecos-team/gecos-doc/wiki/politicas#Package)**                  |  Instala o desinstala **paquetes** de software. |                                                                                                                                          |
+| **[package_profile](https://github.com/gecos-team/gecos-doc/wiki/politicaspackage_profile)**   | Instala o desinstala **paquetes** de software. |                                                                                                                                           |
+| **[app_config](https://github.com/gecos-team/gecos-doc/wiki/politicasapp_config)**             | Establece **configuraciones especiales** para determinadas aplicaciones. |                                                                                                                 |
+| **[available_repositories](https://github.com/gecos-team/gecos-doc/wiki/repository_can_view)** | Establece para un puesto de trabajo, unidad organizativa o grupo la visibilidad de un **[repositorio de software](https://github.com/gecos-team/gecos-doc/wiki/elementos#Repositorio)**. | |
 
 # <a name="redes"/>Control de redes #
 
-^  Política  ^  Descripción  ^
-|  **[network](https://github.com/gecos-team/gecos-doc/wiki/politicasnetwork)**  | Configura las **conexiones de red**. |
-|  **[forticlientvpn](https://github.com/gecos-team/gecos-doc/wiki/forticlientvpn)**  | Configura una **conexión VPN**. |
-|  **[mobile_broadband](https://github.com/gecos-team/gecos-doc/wiki/mobile_broadband)*  | Configura una **conexión de banda ancha móvil**. |
+| Política                                                                             | Descripción                                        |
+|--------------------------------------------------------------------------------------|----------------------------------------------------|
+| **[network](https://github.com/gecos-team/gecos-doc/wiki/politicasnetwork)**         | Configura las **conexiones de red**. |             |
+| **[forticlientvpn](https://github.com/gecos-team/gecos-doc/wiki/forticlientvpn)**    | Configura una **conexión VPN**. |                  |
+| **[mobile_broadband](https://github.com/gecos-team/gecos-doc/wiki/mobile_broadband)** | Configura una **conexión de banda ancha móvil**. | |
+|                                                                                      |                                                    |
+|                                                                                      |                                                    |
+
 # <a name="impresoras"/>Control de impresoras #
 
-^  Política  ^  Descripción  ^
-|  **[printers](https://github.com/gecos-team/gecos-doc/wiki/printer_can_view)**  | Establece para un puesto de trabajo, unidad organizativa o grupo la visibilidad de una **[impresora](https://github.com/gecos-team/gecos-doc/wiki/elementos#impresora)**. |
-
+| Política                                                                      | Descripción                                                                                                                                                                 |
+|-------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **[printers](https://github.com/gecos-team/gecos-doc/wiki/printer_can_view)** | Establece para un puesto de trabajo, unidad organizativa o grupo la visibilidad de una **[impresora](https://github.com/gecos-team/gecos-doc/wiki/elementos#impresora)**. | |
 
 # <a name="otras"/>Otras #
 
 Estas **otras políticas** son utilizadas durante la configuración del puesto de trabajo o por otras políticas.
 
-^  Política  ^  Descripción  ^
-|  **chef**  | Configura la **conexión con Chef**. |
-|  **gcc**  | Configura la **conexión con GECOS** Centro de Control. |
-|  **gsettings**  | Modifica el **valor de las claves** de gsettings. |
-|  **sssd**  | Configura el **SSSD**. |
-|  **system_services**  | Arranca **servicios** del sistema. |
+| Política            | Descripción                                              |
+|---------------------|----------------------------------------------------------|
+| **chef**            | Configura la **conexión con Chef**. |                    |
+| **gcc**             | Configura la **conexión con GECOS** Centro de Control. | |
+| **gsettings**       | Modifica el **valor de las claves** de gsettings. |      |
+| **sssd**            | Configura el **SSSD**. |                                 |
+| **system_services** | Arranca **servicios** del sistema. |                     |
 
 # <a name="ejecutar"/>Ejecutar cambios #
 {{ :gecoscc:gecoscc-cola.png?300|}}
