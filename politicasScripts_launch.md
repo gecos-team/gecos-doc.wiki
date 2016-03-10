@@ -15,7 +15,9 @@ El script o comando debe existir en el puesto y ser ejecutable (debe estar en un
 <WRAP right round info 30%>
 Políticas relacionadas:  [user_apps_autostart](https://github.com/gecos-team/gecos-doc/wiki/user_apps_autostart)
 </WRAP>
-^  Parámetro  ^ Descripción ^
+
+|  Parámetro  | Descripción  |
+| ----------- | -----------  |
 |  **Script para ejecutar al inicio**  | Scripts a lanzar durante el arranque del sistema. |
 |  **Script para ejecutar al apagado**  | Scripts a lanzar durante el apagado del sistema. |
 
