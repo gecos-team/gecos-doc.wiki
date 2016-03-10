@@ -39,8 +39,7 @@ El ***Centro de Control GECOS*** se encarga del ***inventariado*** del parque de
 Mediante una ***sencilla interfaz web*** organizará sus puestos de trabajo en grupos -según los criterios que decida- y podrá realizar las acciones antes mencionadas sobre un sólo puesto o sobre uno o más grupos.
 
  [[Image:400px-GECOS-CC-puesto1.png|]] 
-Inventario 
-===
+## Inventario 
  
 Cada ***puesto GECOS*** se registra automáticamente en la base de datos del servidor en su primera conexión y periódicamente actualiza su información.
 
@@ -51,8 +50,7 @@ Desde el servidor podemos consultar la ficha de cada puesto de trabajo, en la qu
 La identificación de un puesto depende de un ***certificado digital*** único autogenerado (y validado por el servidor), por lo que es independiente de cambios de placas base o direcciones IP o MAC.
 
  
-Validación de Usuarios 
-===
+## Validación de Usuarios 
  
 Para identificar usuarios, puede utilizar LDAP estándar o Directorio Activo de Microsoft. Los puestos GECOS conectaran con los sistemas de su organización para autenticar las credenciales.
 
