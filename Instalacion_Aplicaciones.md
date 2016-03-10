@@ -16,12 +16,14 @@ Puede utilizar la tecla tabulador para autocompletar el nombre del paquete en ca
 
 En el ejemplo instalaremos el paquete <code>p7zip</code> para trabajar con ficheros comprimidos con el formato <code>.7z</code>.
 
-|  {{ :aptget1.png?280 |}}  |  {{ :aptget2.png?280 |}}  |  {{ :aptget3.png?280 |}}  |
+|  {{ :aptget1.png?280 }}  |  {{ :aptget2.png?280 }}  |  {{ :aptget3.png?280 }}  |
+| ----- | ----- | ---- |
 |  Paso 1: Abra una terminal y escriba el comando <code>sudo apt-get install p7zip</code>. Esto lanzará la instalación.  |  Paso 2: Confirme que quiere instalarlo presionando <code>S</code> y el proceso finalizará después de unos segundos.  |  Paso 3: Para comprobar que se ha instalado correctamente, escriba el comando <code>p7zip -h</code> que muestra la ayuda.  |
 
 Para continuar con el mismo ejemplo, ahora probaremos a desinstalar el mismo programa que acabamos de instalar.
 
-|  {{ :aptget4.png?280 |}}  |  {{ :aptget5.png?280 |}}  |  {{ :aptget6.png?280 |}}  |
+|  {{ :aptget4.png?280 }}  |  {{ :aptget5.png?280 }}  |  {{ :aptget6.png?280 }}  |
+| ----- | ----- | ---- |
 |  Paso 1: Abra una terminal y escriba el comando <code>sudo apt-get remove p7zip</code>. Esto lanzará la desinstalación.  |  Paso 2: Confirme que quiere desinstalarlo presionando <code>S</code> y el proceso finalizará después de unos segundos.  |  Paso 3: Ahora si intenta ejecutar el comando <code>p7zip -h</code> podrá ver que el sistema no lo encuentra.  |
 
 El comando <code>apt-get</code> se encarga de resolver las dependencias a la hora de instalar cualquier paquete. Cuando desinstale un paquete, puede eliminar las dependencias que ya no sean necesarias automáticamente con <code>sudo apt-get autoremove</code>.
@@ -45,12 +47,14 @@ A veces algunas aplicaciones se distribuyen en paquetes <code>.deb</code> que pu
 
 Estos son los pasos para la instalación con gdebi.
 
-|  {{ :gdebi1.png?280 |}}  |  {{ :gdebi2.png?280 |}}  |  {{ :gdebi3.png?280 |}}  |
+|  {{ :gdebi1.png?280 }}  |  {{ :gdebi2.png?280 }}  |  {{ :gdebi3.png?280 }}  |
+| ----- | ----- | ---- |
 |  Paso 1: Lance la instalación con <code>sudo gdebi nombredelpaquete.deb</code>.  |  Paso 2: Responda que desea instalarlo pulsando la tecla <code>s</code>.  |  Paso 3: El programa queda instalado correctamente.  |
 
 Y estos para la instalación con gdebi-gtk en modo gráfico.
 
-|  {{ :gdebi-gtk1.png?280 |}}  |  {{ :gdebi-gtk2.png?280 |}}  |  {{ :gdebi-gtk3.png?280 |}}  |
+|  {{ :gdebi-gtk1.png?280 }}  |  {{ :gdebi-gtk2.png?280 }}  |  {{ :gdebi-gtk3.png?280 }}  |
+| ----- | ----- | ---- |
 |  Paso 1: Haga doble clic sobre el fichero <code>.deb</code> descargado y se lanzará gdebi-gtk.  |  Paso 2: Haga clic en «Instalar paquete», se resolverán las dependencias automáticamente y comenzará la instalación.  |  Paso 3: El programa queda instalado correctamente.  |
 
 # Instalación con Centro de software de Lubuntu #
@@ -59,7 +63,8 @@ Puede **instalar aplicaciones con el Centro de software de Lubuntu** navegando p
 
 Existe una pestaña para comprobar las que ya están instaladas, por otro lado gestionar la instalación y desinstalación con la cesta aplicaciones.
 
-|  {{ :lubuntu1.png?280 |}}  |  {{ :lubuntu2.png?280 |}}  |  {{ :lubuntu3.png?280 |}}  |
+|  {{ :lubuntu1.png?280 }}  |  {{ :lubuntu2.png?280 }}  |  {{ :lubuntu3.png?280 }}  |
+| ----- | ----- | ---- |
 |  Menú de aplicaciones disponibles para instalar.  |  Pestaña de software instalado.  |  La cesta de aplicaciones con las aplicaciones pendientes de instalar.  |
 
 Para instalar una aplicación, búsquela con a través de las categorías o por su nombre. Márquela para instalar y aplique los cambios.
@@ -69,13 +74,16 @@ Puede **instalar aplicaciones con Synaptic** de manera visual. Su uso es muy sen
 
 Instalaremos <code>p7zip</code>, el mismo programa que en el ejemplo de <code>apt-get</code>.
 
-|  {{ :synaptic1.png?280 |}}  |  {{ :synaptic2.png?280 |}}  |  {{ :synaptic3.png?280 |}}  |
+|  {{ :synaptic1.png?280 }}  |  {{ :synaptic2.png?280 }}  |  {{ :synaptic3.png?280 }}  |
+| ----- | ----- | ---- |
 |  Paso 1: Abra Synaptic desde el menú «Preferencias» y «Gestor de paquetes Synaptic».  |  Paso 2: Haga clic en buscar y escriba el nombre del software o palabras clave. En este caso <code>p7zip</code>.  |  Paso 3: Haga clic derecho sobre el paquete y luego en «Marcar para instalar».  |
 
-|  {{ :synaptic4.png?280 |}}  |  {{ :synaptic5.png?280 |}}  |  {{ :synaptic6.png?280 |}}  |
+|  {{ :synaptic4.png?280 }}  |  {{ :synaptic5.png?280 }}  |  {{ :synaptic6.png?280 }}  |
+| ----- | ----- | ---- |
 |  Paso 4: Haga clic en «Aplicar».  |  Paso 5: Le pedirá confirmación.  |  Paso 6: El programa quedará instalado.  |
 
 Y ahora lo desinstalaremos.
 
-|  {{ :synaptic7.png?280 |}}  |  {{ :synaptic8.png?280 |}}  |  {{ :synaptic9.png?280 |}}  |
+|  {{ :synaptic7.png?280 }}  |  {{ :synaptic8.png?280 }}  |  {{ :synaptic9.png?280 }}  |
+| ----- | ----- | ---- |
 |  Paso 1: Introduzca el nombre del paquete a desinstalar en el buscador, en este caso <code>p7zip</code> y aparecerá en pantalla.  |  Paso 2: Haga clic derecho y elija «Marcar para desinstalar».  |  Paso 3: Confirme y el programa quedará desinstalado.  |
