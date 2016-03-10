@@ -6,12 +6,15 @@ La política **Opciones de apagado** permite establecer las acciones disponibles
 
 # Asistente #
 
-|  {{ :gecoscc:politicas:gecoscc-shutdown.png?600px|}}  |
+||
+| --- |
+|  {{ :gecoscc:politicas:gecoscc-shutdown.png?600px}}  |
 
 
 # Parámetros #
 
-^  Parámetro  ^ Descripción ^
+|  Parámetro  | Descripción |
+| ---- | ----- |
 |  **¿Desactivar apagado?**  | Establece la opción que permitirá o no el poder cerrar la sesión, apagar, o reiniciar el equipo. |
 
 
