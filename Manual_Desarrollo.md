@@ -210,7 +210,7 @@ Los atributos necesarios para el funcionamiento correcto y que deben de ir en to
   * **job_ids**: Este atributo es usado por las políticas y el Centro de Control para realizar la comunicación de si la ejecución a sido satisfactoria o no
   * **support_os**: Este atributo se usa para ejecutar o no la política en el puesto dependiendo de si su sistema operativo esta soportado o no, ésto se indicará más adelante en los atributos por defecto del cookbook
 
-# 3.2.2 Proveedor # 
+# 3.2.2 Proveedor
 
 En este caso también tenemos que generar el proveedor, que es el fichero que contendrá el código de ejecución de nuestra política.
 
@@ -332,10 +332,9 @@ Es necesario definir los valores de los atributos por defecto, para ello es nece
 default[:gecos_ws_mgmt][:misc_mgmt][:tz_date_res][:server] = ""
 default[:gecos_ws_mgmt][:misc_mgmt][:tz_date_res][:job_ids] = []
 default[:gecos_ws_mgmt][:misc_mgmt][:tz_date_res][:updated_by] = {}
-default[:gecos_ws_mgmt][:misc_mgmt][:tz_date_res][:support_os] = ["GECOS V2", "Gecos V2 Lite"]
-
-
+default[:gecos_ws_mgmt][:misc_mgmt][:tz_date_res][:support_os] = ["GECOS V2", "Gecos V2 Lite"] 
 </code>
+
 
   * **gecos_ws_mgmt**: Es el nombre del cookbook
   * **misc_mgmt**: Es el nombre de la receta donde se ejecuta la política
