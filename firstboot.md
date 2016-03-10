@@ -94,7 +94,7 @@ Si no utiliza un sistema centralizado de validación de usuarios (LDAP o Directo
 
 # <a name="Instalar"/>Instalar software #
 
-Puede **instalar software** manualmente desde el gestor de paquetes, si no quiere utilizar las facilidades que le proporciona GECOS Centro de Control. En general es mucho más sencillo hacerlo a posteriori desde dicha interfaz web con la política [package](https://github.com/gecos-team/gecos-doc/wiki/politicas:package). 
+Puede **instalar software** manualmente desde el gestor de paquetes, si no quiere utilizar las facilidades que le proporciona GECOS Centro de Control. En general es mucho más sencillo hacerlo a posteriori desde dicha interfaz web con la política [package](https://github.com/gecos-team/gecos-doc/wiki/politicas#package). 
 
 |  {{ :gecos-tec:firstboot-install.png?280 }}  |  {{ :gecos-tec:firstboot-install2.png?280 }}  |
 | ------------ | ------------ | 
