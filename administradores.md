@@ -10,8 +10,24 @@ En esta pestaña situada en la zona superior derecha podrá gestionar los **admi
 
 Para **crear un administrador** vaya a la pestaña «Administradores» y siga el asistente.
 
-|  {{:gecoscc:gecoscc-admin1.png?280|}}  |  {{:gecoscc:gecoscc-admin2.png?280|}}  |  {{:gecoscc:gecoscc-admin3.png?280|}}  |
-|  Paso 1: Vaya a la pestaña «Administradores» y pulse en «Añadir administrador».  |  Paso 2: Rellene los campos para el nuevo administrador.  |  Paso 3: El nuevo administrador queda añadido.  |
+<style type="text/css">
+.tg  {border-collapse:collapse;border-spacing:0;}
+.tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+.tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+.tg .tg-yw4l{vertical-align:top}
+</style>
+<table class="tg">
+  <tr>
+    <th class="tg-yw4l">{{:gecoscc:gecoscc-admin1.png?280|}}</th>
+    <th class="tg-yw4l">{{:gecoscc:gecoscc-admin2.png?280|}}</th>
+    <th class="tg-yw4l">{{:gecoscc:gecoscc-admin3.png?280|}}</th>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Paso 1: Vaya a la pestaña «Administradores» y pulse en «Añadir administrador».</td>
+    <td class="tg-yw4l">Paso 2: Rellene los campos para el nuevo administrador.</td>
+    <td class="tg-yw4l">Paso 3: El nuevo administrador queda añadido.</td>
+  </tr>
+</table>
 
 Para convertirlo en **superadministrador**, entre en su perfil y presione en «Definir como superadministrador».
 
