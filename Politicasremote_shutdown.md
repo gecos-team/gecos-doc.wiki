@@ -16,7 +16,8 @@ Para ocasionar un nuevo apagado es necesario aplicarla de nuevo:
 
 # Parámetros #
 
-^  Parámetro  ^ Descripción ^
+|  Parámetro  | Descripción |
+| ------------ | ------------ |
 |  **Tipo de apagado**  | Establece la opción que permite el apagado o el reinicio remoto del equipo. |
 
 
