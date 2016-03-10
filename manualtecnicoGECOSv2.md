@@ -3,18 +3,21 @@
 Este es el **Manual técnico de GECOS v2**. Aquí podrá aprender **qué es** y **para qué sirve** este software, cómo **probarlo e instalarlo** en su equipo, su **manejo** a nivel de usuario y a nivel técnico, las diversas **aplicaciones incluidas** y cómo instalar otras nuevas, la configuración de herramientas de **accesibilidad** y también la **solución de problemas** que puedan surgirle durante su uso.
 
 # ¿Qué es GECOS? #
-{{ :logo-gecos-v2b.png?200|}}
+||
+| ----- |
+|{{ :logo-gecos-v2b.png?200}}|
 **GECOS** (acrónimo de **G**uadalinex **E**scritorio **CO**rporativo e**S**tándar) es una **infraestructura microinformática corporativa basada en software libre**. Se compone de un **sistema operativo** y un numeroso catálogo de aplicaciones -con licencia libre- para el puesto de trabajo, más un servidor capaz de controlar estos puestos remotamente desde una interfaz web centralizada llamada [GECOS Centro de Control](https://github.com/gecos-team/gecos-doc/wiki/:gecoscc:indice).
 # Requisitos #
 
 Existen **dos versiones de GECOS** disponibles, una **ligera** o **Lite** para equipos con prestaciones reducidas y una **completa** o **Integral** para equipos más potentes. La diferencia entre ambas es el entorno de escritorio utilizado (LXDE para la versión Lite y Cinnamon para la Integral) y el número de aplicaciones que vienen instaladas de serie. No obstante, con posterioridad podrá [instalar o desinstalar las aplicaciones](#instalación_de_aplicaciones) que desee.
 
-|                   ^  Versión Lite  ^^  Versión Integral  ^^
-|                   ^  Requisitos mínimos  ^  Requisitos recomendados  ^  Requisitos mínimos  ^  Requisitos recomendados  ^
-^  Procesador       |  Intel/AMD con 1 núcleo  |  Intel/AMD con 1 núcleo  |  Intel/AMD con 1 núcleo  |  Intel/AMD con 2 núcleos  |
-^  Memoria RAM      |  256 MB  |  512 MB  |  512 MB  |  1 GB  |
-^  Disco duro       |  2 GB  |  5 GB  |  3 GB  |  5 GB  |
-^  Tarjeta gráfica  |  SVGA  |  SVGA ATI, Nvidia o Intel  |  Con aceleración 3D y 32 MB\\ Nvidia, AMD/ATI, Intel\\ (Modelos del 2006 en adelante)  |  Con aceleración 3D y 256 MB\\ Nvidia, AMD/ATI, Intel\\ (Modelos del 2008 en adelante)  |
+|                   |  Versión Lite  ||  Versión Integral  ||
+| ----- | ----- | ----- | ----- |----- |
+|                   |  Requisitos mínimos  |  Requisitos recomendados  |  Requisitos mínimos  |  Requisitos recomendados  |
+|  Procesador       |  Intel/AMD con 1 núcleo  |  Intel/AMD con 1 núcleo  |  Intel/AMD con 1 núcleo  |  Intel/AMD con 2 núcleos  |
+|  Memoria RAM      |  256 MB  |  512 MB  |  512 MB  |  1 GB  |
+|  Disco duro       |  2 GB  |  5 GB  |  3 GB  |  5 GB  |
+|  Tarjeta gráfica  |  SVGA  |  SVGA ATI, Nvidia o Intel  |  Con aceleración 3D y 32 MB\\ Nvidia, AMD/ATI, Intel\\ (Modelos del 2006 en adelante)  |  Con aceleración 3D y 256 MB\\ Nvidia, AMD/ATI, Intel\\ (Modelos del 2008 en adelante)  |
 
 # ¿Cómo conseguir GECOS? #
 
@@ -40,9 +43,11 @@ Una de las opciones es **grabar en un DVD** el fichero ''.iso'' descargado. A co
 
 Si se encuentra en GNU/Linux y no tiene ningún software grabador, ejecute el siguiente comando para instalar Brasero: ''sudo apt-get install brasero''
 
-|  {{ ::grabar1.png?280 |}}  |  {{ ::grabar2.png?280 |}}  |  {{ ::grabar3.png?280 |}}  |
+|  {{ ::grabar1.png?280 }}  |  {{ ::grabar2.png?280 }}  |  {{ ::grabar3.png?280 }}  |
+| ----- | ----- | ----- |
 |  Paso 1: Abra Brasero y elija «Grabar una imagen».  |  Paso 2: Seleccione el fichero ''.iso'' que ha descargado y pulse «Grabar».  |  Paso 3: El proceso tomará unos minutos.  |
-|  {{ ::grabar4.png?280 |}}  |
+|  {{ ::grabar4.png?280 }}  |
+| ----- |
 |  Paso 4: El DVD ha quedado correctamente grabado.  |
 
 A continuación se detalla cómo sería el proceso en otros programas de grabación:
@@ -77,7 +82,8 @@ Si se encuentra en GNU/Linux, puede usar **ImageWriter** (instálelo con <code>s
 
 A continuación se explica el procedimiento para UNetbootin.
 
-|  {{ :unetbootin1.png?280 |}}  |  {{ :unetbootin2.png?280 |}}  |  {{ :unetbootin3.png?280 |}}  |
+|  {{ :unetbootin1.png?280 }}  |  {{ :unetbootin2.png?280 }}  |  {{ :unetbootin3.png?280 }}  |
+| ----- | ----- | ----- |
 |  Paso 1: Escoja la opción DiscoImagen con el parámetro «ISO» y seleccione el fichero <code>.iso</code> que haya descargado. En «Tipo» indique «Unidad USB» y elija la «Unidad» perteneciente a la memoria USB.  |  Paso 2: El proceso tomará unos minutos.  |  Paso 3:  La creación de la memoria USB ha acabado. Puede escoger entre reiniciar ahora y arrancar con la memoria USB o más adelante.  |
 
 Una vez haya creado la memoria USB, insértela en su ordenador, reinicie y espere a que arranque.
@@ -116,20 +122,24 @@ Para aprender a manejar el escritorio vaya a la sección «[Manejo del escritori
 
 Estos son los pasos para **instalar la versión Lite** en su equipo.
 
-|  {{ :gecos-tec:gecos-instalar-lite1.png?280 |}}  |  {{ :gecos-tec:gecos-instalar-lite2.png?280 |}}  |  {{ :gecos-tec:gecos-instalar-lite3.png?280 |}}  |
+|  {{ :gecos-tec:gecos-instalar-lite1.png?280 }}  |  {{ :gecos-tec:gecos-instalar-lite2.png?280 }}  |  {{ :gecos-tec:gecos-instalar-lite3.png?280 }}  |
+| ----- | ----- | ----- |
 |  Paso 1: Escoja el idioma y presione en «Instalar GECOS».  |  Paso 2: Verificación de que dispone de espacio, corriente e Internet. Puede marcar «Descargar actualizaciones  mientras se instala» e «Instalar software de terceros» si lo desea. Ambos paquetes de software podrá instalarlos más adelante.  |  Paso 3: Escoja entre «Borrar disco e instalar GECOS» (¡cuidado! esto borrará todo lo que haya en el disco duro) o «Más opciones» (lo que sería un particionado personalizado). Explicaremos el particionado personalizado.  |
 
 <WRAP center round important 90%>
 A la hora de **particionar** su disco duro, tenga cuidado de **no borrar ninguna partición que contenga datos** que quiera conservar. En el ejemplo, el disco duro se encuentra vacío y se usará todo el espacio. Pero si su disco duro contiene particiones de otros sistemas operativos y los quiere conservar, deberá usar el espacio sin particionar que le quede libre. O si las particiones ya ocupan todo el disco duro, deberá redimensionar alguna partición para abrir un hueco para GECOS.
 </WRAP>
 
-|  {{ :gecos-tec:gecos-instalar-lite4.png?280 |}}  |  {{ :gecos-tec:gecos-instalar-lite5.png?280 |}}  |  {{ :gecos-tec:gecos-instalar-lite6.png?280 |}}  |
+|  {{ :gecos-tec:gecos-instalar-lite4.png?280 }}  |  {{ :gecos-tec:gecos-instalar-lite5.png?280 }}  |  {{ :gecos-tec:gecos-instalar-lite6.png?280 }}  |
+| ----- | ----- | ----- |
 |  Paso 4: En este ejemplo tenemos todo el espacio libre y sin particionar. Creamos una «nueva tabla de particiones» y tres particiones: 1) una primaria ext4 de 3000 MB en ''/'', 2) una lógica ext4 de 4500 MB en ''/home'' y 3) un área de intercambio de 1000 MB. Presionamos en «Instalar ahora».  |  Paso 5: Configure la franja horaria y presione en «Continuar».  |  Paso 6: Elija la distribución de teclado y presione en «Continuar».  |
 
-|  {{ :gecos-tec:gecos-instalar-lite7.png?280 |}}  |  {{ :gecos-tec:gecos-instalar-lite8.png?280 |}}  |  {{ :gecos-tec:gecos-instalar-lite9.png?280 |}}  |
+|  {{ :gecos-tec:gecos-instalar-lite7.png?280 }}  |  {{ :gecos-tec:gecos-instalar-lite8.png?280 }}  |  {{ :gecos-tec:gecos-instalar-lite9.png?280 }}  |
+| ----- | ----- | ----- |
 |  Paso 7: Introduzca un nombre de usuario, de equipo y su contraseña. Puede escoger entre iniciar sesión automáticamente o que se le solicite la contraseña. También puede cifrar su carpeta personal. Presione en «Continuar». |  Paso 8: El sistema se instalará. Mientras se completa el proceso, podrá ver algunas imágenes y explicaciones de las aplicaciones disponibles.  |  Paso 9: Pulse en «Reiniciar».  |
 
-|  {{ :gecos-tec:gecos-instalar-lite10.png?280 |}}  |  {{ :gecos-tec:gecos-instalar-lite11.png?280 |}}  |  {{ :gecos-tec:gecos-instalar-lite12.png?280 |}}  |
+|  {{ :gecos-tec:gecos-instalar-lite10.png?280 }}  |  {{ :gecos-tec:gecos-instalar-lite11.png?280 }}  |  {{ :gecos-tec:gecos-instalar-lite12.png?280 }}  |
+| ----- | ----- | ----- |
 |  Paso 10: Le pedirá que retire el DVD o la memoria USB y pulse la tecla «intro».  |  Paso 11: Una vez haya reiniciado, le pedirá su usuario y contraseña.  |  Paso 12: Si los introduce correctamente, en breve podrá ver el escritorio LXDE de GECOS.  |
 
 Para aprender a manejar este escritorio, vaya a la sección «[Escritorio Lite](https://github.com/gecos-team/gecos-doc/wiki/escritorio_Lite)».
@@ -140,7 +150,11 @@ El procedimiento para **instalar la versión Integral** es exactamente el mismo,
 Para aprender a utilizar este escritorio, vaya a la sección «[Escritorio Integral](https://github.com/gecos-team/gecos-doc/wiki/escritorio_Integral)».
 
 # Primer arranque y configuración #
-{{ :gecos-tec:firstboot-network.png?250|Asistente de Configuración de GECOS}}
+
+||
+|-----|
+|{{ :gecos-tec:firstboot-network.png?250 Asistente de Configuración de GECOS}}|
+
 Cuando haya instalado GECOS en el puesto de trabajo y reinicie por primera vez, se mostrará automáticamente el **Asistente de Configuración de GECOS**. Este asistente le ayudará a incluir el equipo nuevo en la red de su organización, vinculándolo a un servidor de credenciales (LDAP o Directorio Activo) y/o a un servidor GECOS. ([Seguir leyendo...](https://github.com/gecos-team/gecos-doc/wiki/Primer_arranque_configuracion))
 
 # <a name="instalación_de_aplicaciones">Instalación de aplicaciones
