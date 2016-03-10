@@ -10,9 +10,8 @@ Una de las opciones es **grabar en un DVD** el fichero ''.iso'' descargado. A co
 
 Si se encuentra en GNU/Linux y no tiene ningún software grabador, ejecute el siguiente comando para instalar Brasero: ''sudo apt-get install brasero''
 
-| | | |
-| ------------ | ------------ | ------------ |
 |  {{ ::grabar1.png?280 }}  |  {{ ::grabar2.png?280 }}  |  {{ ::grabar3.png?280 }}  |
+| ------------ | ------------ | ------------ |
 |  Paso 1: Abra Brasero y elija «Grabar una imagen».  |  Paso 2: Seleccione el fichero ''.iso'' que ha descargado y pulse «Grabar».  |  Paso 3: El proceso tomará unos minutos.  |
 |  {{ ::grabar4.png?280 }}  |
 |  Paso 4: El DVD ha quedado correctamente grabado.  |
