@@ -800,6 +800,7 @@ ruby mongo2AD.rb
 Para exportar los nodos de un LDAP al GCC podemos editar el comando [export_ldap](https://github.com/gecos-team/gecos-ldap-sync/blob/master/exporter/export_ldap.py)
 
 |  Parametros  | Descripción |
+| ------ | ------ |
 |  **GECOSCC_API_URL**  | URL de la API del centro de control que recibe un zip con todo el árbol del LDAP |
 |  **GECOSCC_API_USERNAME**  | Nombre de usuario de un administrador en el GCC |
 |  **GECOSCC_API_PASSWORD**  | Contraseña del administrador anterior puesto |
