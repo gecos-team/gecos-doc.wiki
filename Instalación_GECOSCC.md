@@ -140,7 +140,7 @@ GECOS CC puede configurarse a través del fichero de configuración <code>/opt/g
 
 # Conexiones #
 
-GECOS Centro de Control establece distintas conexiones a través de sus APIs internas y externas ([ver lista](https://github.com/gecos-team/gecoscc-ui/tree/master/gecoscc/api). A continuación se describen las externas.
+GECOS Centro de Control establece distintas conexiones a través de sus APIs internas y externas ([ver lista](https://github.com/gecos-team/gecoscc-ui/tree/master/gecoscc/api)). A continuación se describen las externas.
 
 ^  API  ^  Ruta  ^  Descripción  ^
 |  **ad_import.py**  |  <code>/api/ad-import/</code>  | Importación de datos de Active Directory. |
