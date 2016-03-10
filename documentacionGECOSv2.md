@@ -2,7 +2,9 @@ Esta es la **documentación de GECOS v2**. Aquí podrá aprender **qué es** y *
 
 # Documentación de GECOS v2 #
 
-{{ :logo-gecos-v2b.png?400|}}
+||
+|----|
+|{{ :logo-gecos-v2b.png?400}}|
 
   * [Manual del Centro de Control GECOS](https://github.com/gecos-team/gecos-doc/wiki/:gecoscc:indice)  
 
