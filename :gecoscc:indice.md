@@ -16,12 +16,54 @@ Los **servicios que presta GECOS pueden ampliarse o adaptarse con facilidad** gr
 
 # Requisitos #
 
-|                   ^  GECOS Centro de Control  ^^
-|                   ^  Requisitos mínimos  ^  Requisitos recomendados  ^
-^  Procesador       |  Intel/AMD con 1 núcleo (64 bits)  |  Intel/AMD con 2 núcleos (64 bits)  |
-^  Memoria RAM      |  2 GB  |  4 GB  |
-^  Disco duro       |  20 GB  |  40 GB  |
-^  Tarjeta gráfica  |  SVGA ATI, Nvidia o Intel  |  SVGA ATI, Nvidia o Intel  |
+<style type="text/css">
+.tg  {border-collapse:collapse;border-spacing:0;}
+.tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+.tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+.tg .tg-yw4l{vertical-align:top}
+</style>
+<table class="tg">
+  <tr>
+    <th class="tg-yw4l"><br></th>
+    <th class="tg-yw4l" colspan="2">Versión Lite<br></th>
+    <th class="tg-yw4l" colspan="2">Versión Integral<br></th>
+  </tr>
+  <tr>
+    <td class="tg-yw4l"><br></td>
+    <td class="tg-yw4l">Requisitos mínimos</td>
+    <td class="tg-yw4l">Requisitos recomendados</td>
+    <td class="tg-yw4l">Requisitos mínimos</td>
+    <td class="tg-yw4l">Requisitos recomendados</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Procesador</td>
+    <td class="tg-yw4l">Intel/AMD con 1 núcleo</td>
+    <td class="tg-yw4l">Intel/AMD con 1 núcleo</td>
+    <td class="tg-yw4l">Intel/AMD con 1 núcleo</td>
+    <td class="tg-yw4l">Intel/AMD con 2 núcleos</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Memoria RAM</td>
+    <td class="tg-yw4l">256 MB</td>
+    <td class="tg-yw4l">512 MB</td>
+    <td class="tg-yw4l">512 MB</td>
+    <td class="tg-yw4l">1 GB</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Disco duro</td>
+    <td class="tg-yw4l">2 GB</td>
+    <td class="tg-yw4l">2 GB</td>
+    <td class="tg-yw4l">5 GB</td>
+    <td class="tg-yw4l">3 GB</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Tarjeta gráfica</td>
+    <td class="tg-yw4l">SVGA</td>
+    <td class="tg-yw4l">SVGA ATI, Nvidia o Intel</td>
+    <td class="tg-yw4l">Con aceleración 3D y 32 MBNvidia, AMD/ATI, Intel(Modelos del 2006 en adelante)</td>
+    <td class="tg-yw4l">Con aceleración 3D y 256 MB<br>Nvidia, AMD/ATI, Intel<br>(Modelos del 2008 en adelante)</td>
+  </tr>
+</table>
 
 
 # Instalación de GECOS CC #
