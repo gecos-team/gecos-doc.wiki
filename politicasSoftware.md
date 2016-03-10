@@ -6,6 +6,8 @@ La política **software_sources** permite añadir o eliminar **repositorios de s
 
 Los repositorios que GECOS trae por defecto son:
 
+|||||
+| ------------ | ------------ | ------------ | ------------ |
 | deb | [http://v2.gecos.guadalinex.org/ubuntu/](http://v2.gecos.guadalinex.org/ubuntu/) | precise | main restricted universe multiverse |
 | deb | [http://v2.gecos.guadalinex.org/ubuntu/](http://v2.gecos.guadalinex.org/ubuntu/) | precise-updates | main restricted universe multiverse |
 | deb | [http://v2.gecos.guadalinex.org/ubuntu/](http://v2.gecos.guadalinex.org/ubuntu/) | precise-security | main restricted universe multiverse |
@@ -14,6 +16,8 @@ Los repositorios que GECOS trae por defecto son:
 | deb | [http://v2.gecos.guadalinex.org/gecos/](http://v2.gecos.guadalinex.org/gecos/) | v2 | main |
 # Asistente #
 
+||
+| ------------ |
 |  {{ :gecoscc:politicas:gecoscc-softwaresources.png?600px|}}  |
 
 
@@ -21,7 +25,9 @@ Los repositorios que GECOS trae por defecto son:
 <WRAP right round info 30%>
 Políticas relacionadas: [auto_updates](https://github.com/gecos-team/gecos-doc/wiki/politicasReglas) y [package](https://github.com/gecos-team/gecos-doc/wiki/politicas#Package)
 </WRAP>
-^  Parámetro  ^ Descripción ^
+
+|  Parámetro  | Descripción |
+| ------------ | ------------ |
 |  **Server key**  | Clave del servidor. |
 |  **Uri**  | Dirección de acceso al repositorio. |
 |  **Components**  | Categorías en las que está organizado el repositorio: ''main'' (software soportado oficialmente), ''restricted'' (software soportado pero que no tiene una licencia completamente libre), ''universe'' (software mantenido por la comunidad), ''multiverse'' (software que no es libre). |
