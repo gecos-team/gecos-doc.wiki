@@ -13,7 +13,9 @@ La política **Administradores locales** concede o revoca **privilegios de admin
 <WRAP right round info 30%>
 Políticas relacionadas: [local_groups](https://github.com/gecos-team/gecos-doc/wiki/Politicaslocal_groups) y [local_users](https://github.com/gecos-team/gecos-doc/wiki/Politicaslocal_users)
 </WRAP>
-^  Parámetro  ^ Descripción ^
+
+|  Parámetro  | Descripción |
+| ------------ | ------------ |
 |  **Usuarios**  | Lista de usuarios a los que asignarles permisos de administrador. |
 |  **Usuarios a eliminar**  | Lista de usuarios a los que retirar permisos de administrador. |
 
