@@ -1,8 +1,10 @@
 # Manual de Sistemas del Centro de Control GECOS #
 
-# 1. Componentes del Centro de Control #
+# <a name="Componentes" /> 1. Componentes del Centro de Control #
 
-{{ :gecoscc-sys:grafo_gecos.png?300|Arquitectura de GECOS}}
+||
+|----|
+|{{ :gecoscc-sys:grafo_gecos.png?300 Arquitectura de GECOS}}|
 
 El centro de control de GECOS o **G**ECOS **C**ontrol **C**enter (GCC) es un sistema complejo que tiene varios componentes que iremos comentando a continuación.
 
@@ -18,13 +20,17 @@ Aunque toda web tiene un front-end y un back-end, en este sistema la separación
 
 # 1.1.1 Front-end #
 
-{{ :gecoscc:elementos.png?300|Elementos que se pueden añadir}}
+||
+|----|
+|{{ :gecoscc:elementos.png?300 Elementos que se pueden añadir}}|
 
 Es una aplicación javascript la cual usar el framework [backbone](http://backbonejs.org/) con [marionette](http://marionettejs.com/) desde la cual se nos presenta un árbol paginado de diferentes tipos de nodos. Los nodos que pueden tener hijos son solo las unidades organizativas y dominios (unidades organizativas de primer nivel), el resto de tipos de nodos solo pueden ser nodos hojas.
 
 Además de esta clasificación existen nodos activos y nodos pasivos. Los nodos activos (estaciones de trabajo, usuarios, unidades organizativas y grupos) son susceptibles de añadirles una política, los nodos pasivos (repositorios de software, impresoras y almacenamientos remotos) podrán ser parámetros de algunas de estas políticas.
 
-{{ :gecoscc:gecoscc-crearou3.png?300|Creación de una unidad organizativa}}
+||
+|----|
+|{{ :gecoscc:gecoscc-crearou3.png?300 Creación de una unidad organizativa}}|
 
 El fron-end intenta ser lo más autónomo posible, es decir intenta que un usuario administrador pueda añadir, modificar y borrar nodos, añadir y eliminar políticas sin tener que realizar peticiones (salvo peticiones de lectura: GET) al back-end. Con lo que conseguimos poder modificar muchos nodos de una manera muy rápida, ya que todo se va almacenando en el navegador. Cuando el administrador ha terminado debe darle al botón "aplicar cambios" que se encuentra arriba a la derecha y todos los cambios que éste haya realizado se ejecutarán en lotes.
 
@@ -96,7 +102,9 @@ db.jobs.remove({administrator_username: "admin"})
 
 # 1.3 Gestor de colas #
 
-{{ :gecoscc:gecoscc-eventoscola.png?300|}}
+||
+|----|
+|{{ :gecoscc:gecoscc-eventoscola.png?300}}|
 
 El gestor de colas utilizado es [Celery](http://www.celeryproject.org). Celery es un gestor para realizar tareas asíncronas escrito en [Python](https://www.python.org/).
 
@@ -131,7 +139,9 @@ Para conseguir esto debemos asegurarnos de dos puntos fundamentales:
 - Todas las pilas deben tener el mismos software con la misma versión.
 - Los datos deben estar replicados en todas las pilas.
 
-{{ :gecoscc-sys:gecos_diagram1.png?500| Arquitectura HA}}
+||
+|----|
+|{{ :gecoscc-sys:gecos_diagram1.png?500  Arquitectura HA}}|
 
 Para conseguir esto vamos a utilizar las herramientas [KeepAlived](http://www.keepalived.org), [DRBD](http://www.drbd.org), [HaProxy](http://www.haproxy.org).
 
@@ -458,7 +468,7 @@ mount /dev/drbd0 en /var/opt/chef-server
 
 
 # 2.4 Capa Gecos CC UI #
-En el punto [gecoscc-sys:indice#componentes_del_centro_de_control|componentes_del_centro_de_control]() hemos definido cada una de las partes que componen el centro de control, serán varios de estos componentes los que debemos modificar para permitir el uso del servicio en alta disponibilidad con balanceo de carga. Para empezar definimos un mínimo de 3 nodos, que viene fijado por [MongoDB(http://www.mongodb.org), que requiere un nodo Primario, otro secundario y un árbitro para la configuración Replication Set que vamos a usar.
+En el punto [componentes_del_centro_de_control](https://github.com/gecos-team/gecos-doc/wiki/Manual_Sistemas_Centro_Control_GECOS#Componentes) hemos definido cada una de las partes que componen el centro de control, serán varios de estos componentes los que debemos modificar para permitir el uso del servicio en alta disponibilidad con balanceo de carga. Para empezar definimos un mínimo de 3 nodos, que viene fijado por [MongoDB(http://www.mongodb.org), que requiere un nodo Primario, otro secundario y un árbitro para la configuración Replication Set que vamos a usar.
 
 
 # 2.4.1 Instalación base #
@@ -787,7 +797,7 @@ Los recursos que deberemos medir son:
 
 # 5.1 Servidor Chef #
 
-Antes de poder realizar copias de seguridad del servidor Chef es necesaria la instalación de la gema de Ruby [https://github.com/mdxp/knife-backup|knife-backup]() ejecutando el siguiente comando:
+Antes de poder realizar copias de seguridad del servidor Chef es necesaria la instalación de la gema de Ruby [knife-backup](https://github.com/mdxp/knife-backup) ejecutando el siguiente comando:
 <code bash>
 gem install knife-backup
 </code>
