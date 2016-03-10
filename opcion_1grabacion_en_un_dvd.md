@@ -10,9 +10,11 @@ Una de las opciones es **grabar en un DVD** el fichero ''.iso'' descargado. A co
 
 Si se encuentra en GNU/Linux y no tiene ningún software grabador, ejecute el siguiente comando para instalar Brasero: ''sudo apt-get install brasero''
 
-|  {{ ::grabar1.png?280 |}}  |  {{ ::grabar2.png?280 |}}  |  {{ ::grabar3.png?280 |}}  |
+| | | |
+| ------------ | ------------ | ------------ |
+|  {{ ::grabar1.png?280 }}  |  {{ ::grabar2.png?280 }}  |  {{ ::grabar3.png?280 }}  |
 |  Paso 1: Abra Brasero y elija «Grabar una imagen».  |  Paso 2: Seleccione el fichero ''.iso'' que ha descargado y pulse «Grabar».  |  Paso 3: El proceso tomará unos minutos.  |
-|  {{ ::grabar4.png?280 |}}  |
+|  {{ ::grabar4.png?280 }}  |
 |  Paso 4: El DVD ha quedado correctamente grabado.  |
 
 A continuación se detalla cómo sería el proceso en otros programas de grabación:
@@ -47,7 +49,9 @@ Si se encuentra en GNU/Linux, puede usar **ImageWriter** (instálelo con <code>s
 
 A continuación se explica el procedimiento para UNetbootin.
 
-|  {{ :unetbootin1.png?280 |}}  |  {{ :unetbootin2.png?280 |}}  |  {{ :unetbootin3.png?280 |}}  |
+|  |  |  |
+| ------------ | ------------ | ------------ |
+|  {{ :unetbootin1.png?280 }}  |  {{ :unetbootin2.png?280 }}  |  {{ :unetbootin3.png?280 }}  |
 |  Paso 1: Escoja la opción DiscoImagen con el parámetro «ISO» y seleccione el fichero <code>.iso</code> que haya descargado. En «Tipo» indique «Unidad USB» y elija la «Unidad» perteneciente a la memoria USB.  |  Paso 2: El proceso tomará unos minutos.  |  Paso 3:  La creación de la memoria USB ha acabado. Puede escoger entre reiniciar ahora y arrancar con la memoria USB o más adelante.  |
 
 Una vez haya creado la memoria USB, insértela en su ordenador, reinicie y espere a que arranque.
