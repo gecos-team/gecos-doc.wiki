@@ -13,7 +13,7 @@ La política **Lista de Repositorios** permite establecer la visibilidad de uno 
 
 # Parámetros #
 <WRAP right round info 30%>
-Políticas relacionadas: [printer_can_view](https://github.com/gecos-team/gecos-doc/wiki/printer_can_view) y [storage_can_view](https://github.com/gecos-team/gecos-doc/wiki/storage_can_view)
+Políticas relacionadas: [printer_can_view](https://github.com/gecos-team/gecos-doc/wiki/printer_can_view) y [storage_can_view](https://github.com/gecos-team/gecos-doc/wiki/Politicasstorage_can_view)
 </WRAP>
 
 |  Parámetro  | Descripción |
