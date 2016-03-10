@@ -13,7 +13,9 @@ La política **Grupos locales** permite hacer operaciones con **grupos locales**
 <WRAP right round info 30%>
 Políticas relacionadas: [local_admin_users](https://github.com/gecos-team/gecos-doc/wiki/Politicaslocal_admin_users) y [local_users](https://github.com/gecos-team/gecos-doc/wiki/politicasUsuarios)
 </WRAP>
-^  Parámetro  ^ Descripción ^
+
+|  Parámetro  | Descripción |
+| ------------ | ------------ |
 |  **Usuarios**  | Lista de usuarios que se quiere que pertenezcan al grupo. |
 |  **Grupo**  | Nombre del grupo. |
 
