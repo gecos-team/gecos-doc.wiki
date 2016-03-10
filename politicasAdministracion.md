@@ -13,7 +13,8 @@ Durante la instalación del puesto ya configuró un servidor de hora (//ntp serv
 
 # Parámetros #
 
-^  Parámetro  ^ Descripción ^
+|  Parámetro  | Descripción |
+|-----|------|
 |  **Servidor NTP**  | La dirección del servidor de tiempo NTP. |
 
 # Implicaciones de retirar la política #
