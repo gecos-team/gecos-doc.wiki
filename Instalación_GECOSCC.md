@@ -35,7 +35,7 @@ Existen varios **roles de administrador** que trabajan con GECOS Centro de Contr
 
 El superadministrador puede [crear estos tres tipos de administradores](https://github.com/gecos-team/gecos-doc/wiki/administradores) desde la interfaz de GECOS Centro de Control.
 
-# ´<a name="Importación de políticas"/>Importación de políticas #
+# <a name="Importación de políticas"/>Importación de políticas #
 
 Para **importar las políticas** existentes en <code>chef-server</code> haga lo siguiente:
 
