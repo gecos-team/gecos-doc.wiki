@@ -90,7 +90,7 @@ Puede **probar GECOS** en su equipo **sin necesidad de instalarlo** y **sin ries
 
 # <a name="instalacion_de_gecos">Instalación de GECOS
 
-La **instalación de GECOS** es sencilla, un asistente le guiará a través de todo el proceso. Se le pedirá que indique el idioma, en que zona del disco duro se instalará, franja horaria, distribución de teclado y otras opciones. ([Seguir leyendo...](https://github.com/gecos-team/gecos-doc/wiki/Probar_GECOS_sin_instalarlo#Instalar))
+La **instalación de GECOS** es sencilla, un asistente le guiará a través de todo el proceso. Se le pedirá que indique el idioma, en que zona del disco duro se instalará, franja horaria, distribución de teclado y otras opciones. ([Seguir leyendo...](https://github.com/gecos-team/gecos-doc/wiki/instalacion)
 
 # Primer arranque y configuración #
 {{ :gecos-tec:firstboot-network.png?250|Asistente de Configuración de GECOS}}
