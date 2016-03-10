@@ -19,7 +19,7 @@ GECOS Centro de Control evita desplazamientos, incrementa la productividad, faci
 
 Los **servicios que presta GECOS pueden ampliarse o adaptarse con facilidad** gracias a su estructura modular.
 
-# Requisitos #
+# <a name="Requisitos " />Requisitos #
 
 <style type="text/css">
 .tg  {border-collapse:collapse;border-spacing:0;}
