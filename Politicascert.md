@@ -11,7 +11,8 @@ La política **Gestión de Certificados** permite la gestión de certificados di
 
 # Parámetros #
 
-^  Parámetro  ^ Descripción ^
+|  Parámetro  | Descripción |
+| ------------ | ------------ |
 |  **Almacenes de claves de Java**  | Ruta con el almacén de claves de java. |
 
 # Certificados raíces de Autoridades de Certificación (CA) #
