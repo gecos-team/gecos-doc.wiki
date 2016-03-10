@@ -6,7 +6,9 @@ La política **Reglas de actualizaciones automáticas** configura las **actualiz
 
 # Asistente #
 
-|  {{ :gecoscc:politicas:gecoscc-autoupdates.png?600px|}}  |
+||
+| ----- |
+|  {{ :gecoscc:politicas:gecoscc-autoupdates.png?600px}}  |
 
 
 # Parámetros #
@@ -15,17 +17,20 @@ Políticas relacionadas: [package](https://github.com/gecos-team/gecos-doc/wiki/
 </WRAP>
 Existen tres opciones para configurar cuándo en el que se harán las actualizaciones. Puede usar solo una de ellas o varias a la vez.
 
-^  Parámetro  ^ Descripción ^
+|  Parámetro  | Descripción |
+| -------------| ------ |
 |  **Mes**  | Número del mes o asterisco (''*'') para todos. |
 |  **Día**  | Número del día del mes o asterisco (''*'') para todos. |
 |  **Hora**  | Número de la hora (en formato 24 horas) o asterisco (''*'') para todas. |
 |  **Minuto**  | Número del minuto o asterisco (''*'') para todos. |
 
-^  Parámetro  ^ Descripción ^
+|  Parámetro  | Descripción |
+| -------------| ------ |
 |  **Actualizar al inicio**  | Establece si se actualiza al arrancar el sistema. |
 |  **Actualizar al apagado**  | Establece si se actualiza al apagar el sistema. |
 
-^  Parámetro  ^ Descripción ^
+|  Parámetro  | Descripción |
+| -------------| ------ |
 |  **Día**  | Día de la semana. |
 |  **Hora**  | Hora (en formato 24 horas). |
 |  **Minuto**  | Minutos. |
