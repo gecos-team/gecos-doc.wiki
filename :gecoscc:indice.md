@@ -66,7 +66,7 @@ Las **políticas** son instrucciones y parámetros que se aplican a un puesto de
   * **[Control de software](https://github.com/gecos-team/gecos-doc/wiki/politicasPoliticas#software)**: actualizaciones automáticas, instalación y desinstalación de aplicaciones, configuraciones especiales y fuentes de software.
   * **[Control de redes](https://github.com/gecos-team/gecos-doc/wiki/politicasPoliticas#redes)**: configuración de conexiones.
   * **[Control de impresoras](https://github.com/gecos-team/gecos-doc/wiki/politicasPoliticas#impresoras)**: configuración de impresión.
-  * **[Visibilidad](https://github.com/gecos-team/gecos-doc/wiki/politicasPoliticas#Visibilidad)**: control de la visibilidad de impresoras, repositorios, almacenamientos externos por otros elementos.
+  * **[Visibilidad](https://github.com/gecos-team/gecos-doc/wiki/politicasPoliticas)**: control de la visibilidad de impresoras, repositorios, almacenamientos externos por otros elementos.
   * **[Otras](https://github.com/gecos-team/gecos-doc/wiki/politicasPoliticas#otras)**: políticas usadas internamente por GECOS.
 
 GECOS es software libre. Usted puede desarrollar nuevas políticas o adaptar las existentes. Durante la gestión de su parque informático con GECOS Centro de Control se encontrará con una serie de [conceptos](https://github.com/gecos-team/gecos-doc/wiki/politicasPoliticas#Conceptos) que conviene conocer. ([Seguir leyendo...](https://github.com/gecos-team/gecos-doc/wiki/politicasPoliticas))
