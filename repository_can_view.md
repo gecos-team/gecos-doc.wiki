@@ -6,6 +6,8 @@ La política **Lista de Repositorios** permite establecer la visibilidad de uno 
 
 # Asistente #
 
+||
+|------|
 |  {{ :gecoscc:políticas:gecoscc-repocanview.png?600px|}}  |
 
 
@@ -13,7 +15,9 @@ La política **Lista de Repositorios** permite establecer la visibilidad de uno 
 <WRAP right round info 30%>
 Políticas relacionadas: [printer_can_view](https://github.com/gecos-team/gecos-doc/wiki/printer_can_view) y [storage_can_view](https://github.com/gecos-team/gecos-doc/wiki/storage_can_view)
 </WRAP>
-^  Parámetro  ^ Descripción ^
+
+|  Parámetro  | Descripción |
+| ---- | ---- |
 |  **Lista de Repositorios**  | Lista de repositorios de software disponibles. |
 
 Puede añadir tantos como desee.
