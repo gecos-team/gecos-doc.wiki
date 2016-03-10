@@ -12,7 +12,8 @@ Para realizar una **actualización sin cambio de versión**  debe utilizar el co
 
 Esta opción solo actualiza los paquetes cuyas dependencias no requieran instalar o desinstalar otros paquetes.
 
-|  {{ :gecos-tec:actualizar1.png?280 |}}  |  {{ :gecos-tec:actualizar2.png?280 |}}  |  {{ :gecos-tec:actualizar3.png?280 |}}  |
+|  {{ :gecos-tec:actualizar1.png?280 }}  |  {{ :gecos-tec:actualizar2.png?280 }}  |  {{ :gecos-tec:actualizar3.png?280 }}  |
+| ------------ |------------ |------------ |
 |  Paso 1: Actualice la lista de paquetes con <code>sudo apt-get update</code>.  |  Paso 2: La lista de paquetes queda actualizada.  |  Paso 3: Actualice los paquetes instalados con <code>sudo apt-get upgrade</code>. Este paso requiere confirmación.  |
 
 # Actualización a una versión superior #
@@ -21,7 +22,8 @@ Para realizar una **actualización a una versión superior** debe utilizar el co
 
 Esta opción puede instalar o desinstalar paquetes que sean dependencias de otros.
 
-|  {{ :gecos-tec:actualizar1.png?280 |}}  |  {{ :gecos-tec:actualizar2.png?280 |}}  |  {{ :gecos-tec:actualizar4.png?280 |}}  |
+|  {{ :gecos-tec:actualizar1.png?280 }}  |  {{ :gecos-tec:actualizar2.png?280 }}  |  {{ :gecos-tec:actualizar4.png?280 }}  |
+|------------ |------------ |------------ |
 |  Paso 1: Actualice la lista de paquetes con <code>sudo apt-get update</code>.  |  Paso 2: La lista de paquetes queda actualizada.  |  Paso 3: Actualice el sistema completo con <code>sudo apt-get dist-upgrade</code>. Este paso requiere confirmación.  |
 
 # Solución de problemas #
