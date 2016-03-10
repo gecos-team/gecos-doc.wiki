@@ -27,24 +27,24 @@ Además del término **política** definido anteriormente, durante la gestión d
     <th class="tg-yw4l">Usuario (User)</th>
   </tr>
   <tr>
-    <td class="tg-yw4l">Un **nodo** es un puesto de trabajo. El [Asistente de Configuración de GECOS](https://github.com/gecos-team/gecos-doc/wiki/firstboot) instala automáticamente el cliente necesario y lo configura para que el puesto de trabajo se conecte con el servidor periódicamente y revise la lista de políticas asignadas.</td>
-    <td class="tg-yw4l">Un **usuario** es una persona que utiliza un puesto de trabajo de manera habitual, en exclusiva o compartido. Se identifican localmente en cada puesto de trabajo, o contra un sistema central de tipo LDAP o Directorio Activo.</td>
+    <td class="tg-yw4l">Un <b>nodo</b> es un puesto de trabajo. El [Asistente de Configuración de GECOS](https://github.com/gecos-team/gecos-doc/wiki/firstboot) instala automáticamente el cliente necesario y lo configura para que el puesto de trabajo se conecte con el servidor periódicamente y revise la lista de políticas asignadas.</td>
+    <td class="tg-yw4l">Un <b>usuario</b> es una persona que utiliza un puesto de trabajo de manera habitual, en exclusiva o compartido. Se identifican localmente en cada puesto de trabajo, o contra un sistema central de tipo LDAP o Directorio Activo.</td>
   </tr>
   <tr>
     <td class="tg-yw4l">Idempotencia (Idempotence)</td>
     <td class="tg-yw4l">«Desvigilancia»</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">El término **idempotencia** hace referencia a que toda política se aplica y luego se supervisa que se cumple mientras esté asignada al puesto de trabajo o grupo. Si la política implica, por ejemplo, una instalación de paquetes o la creación de un fichero, cada vez que la runlist se ejecute, Chef comprobará que el estado de esos paquetes o ficheros es el correcto. Si no es así, volverá a instalar los paquetes o a crear los ficheros para hacer cumplir la política.</td>
-    <td class="tg-yw4l">La «**desvigilancia**» se produce cuando se retira una política. La acción que dicha política hubiera hecho sobre el puesto de trabajo o grupo **no es revertida**, la política deja de aplicarse simplemente. Si se quisiera revertir lo que hizo la política, habría que preparar una que hiciera justo lo contrario. Por ejemplo, si ha aplicado una política para instalar un paquete de software y quiere desinstalarlo, no basta con retirar la política de instalación, tiene que crear una que desinstale dicho paquete.</td>
+    <td class="tg-yw4l">El término <b>idempotencia</b> hace referencia a que toda política se aplica y luego se supervisa que se cumple mientras esté asignada al puesto de trabajo o grupo. Si la política implica, por ejemplo, una instalación de paquetes o la creación de un fichero, cada vez que la runlist se ejecute, Chef comprobará que el estado de esos paquetes o ficheros es el correcto. Si no es así, volverá a instalar los paquetes o a crear los ficheros para hacer cumplir la política.</td>
+    <td class="tg-yw4l">La «<b>desvigilancia</b>» se produce cuando se retira una política. La acción que dicha política hubiera hecho sobre el puesto de trabajo o grupo <b>no es revertida</b>, la política deja de aplicarse simplemente. Si se quisiera revertir lo que hizo la política, habría que preparar una que hiciera justo lo contrario. Por ejemplo, si ha aplicado una política para instalar un paquete de software y quiere desinstalarlo, no basta con retirar la política de instalación, tiene que crear una que desinstale dicho paquete.</td>
   </tr>
   <tr>
     <td class="tg-yw4l">Lista de ejecución (Runlist)</td>
     <td class="tg-yw4l">Grupos (Groups)</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">La **lista de ejecución** contiene las políticas que un puesto de trabajo tiene asignadas y que se ejecutarán con periodicidad.</td>
-    <td class="tg-yw4l">Un **grupo** se compone de varios puestos de trabajo que tengan un mismo perfil para facilitar su gestión. Los puestos de trabajo tienen prioridad sobre los grupos.</td>
+    <td class="tg-yw4l">La <b>lista de ejecución</b> contiene las políticas que un puesto de trabajo tiene asignadas y que se ejecutarán con periodicidad.</td>
+    <td class="tg-yw4l">Un <b>grupo</b> se compone de varios puestos de trabajo que tengan un mismo perfil para facilitar su gestión. Los puestos de trabajo tienen prioridad sobre los grupos.</td>
   </tr>
 </table>
 
