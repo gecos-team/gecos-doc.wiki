@@ -6,14 +6,18 @@ La política **Configuración de aplicaciones** permite establecer **configuraci
 
 # Asistente #
 
-|  {{ :gecoscc:politicas:gecoscc-appconfig.png?600px|}}  |
+||
+|--------|
+|  {{ :gecoscc:politicas:gecoscc-appconfig.png?600px}}  |
 
 
 # Parámetros #
 <WRAP right round info 30%>
 Políticas relacionadas: [package](https://github.com/gecos-team/gecos-doc/wiki/politicas#package)
 </WRAP>
-^  Parámetro  ^ Descripción ^
+
+|  Parámetro  | Descripción |
+| ----- | ---- |
 |  **Configuración de Firefox**  | Configuración especial para Firefox. |
 |  **Configuración de Thunderbird**  | Configuración especial para Thunderbird. |
 |  **Configuración de Java**  | Configuración especial para Java. |
