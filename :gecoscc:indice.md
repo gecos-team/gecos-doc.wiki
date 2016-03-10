@@ -6,7 +6,7 @@ Con este **manual de GECOS Centro de Control** (GECOS CC) aprenderá a administr
 {{:logo-gecos-v2b.png?200 |}}
 **GECOS** (acrónimo de **G**uadalinex **E**scritorio **CO**rporativo e**S**tándar) es una **infraestructura microinformática corporativa basada en software libre**.
 
-Se compone de un [[:gecos-tec:indice|sistema operativo y un numeroso catálogo de aplicaciones]] -con licencia libre- para el puesto de trabajo, más un servidor capaz de controlar estos puestos remotamente desde una interfaz web centralizada llamada **GECOS Centro de Control**.
+Se compone de un [sistema operativo y un numeroso catálogo de aplicaciones](https://github.com/gecos-team/gecos-doc/wiki/indice) -con licencia libre- para el puesto de trabajo, más un servidor capaz de controlar estos puestos remotamente desde una interfaz web centralizada llamada **GECOS Centro de Control**.
 
 GECOS Centro de Control es un panel de control simplificado y orientado específicamente a la **gestión de un parque microinformático** típico. Aprovechando la potencia del gestor de despliegues Chef, pero eliminando su complejidad, GECOS Centro de Control hace que los procedimientos habituales de un administrador de microinformática sean intuitivos y eficaces.
 {{ :gecoscc:esquema-gecos.png?450 |Esquema de una infraestructura microinformática usando GECOS}}
@@ -48,13 +48,13 @@ Para simplificar el [primer arranque y configuración](https://github.com/gecos-
 
 Los **elementos** disponibles en GECOS Centro de Control se clasifican en los siguientes tipos:
 
-  * **[Puestos de trabajo](https://github.com/gecos-team/gecos-doc/wiki/Elementos#Puestos de trabajo)**: las máquinas donde se identifican y trabajan los usuarios. Estos elementos son creados automáticamente cuando un puesto de trabajo se vincula con GECOS Centro de Control.
+  * **[Puestos de trabajo](https://github.com/gecos-team/gecos-doc/wiki/Elementos#Puestos)**: las máquinas donde se identifican y trabajan los usuarios. Estos elementos son creados automáticamente cuando un puesto de trabajo se vincula con GECOS Centro de Control.
   * **[Usuarios](https://github.com/gecos-team/gecos-doc/wiki/Elementos#Usuarios)**: las personas que pueden identificarse y trabajar en los puestos de trabajo.
-  * **[Unidades organizativas](https://github.com/gecos-team/gecos-doc/wiki/Elementos#Unidades organizativas)**: estructura que contiene a los demás elementos.
+  * **[Unidades organizativas](https://github.com/gecos-team/gecos-doc/wiki/Elementos#Usuarios)**: estructura que contiene a los demás elementos.
   * **[Grupos](https://github.com/gecos-team/gecos-doc/wiki/Elementos#Grupos)**: estructura para organizar elementos que compartan alguna característica.
   * **[Impresoras](https://github.com/gecos-team/gecos-doc/wiki/Elementos#Impresoras)**: dispositivos de impresión.
-  * **[Almacenamientos remotos](https://github.com/gecos-team/gecos-doc/wiki/Elementos#Almacenamientos remotos)**: sistemas de almacenamiento en red.
-  * **[Repositorios de software](https://github.com/gecos-team/gecos-doc/wiki/Elementos#Repositorios de software)**: catálogos de aplicaciones para su uso por los puestos de trabajo.
+  * **[Almacenamientos remotos](https://github.com/gecos-team/gecos-doc/wiki/Elementos#Almacenamientos)**: sistemas de almacenamiento en red.
+  * **[Repositorios de software](https://github.com/gecos-team/gecos-doc/wiki/Elementos#Repositorios)**: catálogos de aplicaciones para su uso por los puestos de trabajo.
 
 Puede organizarlos a su vez en unidades organizativas y grupos conformando un árbol. Podrá aplicar políticas sobre ellos individualmente o sobre conjuntos de ellos. ([Seguir leyendo...](https://github.com/gecos-team/gecos-doc/wiki/Elementos))
 # Políticas #
