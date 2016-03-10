@@ -15,6 +15,9 @@ El **manejo del escritorio** y sus características variarán en función de si 
 Aprenderá a usarlo y a realizar todas las acciones que le ayudarán en su día a día. Todos los elementos del escritorio son altamente configurables.
 
 # Aplicaciones y componentes incluidos #
+
+| |
+| ---- |
 {{ :desktops:cinnamon-gecos-escritorio.png?250|Escritorio Cinnamon}}
 
 Las **aplicaciones y componentes incluidos** en la versión Lite e Integral cubren lo más básico.
