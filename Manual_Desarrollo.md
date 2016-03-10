@@ -6,14 +6,16 @@ Los repositorios de desarrollo se encuentran en [Github](https://github.com/geco
 
 # 1.1 Interfaz de usuarios y sincronizadores (GCC) #
 
-^  Repositorio  ^ Descripción ^ Tag ^
+|  Repositorio  | Descripción | Tag |
+| ------ | ------- | ------- |
 |  **[gecoscc-ui](https://github.com/gecos-team/gecos-doc/wiki/gecoscc-ui)**  | Interfaz de usuario del GCC | 2.1.8 |
 |  **[gecos-ad-sync](https://github.com/gecos-team/gecos-ad-sync)**  | Sincronizador de Directorio Activo con GCC | 0.2.0 |
 |  **[gecos-ldap-sync](https://github.com/gecos-team/gecos-ldap-sync)**  | Sincronizador de LDAP con GCC | 0.1.0 |
 
 # 1.2 Instalador y cookbooks (GCC) #
 
-^  Repositorio  ^ Descripción ^ Tag ^
+|  Repositorio  | Descripción | Tag |
+| ------ | ------- | ------- |
 |  **[gecoscc-chef-server-repo](https://github.com/gecos-team/gecos-doc/wiki/gecoscc-chef-server-repo)**  | Repositorio con todos los componentes necesarios para instalar un GCC | 0.7.0 |
 |  **[cookbook-gecosccui](https://github.com/gecos-team/gecos-doc/wiki/cookbook-gecosccui)**  | Cookbook de instalación de la interfaz de usuario GCC | 0.7.0 |
 |  **[gecoscc-chef-server-cookbook](https://github.com/gecos-team/gecos-doc/wiki/gecoscc-chef-server-cookbook)**  | Cookbook de instalación del servidor de chef | 0.1.1 |
@@ -22,14 +24,16 @@ Los repositorios de desarrollo se encuentran en [Github](https://github.com/geco
 
 # 1.3 Paquetes de asistentes #
 
-^  Repositorio  ^ Descripción ^ Tag ^
+|  Repositorio  | Descripción | Tag |
+| ------ | ------- | ------- |
 |  **[gecosws-config-assistant](https://github.com/gecos-team/gecosws-config-assistant)**  | Paquete que contiene el asistente para vincular un puesto gecos a un centro de control | 0.8.0-0gecos4 |
 |  **[gecosws-firstart](https://github.com/gecos-team/gecosws-firstart)**  | Paquete que contiene el asistente de primer arranque |0.10-0gecos1  |
 |  **[gecosws-chef-snitch](https://github.com/gecos-team/gecosws-chef-snitch)**  | Paquete que contiene el demonio de actualizaciones automáticas |  1.0gecos15trusty23|
 
 # 1.4 Paquetes distro #
 
-^  Repositorio  ^ Descripción ^ Tag ^
+|  Repositorio  | Descripción | Tag |
+| ------ | ------- | ------- |
 |  **[gecosws-meta](https://github.com/gecos-team/gecosws-meta)**  | Paquete que contiene todas las dependencias para instalar un sistema gecos completo | 2.0gecos58trusty72 |
 |  **[gecosws-light-meta](https://github.com/gecos-team/gecosws-light-meta)**  | Paquete que contiene todas las dependencias para instalar un sistema gecos lite completo |2.0gecos36trusty44 |
 |  **[gecosws-system-conf](https://github.com/gecos-team/gecosws-cinnamon-conf)**  | Paquete que contiene las configuraciones del sistema | 2.0gecos7trusty9 |
@@ -72,7 +76,8 @@ Tras una petición de creación, modificación o borrado de un conjunto de objec
         - Devolver conexión al puesto
 # 2.1 Frameworks #
 
-^  Framework  ^ Uso ^
+|  Framework  | Uso |
+| ------ | ------- | 
 |  **[Pyramid](http://www.pylonsproject.org/)**  | Framework Python usado para back-end del centro de control: CRUD, gestión de usuarios, informes, etc |
 |  **[Celery](http://www.celeryproject.org/)**  | Framework Python usado para comunicar el back-end del centro de control con el servidor Chef |
 |  **[Backbonejs](http://backbonejs.org/)**  | Framework JS usado para front-end del centro de control para crear las vistas y modelos |
@@ -81,7 +86,8 @@ Tras una petición de creación, modificación o borrado de un conjunto de objec
 
 # 2.2 Lenguajes #
 
-^  Lenguaje  ^ Uso ^
+|  Lenguaje  | Uso |
+| ------ | ------- |
 |  **[Python](http://python.org/)**  | Usado en el back-end y en celery |
 |  **[JavaScript](http://es.wikipedia.org/wiki/JavaScript)**  | Usado en el front-end |
 # 2.3 Esquema de permisos. Visibilidad. #
@@ -128,14 +134,16 @@ Y tras esto volver a realizar el proceso anterior: buscar el literal en los cat�
 
 La i18n de las políticas al igual que su esquema viene en el [metadata](https://github.com/gecos-team/gecos-workstation-management-cookbook/blob/master/metadata.rb), en los campos title, title_es, description y description_es.
 
-Lo óptimo es cambiar estas cadenas en este archivo, subirlas al Chef Server y luego importarlas al centro de control, Ver el apartado de [#politicas_y_recetas|Políticas y Recetas]().
+Lo óptimo es cambiar estas cadenas en este archivo, subirlas al Chef Server y luego importarlas al centro de control, Ver el apartado de [#politicas_y_recetas|Políticas y Recetas](https://github.com/gecos-team/gecos-doc/wiki/Manual_Desarrollo#Politicas).
 
 
 # 2.5.3 Internacionalización de las políticas emisoras (y perfil de software) #
 
 Hay cuatro políticas especiales: [Impresoras disponibles](https://github.com/gecos-team/gecos-doc/wiki/printer_can_view), [Repositorios disponibles](https://github.com/gecos-team/gecos-doc/wiki/repository_can_view), [Almacenamientos disponibles](https://github.com/gecos-team/gecos-doc/wiki/Politicasstorage_can_view) y  [Perfiles de Software disponibles](https://github.com/gecos-team/gecos-doc/wiki/politicaspackage_profile). 
 
-| {{ :gecoscc:políticas:gecoscc-printercanview.png?600px|}} |
+||
+| ---- |
+| {{ :gecoscc:políticas:gecoscc-printercanview.png?600px}} |
 
 En las políticas emisoras se seleccionan nodos del árbol (impresoras, repositorios y almacenamientos), pero después en Chef se guardan los datos de estos, con lo que los literales que se muestran en estas políticas son totalmente diferentes a los que podemos encontrar en el [metadata](https://github.com/gecos-team/gecos-workstation-management-cookbook/blob/master/metadata.rb).
 
@@ -148,7 +156,7 @@ $GECOSCC_HOME/bin/pmanage $GECOSCC_HOME/gecoscc.ini import_policies -a admin -k 
 </code>
 
 
-# 3. Políticas y Recetas #
+# <a name="Politicas" /> 3. Políticas y Recetas #
 
 El sistema de GECOS  se basa en [Chef](https://www.chef.io/chef/) para poder aplicar remotamente las políticas.
 Chef es un sistema de gestión de configuraciones que permite aplicar configuraciones a distintos clientes de manera remota, éste está escrito en el lenguaje de programación Ruby.
@@ -723,7 +731,8 @@ Es recomendable ejecutar estos sincronizadores en modo mantenimiento, dado que e
 
 Para exportar los nodos de un AD al GCC editamos el comando [ad-export](https://github.com/gecos-team/gecos-ad-sync/blob/master/exporter/ad-export.ps1)
 
-^  Parametros  ^ Descripción ^
+|  Parametros  | Descripción |
+| ------ | ------- |
 |  **$GecosCCAPIUrl**  | URL de la API del centro de control que recibe un zip con todo el árbol del AD |
 |  **$GecosCCAPIUsername**  | Nombre de usuario de un administrador en el GCC |
 |  **$GecosCCAPIPassword**  | Contraseña del administrador anterior puesto |
@@ -737,7 +746,8 @@ Para exportar los nodos de un AD al GCC editamos el comando [ad-export](https://
 
 Para exportar las políticas de un AD al GCC editamos el comando [gpo-export](https://github.com/gecos-team/gecos-ad-sync/blob/master/exporter/gpo-export.ps1)
 
-^  Parametros  ^ Descripción ^
+|  Parametros  | Descripción |
+| ------ | ------- | 
 |  **$GecosCCAPIUrl**  | URL de la API del centro de control que recibe un zip con todo el árbol del AD |
 |  **$GecosCCAPIUsername**  | Nombre de usuario de un administrador en el GCC |
 |  **$GecosCCAPIPassword**  | Contraseña del administrador anterior puesto |
@@ -760,7 +770,8 @@ Las políticas que ahora mismo es capaz de convertir el GCC son las siguientes:
 
 Para importar los nodos del GCC a un AD editamos el comando [mongo2AD](https://github.com/gecos-team/gecos-ad-sync/blob/master/importer/mongo2AD.rb)
 
-^  Parametros  ^ Descripción ^
+|  Parametros  | Descripción |
+| ------ | ------- |
 |  **mongo_id_root**  | Id del dominio desde donde importar los datos |
 |  **mongo_host**  | Host donde se encuentra el mongodb |
 |  **mongo_db**  | Nombre de la base de datos mongo |
@@ -789,7 +800,7 @@ ruby mongo2AD.rb
 
 Para exportar los nodos de un LDAP al GCC podemos editar el comando [export_ldap](https://github.com/gecos-team/gecos-ldap-sync/blob/master/exporter/export_ldap.py)
 
-^  Parametros  ^ Descripción ^
+|  Parametros  | Descripción |
 |  **GECOSCC_API_URL**  | URL de la API del centro de control que recibe un zip con todo el árbol del LDAP |
 |  **GECOSCC_API_USERNAME**  | Nombre de usuario de un administrador en el GCC |
 |  **GECOSCC_API_PASSWORD**  | Contraseña del administrador anterior puesto |
@@ -825,7 +836,8 @@ Y tras esto invocar al comando:
 export_ldap  -l ldap://localhost:389 -p 1234 -g http://localhost/api/ad_import/ -i  5491381100251c0e08621114 -u admin -w admin -m
 </code>
 
-^  Parametros  ^ Descripción ^
+|  Parametros  | Descripción |
+| ------ | ------- |
 |  **GECOSCC_API_URL**  | URL de la API del centro de control que recibe un zip con todo el árbol del LDAP |
 |  **-u o --gecoscc-username**  | Nombre de usuario de un administrador en el GCC |
 |  **-w o --gecoscc-password**  | Contraseña del administrador anterior puesto |
@@ -844,7 +856,8 @@ export_ldap  -l ldap://localhost:389 -p 1234 -g http://localhost/api/ad_import/ 
 
 Para importar los nodos del GCC a un LDAP editamos el comando [mongo2AD](https://github.com/gecos-team/gecos-ldap-sync/blob/master/importer/mongo2ldap.rb)
 
-^  Parametros  ^ Descripción ^
+|  Parametros  | Descripción |
+| ------ | ------- |
 |  **mongo_id_root**  | Id del dominio desde donde importar los datos |
 |  **mongo_host**  | Host donde se encuentra el mongodb |
 |  **mongo_db**  | Nombre de la base de datos mongo |
@@ -883,7 +896,8 @@ El comando hace una copia de un puesto de trabajo ya creado en el GCC tantas vec
 $GECOSCC_HOME/bin/pmanage $GECOSCC_HOME/gecoscc.ini create_nodes -n 10 -c 54900adc00251c18edb8464d -o 5492a5df00251c18b0fd76c8 -s admin -p admin -u http://localhost -r prefix1
 </code>
 
-^  Parámetro  ^ Descripción ^
+|  Parámetro  | Descripción |
+| ------ | ------- |
 |   -n o --number | Número de nodos a crear |
 |   -c --copy-computer-id | Id del nodo a copiar. Este debe de estar recién vinculado, sin políticas  |
 |   -o o --organisational-unit-id | Id de la unidad organiza donde se van a crear |
@@ -902,7 +916,8 @@ test_add_policy_package_to_ou
 </code>
 
 
-^  Parámetro  ^ Descripción ^
+|  Parámetro  | Descripción |
+| ------ | ------- |
 |   -o o --organisational-unit-id | Id de la unidad organiza donde se van a crear |
 |   -s o  --gecoscc-username| Nombre de usuario de un administrador superusuario en el GCC |
 |   -p o --gecoscc-password | Contraseña del administrador anterior puesto |
@@ -919,7 +934,8 @@ test_add_policy_package_to_ou
 </code>
 
 
-^  Parámetro  ^ Descripción ^
+|  Parámetro  | Descripción |
+| ------ | ------- |
 |   -o o --organisational-unit-id | Id de la unidad organiza donde se van a crear |
 |   -s o  --gecoscc-username| Nombre de usuario de un administrador superusuario en el GCC |
 |   -p o --gecoscc-password | Contraseña del administrador anterior puesto |
