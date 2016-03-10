@@ -1,5 +1,7 @@
 # Informes #
-{{ :gecoscc:gecoscc-informe.png?300|}}
+||
+| ---|
+|{{ :gecoscc:gecoscc-informe.png?300}}|
 GECOS Centro de Control genera **informes** con el listado de usuarios o estaciones de trabajo existentes. Solo los **superusuarios** tienen acceso a los distintos informes.
 
 
