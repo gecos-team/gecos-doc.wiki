@@ -93,7 +93,8 @@ El script importa los siguientes **elementos**: unidades organizativas, usuarios
 
 En las primeras líneas del script dispone de unas variables de configuración. Abra el script y rellénelas con los valores adecuados.
 
-^  Variable  ^  Posible valor  ^  Significado  ^
+|  Variable  |  Posible valor  |  Significado  |
+| ------- | ------- |------- |
 |  <code>$GecosCCAPIUrl</code>  | "http://gecoscc/api/ad_import/" | La URL de la API de importación. Será la IP/dominio más <code>/api/ad_import/</code>. |
 |  <code>$GecosCCAPIUsername</code>  | "ad-import" | Un administrador de GECOS CC. |
 |  <code>$GecosCCAPIPassword</code>  | "ad-import" | La contraseña de dicho administrador. |
@@ -124,7 +125,8 @@ Si es necesario por defecto firmar los scripts para Powershell y eso le está im
 
 GECOS CC puede configurarse a través del fichero de configuración <code>/opt/gecosccui-(versión en uso)/gecoscc.ini</code> ([ver plantilla](https://github.com/gecos-team/cookbook-gecosccui/blob/master/templates/default/gecoscc.ini.erb)) aunque se trata de opciones avanzadas que no debería cambiar a menos que tenga conocimientos adecuados.
 
-^  Parámetro  ^  Valor  ^  Descripción  ^
+|  Parámetro  |  Valor  |  Descripción  |
+| ------- | ------- |------- |
 |  **chef.url**  |  <code><nowiki>https://localhost/</nowiki></code>  | Conexión con Chef. |
 |  **mongo_uri**  |  <code><nowiki>mongodb://localhost:27017/gecoscc</nowiki></code>  | Conexión con Mongo. |
 |  **session.data_dir**  |  <code><nowiki>%(here)s/sessions/data</nowiki></code>  | Datos de sesión. |
@@ -142,7 +144,8 @@ GECOS CC puede configurarse a través del fichero de configuración <code>/opt/g
 
 GECOS Centro de Control establece distintas conexiones a través de sus APIs internas y externas ([ver lista](https://github.com/gecos-team/gecoscc-ui/tree/master/gecoscc/api)). A continuación se describen las externas.
 
-^  API  ^  Ruta  ^  Descripción  ^
+|  API  |  Ruta  |  Descripción  |
+| ------- | ------- |------- |
 |  **ad_import.py**  |  <code>/api/ad-import/</code>  | Importación de datos de Active Directory. |
 |  **admin_users.py**  |  <code>/auth/config/</code>  | Las unidades organizativas del administrador, variables, etc, en JSON. |
 |  **chef_status.py**  |  <code>/chef/status/</code>  | Devuelve el estado de las tareas para la pestaña de eventos y cola. |
