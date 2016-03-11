@@ -6,6 +6,8 @@ La política **Conexiones de banda ancha móvil** permite añadir **conexiones B
 
 # Asistente #
 
+||
+| ------ |
 |  {{ :gecoscc:politicas:gecoscc-mobile_broadband.png?600px|}}  |
 
 
@@ -15,7 +17,8 @@ Políticas relacionadas:  [network](https://github.com/gecos-team/gecos-doc/wiki
 </WRAP>
 
 Proveedor
-^  Parámetro  ^ Descripción ^
+|  Parámetro  | Descripción |
+| ------ |
 |  **Proveedor**  | Entidad que proporciona el servicio. |
 |  **Código de país**  | Código que representa el país. |
 
