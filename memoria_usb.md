@@ -1,4 +1,4 @@
-===== Opción 2: Grabación en una memoria USB =====
+## Opción 2: Grabación en una memoria USB
 <WRAP right round info 40%>
 No basta con arrastrar el fichero ''.iso'' a la memoria USB, debe hacer una **copia byte a byte** con un programa especial.
 </WRAP>
