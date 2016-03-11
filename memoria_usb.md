@@ -9,9 +9,9 @@ Tenga cuidado, el **contenido de la memoria USB será borrado** de manera irrecu
 Cualquier **dato** que haya en la memoria USB será **eliminado**.
 </WRAP>
 Si se encuentra en Windows, puede usar uno de los siguientes programas:
-  * [[http://www.pendrivelinux.com/universal-usb-installer-easy-as-1-2-3/|Universal USB Installer]]
-  * [[http://unetbootin.sourceforge.net|UNetbootin]]
-  * [[http://www.linuxliveusb.com/en/download|Linux Live USB Creator]]
+  * [Universal USB Installer](http://www.pendrivelinux.com/universal-usb-installer-easy-as-1-2-3/)
+  * [Netbootin](http://unetbootin.sourceforge.net)
+  * [Linux Live USB Creator](http://www.linuxliveusb.com/en/download)
 
 Si se encuentra en GNU/Linux, puede usar **ImageWriter** (instálelo con ''sudo apt-get install usb-imagewriter'') o **UNetbootin** (''sudo apt-get install unetbootin'').
 
