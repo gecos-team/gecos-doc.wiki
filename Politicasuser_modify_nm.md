@@ -6,12 +6,15 @@ La política **Conceder permisos de red al usuario** permite **modificar los par
 
 # Asistente #
 
+||
+| ---- |
 |  {{ :gecoscc:politicas:gecoscc-user-modify.png?600px|}}  |
 
 
 # Parámetros #
 
-^  Parámetro  ^ Descripción ^
+|  Parámetro  | Descripción |
+|---- | ---- |
 |  **¿Permisos para modificar la red?**  | Active o desactive los permisos para poder modificar los parametros de la red. |
 
 # Implicaciones de retirar la política #
