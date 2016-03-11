@@ -6,6 +6,8 @@ La política **Configuración de email** permite configurar en thunderbird tu cu
 
 # Asistente #
 
+||
+| ---- |
 |  {{ :gecoscc:politicas:gecoscc-email-client.png?600px|}}  |
 
 
@@ -14,20 +16,27 @@ La política **Configuración de email** permite configurar en thunderbird tu cu
 Políticas relacionadas: [app_config](https://github.com/gecos-team/gecos-doc/wiki/politicasapp_config), [auto_updates](https://github.com/gecos-team/gecos-doc/wiki/politicasReglas) y [software_sources](https://github.com/gecos-team/gecos-doc/wiki/politicasSoftware)
 </WRAP>
 
+
 Servidor SMTP
-^  Parámetro  ^ Descripción ^
+
+|  Parámetro  | Descripción |
+| ---- | ---- |
 |  **Nombre de usuario**  | Nombre de usuario para el servidor SMTP. |
 |  **Hostname**  | Nombre de equipo del servidor SMTP. |
 |  **Puerto**  | Puerto del servidor SMTP. |
 
 Servidor IMAP
-^  Parámetro  ^ Descripción ^
+
+|  Parámetro  | Descripción |
+| ---- | ---- |
 |  **Nombre de usuario**  | Nombre de usuario para el servidor IMAP. |
 |  **Hostname**  | Nombre de equipo del servidor IMAP. |
 |  **Puerto**  | Puerto del servidor IMAP. |
 
 Identidad del usuario
-^  Parámetro  ^ Descripción ^
+
+|  Parámetro  | Descripción |
+| ---- | ---- |
 |  **Nombre**  | Nombre del usuario. |
 |  **Dirección de correo electrónico**  | Dirección del correo electrónico del usuario . |
 
