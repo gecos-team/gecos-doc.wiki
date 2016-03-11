@@ -2,7 +2,7 @@
 
 ### Administración de paquetes
 
-La política **Administración de paquetes** permite instalar o desinstalar **paquetes** de software. Puede controlar el catálogo de aplicaciones disponible con la política [[:gecoscc:políticas:software_sources|software_sources]].
+La política **Administración de paquetes** permite instalar o desinstalar **paquetes** de software. Puede controlar el catálogo de aplicaciones disponible con la política [software_sources](:gecoscc:políticas:software_sources).
 
 ### Asistente
 
@@ -11,7 +11,7 @@ La política **Administración de paquetes** permite instalar o desinstalar **pa
 
 ### Parámetros
 <WRAP right round info 30%>
-Políticas relacionadas: [[:gecoscc:políticas:app_config|app_config]], [[:gecoscc:políticas:auto_updates|auto_updates]] y [[:gecoscc:políticas:software_sources|software_sources]]
+Políticas relacionadas: [app_config](:gecoscc:políticas:app_config), [auto_updates](:gecoscc:políticas:auto_updates) y [auto_updates]:gecoscc:políticas:software_sources|software_sources]]
 </WRAP>
 ^  Parámetro  ^ Descripción ^
 |  **Lista de paquetes para instalar**  | Lista de los nombres de paquetes a instalar. |
