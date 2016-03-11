@@ -6,6 +6,8 @@ La política **Menú de aplicaciones** permite modificar las entradas del **men�
 
 # Asistente #
 
+||
+| ---- |
 |  {{ :gecoscc:políticas:gecoscc-desktopmenu.png?600px|}}  |
 
 
@@ -13,7 +15,9 @@ La política **Menú de aplicaciones** permite modificar las entradas del **men�
 <WRAP right round info 30%>
 Políticas relacionadas: [desktop_control](https://github.com/gecos-team/gecos-doc/wiki/Politicasdesktop_control) y [user_launchers](https://github.com/gecos-team/gecos-doc/wiki/Politicasuser_launchers)
 </WRAP>
-^  Parámetro  ^ Descripción ^
+
+|  Parámetro  | Descripción |
+| ---- | ---- |
 |  **Añadir aplicación al menú**  | Nombres de los ficheros de tipo ''.desktop'' (incluyendo dicha extensión) a añadir al menú de aplicaciones. |
 |  **Quitar aplicación del menú**  | Nombres de los ficheros de tipo ''.desktop'' (incluyendo dicha extensión) para quitar del menú de aplicaciones. |
 
