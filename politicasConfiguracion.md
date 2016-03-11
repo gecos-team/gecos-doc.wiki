@@ -11,7 +11,7 @@ La política **Configuración de aplicaciones** permite establecer **configuraci
 
 ### Parámetros
 <WRAP right round info 30%>
-Políticas relacionadas: [[:gecoscc:politicas:package|package]]
+Políticas relacionadas: [package](https://github.com/gecos-team/gecos-doc/wiki)
 </WRAP>
 ^  Parámetro  ^ Descripción ^
 |  **Configuración de Firefox**  | Configuración especial para Firefox. |
