@@ -25,7 +25,8 @@ Los **campos** disponibles en cada filtro son:
 
 Se emplean **colores** e **iconos** para que sea fácilmente diferenciable el estado de cada tarea:
 
-^  Color/Icono  ^  Significado  ^
+|  Color/Icono  |  Significado  |
+| ------- | ------- |
 |  **Verde/Tick**  | La tarea ha terminado con éxito. |
 |  **Blanco/Reloj**  | La tarea se encuentra siendo enviada o en proceso. |
 |  **Amarillo/Exclamación**  | La tarea necesita una revisión manual por parte del administrador. |
