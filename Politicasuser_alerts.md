@@ -8,6 +8,8 @@ Si se edita la política (sin necesidad de modificar nada) y se aplican los camb
 
 # Asistente #
 
+||
+| ---- |
 |  {{ :gecoscc:politicas:gecoscc-user-alerts.png?600px|}}  |
 
 
@@ -15,7 +17,9 @@ Si se edita la política (sin necesidad de modificar nada) y se aplican los camb
 <WRAP right round info 30%>
 Políticas relacionadas: [local_groups](https://github.com/gecos-team/gecos-doc/wiki/Politicaslocal_groups) y [local_users](https://github.com/gecos-team/gecos-doc/wiki/politicasUsuarios)
 </WRAP>
-^  Parámetro  ^ Descripción ^
+
+|  Parámetro  | Descripción |
+| ------ | ------ |
 |  **Cuerpo**  | Descripción a mostrar en el mensaje de alerta. |
 |  **Titulo**  | Cabecera del mensaje de alerta. |
 |  **Urgencia**  | Tiempo que durara el mensaje mostrado. |
