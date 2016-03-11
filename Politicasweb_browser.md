@@ -6,7 +6,9 @@ La política **Navegador Web** permite definir favoritos, página de inicio, plu
 
 # Asistente #
 
-|  {{ :gecoscc-web_browser.png?600px|}}  |
+||
+| ---- |
+|  {{ :gecoscc-web_browser.png?600px}}  |
 
 
 # Parámetros #
@@ -15,7 +17,9 @@ Políticas relacionadas: [cert](https://github.com/gecos-team/gecos-doc/wiki/Pol
 </WRAP>
 
 Configuraciones
-^  Parámetro  ^ Descripción ^
+
+|  Parámetro  | Descripción |
+| ---- | ---- |
 |  Clave  | Dato para modificar alguna configuración del navegador web. |
 |  Tipo de valor  | Tenemos tres tipos de datos para elegir, texto, numérico y booleano. |
 |  cadena  | En el caso de que haya que introducir un dato tipo texto rellenaremos esta opción. |
@@ -23,17 +27,23 @@ Configuraciones
 |  booleano  | En el caso de que sea del tipo activar o desactivar marcaremos esta opción. |
 
 Marcadores
-^  Parámetro  ^ Descripción ^
+
+|  Parámetro  | Descripción |
+| ---- | ---- |
 |  Nombre  | Nombre que tendrá el marcador elegido. |
 |  Uri  | Dirección donde localizar el marcador. |
 
 Certificados
-^  Parámetro  ^ Descripción ^
+
+|  Parámetro  | Descripción |
+|---- | ---- |
 |  Nombre  | Nombre que tendrá el certificado elegido. |
 |  Uri  | Dirección donde localizar el certificado. |
 
 Plugins
-^  Parámetro  ^ Descripción ^
+
+|  Parámetro  | Descripción |
+| ---- | ---- |
 |  Acción  | Se podra instalar o desinstalar. |
 |  Nombre  | Nombre que tendrá el plugin elegido. |
 |  Uri  | Dirección donde localizar el plugin. |
