@@ -2,20 +2,26 @@
 
 Para simplificar el [primer arranque y configuración](https://github.com/gecos-team/gecos-doc/wiki/Primer_arranque_configuracion) tras la instalación de GECOS en los puestos de trabajo, en GECOS Centro de Control dispone de un editor de **autoconfiguración** que permite almacenar parámetros comunes para descargarlos en los puestos de trabajo a través de la red. Este **editor de parámetros** se encuentra en el menú superior, perfil de usuario, opción «**Establecer variables**».
 
-{{ :gecos-tec:firstboot-auto.png?300|Pantalla de descarga de la autoconfiguración, en el Asistente de Configuración de GECOS.}}
+||
+| ----|
+|{{ :gecos-tec:firstboot-auto.png?300 Pantalla de descarga de la autoconfiguración, en el Asistente de Configuración de GECOS.}}|
 
 Basta rellenar esta pantalla una sola vez y guardar los datos en el servidor GECOS. Cuando configure por primera vez un puesto de trabajo, sólo tiene que proporcionar en la pantalla de «[Autoconfiguración](https://github.com/gecos-team/gecos-doc/wiki/Primer_arranque_configuracion#Autoconfiguracion)» la siguiente URL: <code>http://GECOS-SERVER/auth/config/</code>. Por seguridad, le pedirá el usuario y contraseña de administrador de GECOS Centro de Control para poder bajarse la autoconfiguración.
 
 # Parámetros generales #
 
-^  Parámetro  ^ Descripción ^
+|  Parámetro  | Descripción |
+| ---- | ---- |
 |  **URI ntp**  | Dirección del servidor de tiempo NTP para sincronización de fecha y hora.  |
 |  **Tipo de autenticación**  | Modo de identificación de usuarios, puede ser LDAP o Directorio Activo. |
 
 # LDAP #
-{{ :gecoscc:autoconfig.png?400|Editor de autoconfiguración, con LDAP.}}
+||
+| ----|
+|{{ :gecoscc:autoconfig.png?400 Editor de autoconfiguración, con LDAP.}}|
 
-^  Parámetro  ^ Descripción ^
+|  Parámetro  | Descripción |
+| ---- | ---- |
 |  **uri**  | Dirección para el LDAP. |
 |  **base**  | Base de búsquedas para usuarios. |
 |  **base group**  | Base de búsquedas para grupos. |
@@ -23,13 +29,17 @@ Basta rellenar esta pantalla una sola vez y guardar los datos en el servidor GEC
 |  **bindpwd**  | Clave para conexión. |
 
 # Directorio Activo #
-{{ :gecoscc:autoconfig2.png?400|Editor de autoconfiguración, con Directorio Activo.}}
+||
+| ----|
+|{{ :gecoscc:autoconfig2.png?400 Editor de autoconfiguración, con Directorio Activo.}}|
 
-^  Parámetro  ^ Descripción ^
+|  Parámetro  | Descripción |
+| ---- | ---- |
 |  **FQDN**  | Nombre de dominio completamente cualificado. |
 |  **WORKGROUP**  | Grupo de trabajo. |
 
-^  Parámetro  ^ Descripción ^
+|  Parámetro  | Descripción |
+| ---- | ---- |
 |  **SSSD conf**  | Fichero de configuración para SSSD. |
 |  **KRB5 conf**  | Fichero de configuración para Kerberos. |
 |  **SMB conf**  | Fichero de configuración para Samba. |
