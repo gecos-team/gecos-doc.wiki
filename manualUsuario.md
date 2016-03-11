@@ -24,4 +24,4 @@ Las **aplicaciones y componentes incluidos** en la versión Lite e Integral cubr
   * **[Lite](https://github.com/gecos-team/gecos-doc/wiki/Escritorio_Lite_GECOS_Aplicaciones)**: navegar por Internet, explorar sus ficheros y ejecutar comandos.
   * **[Integral](https://github.com/gecos-team/gecos-doc/wiki/escritorio_Integral_Aplicaciones)**: navegar por Internet, explorar sus ficheros y ejecutar comandos.
 
-Si necesita más aplicaciones, puede escogerlas desde el catálogo e [instalar las que desee](https://github.com/gecos-team/gecos-doc/wiki/instalarAplicaciones).
+Si necesita más aplicaciones, puede escogerlas desde el catálogo e [instalar las que desee](https://github.com/gecos-team/gecos-doc/wiki/Instalacion_Aplicaciones).
