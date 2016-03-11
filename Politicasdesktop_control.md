@@ -6,14 +6,18 @@ La política **Panel de control** permite añadir o eliminar **microaplicaciones
 
 # Asistente #
 
-|  {{ :gecoscc:políticas:gecoscc-desktopcontrol.png?600px|}}  |
+||
+| ------ |
+|  {{ :gecoscc:políticas:gecoscc-desktopcontrol.png?600px}}  |
 
 
 # Parámetros #
 <WRAP right round info 30%>
 Políticas relacionadas: [desktop_menu](https://github.com/gecos-team/gecos-doc/wiki/Politicasdesktop_menu)
 </WRAP>
-^  Parámetro  ^ Descripción ^
+
+|  Parámetro  | Descripción |
+| ------ | ------ |
 |  **Desktop Files**  | Nombres de los ficheros de tipo ''.desktop'' (sin incluir dicha extensión) a añadir al panel de control. |
 
 Puede añadir todos los que desee.
