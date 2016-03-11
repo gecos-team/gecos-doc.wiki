@@ -5,7 +5,8 @@
 La política **Carpeta para sincronizar** permite **sincronizar** los contenidos locales de un usuario con una unidad en red. 
 
 # Asistente #
-
+||
+| ---- |
 |  {{ :gecoscc:politicas:gecoscc-foldersync.png?600px|}}  |
 
 
@@ -13,7 +14,9 @@ La política **Carpeta para sincronizar** permite **sincronizar** los contenidos
 <WRAP right round info 30%>
 Políticas relacionadas: [local_file](https://github.com/gecos-team/gecos-doc/wiki/politicasLocalFile)
 </WRAP>
-^  Parámetro  ^ Descripción ^
+
+|  Parámetro  | Descripción |
+|---- |---- |
 |  **URL de Owncloud**  | La carpeta destino donde sincronizar los contenidos locales. |
 
 # Implicaciones de retirar la política #
