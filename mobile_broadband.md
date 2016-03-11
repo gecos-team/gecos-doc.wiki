@@ -17,8 +17,9 @@ Políticas relacionadas:  [network](https://github.com/gecos-team/gecos-doc/wiki
 </WRAP>
 
 Proveedor
+
 |  Parámetro  | Descripción |
-| ------ |
+| ------ | ------ |
 |  **Proveedor**  | Entidad que proporciona el servicio. |
 |  **Código de país**  | Código que representa el país. |
 
