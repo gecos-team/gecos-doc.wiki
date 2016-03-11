@@ -6,14 +6,18 @@ La política **Salvapantallas** permite **establecer un salvapantallas**, el ret
 
 # Asistente #
 
-|  {{ :gecoscc:politicas:gecoscc-screensaver.png?600px|}}  |
+||
+| ------ |
+|  {{ :gecoscc:politicas:gecoscc-screensaver.png?600px}}  |
 
 
 # Parámetros #
 <WRAP right round info 30%>
 Políticas relacionadas: [desktop_background](https://github.com/gecos-team/gecos-doc/wiki/Politicasdesktop_background)
 </WRAP>
-^  Parámetro  ^ Descripción ^
+
+|  Parámetro  | Descripción |
+| ------ | ------ |
 |  **Oscurecer pantalla**  | Casilla para establecer si el salvapantallas aparece tras cierto tiempo de inactividad. |
 |  **Retraso de inactividad**  | Tiempo de inactividad (en segundos) que debe transcurrir para que aparezca el salvapantallas. |
 |  **Permitir bloqueo de pantalla**  | Casilla para establecer si se bloquea la el salvapantallas con contraseña. |
