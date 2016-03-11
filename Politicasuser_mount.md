@@ -18,6 +18,7 @@ Políticas relacionadas: [folder_sharing](https://github.com/gecos-team/gecos-do
 </WRAP>
 
 |  Parámetro  | Descripción |
+| ---- | ---- |
 |  **¿Puede montar?**  | Casilla que establece si el usuario puede acceder a unidades de almacenamiento externas. |
 
 # Implicaciones de retirar la política #
