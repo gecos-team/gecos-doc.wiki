@@ -25,7 +25,7 @@ Una vez haya creado la memoria USB, insértela en su ordenador, reinicie y esper
 <WRAP center round info 90%>
 **¿Cómo saber si el ordenador es capaz de arrancar por USB?**
 
-Para averiguar si su ordenador tiene la capacidad de arrancar desde USB, deberá entrar en la BIOS (explicado en la sección «[[#opcion_1grabacion_en_un_dvd|¿Cómo arrancar desde DVD?]]»). Si en las opciones de arranque aparece USB, es que su ordenador puede hacerlo. Dele prioridad en la lista al puerto USB y deje la unidad de DVD y disco duro más abajo. Cuando haya acabado de instalar el sistema operativo, si lo desea debería volver a entrar en la BIOS para dejar la secuencia de arranque como estaba.
+Para averiguar si su ordenador tiene la capacidad de arrancar desde USB, deberá entrar en la BIOS (explicado en la sección «[¿Cómo arrancar desde DVD?](https://github.com/gecos-team/gecos-doc/wiki/opcion_1grabacion_en_un_dvd)»). Si en las opciones de arranque aparece USB, es que su ordenador puede hacerlo. Dele prioridad en la lista al puerto USB y deje la unidad de DVD y disco duro más abajo. Cuando haya acabado de instalar el sistema operativo, si lo desea debería volver a entrar en la BIOS para dejar la secuencia de arranque como estaba.
 </WRAP>
 
 <WRAP center round info 90%>
