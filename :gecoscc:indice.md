@@ -108,7 +108,7 @@ Los **elementos** disponibles en GECOS Centro de Control se clasifican en los si
 
   * **[Puestos de trabajo](https://github.com/gecos-team/gecos-doc/wiki/Elementos#Puestos)**: las máquinas donde se identifican y trabajan los usuarios. Estos elementos son creados automáticamente cuando un puesto de trabajo se vincula con GECOS Centro de Control.
   * **[Usuarios](https://github.com/gecos-team/gecos-doc/wiki/Elementos#Usuarios)**: las personas que pueden identificarse y trabajar en los puestos de trabajo.
-  * **[Unidades organizativas](https://github.com/gecos-team/gecos-doc/wiki/Elementos#Usuarios)**: estructura que contiene a los demás elementos.
+  * **[Unidades organizativas](https://github.com/gecos-team/gecos-doc/wiki/Elementos#unidades-organizativas)**: estructura que contiene a los demás elementos.
   * **[Grupos](https://github.com/gecos-team/gecos-doc/wiki/Elementos#Grupos)**: estructura para organizar elementos que compartan alguna característica.
   * **[Impresoras](https://github.com/gecos-team/gecos-doc/wiki/Elementos#Impresoras)**: dispositivos de impresión.
   * **[Almacenamientos remotos](https://github.com/gecos-team/gecos-doc/wiki/Elementos#Almacenamientos)**: sistemas de almacenamiento en red.
