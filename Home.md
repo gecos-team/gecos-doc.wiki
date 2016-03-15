@@ -1,4 +1,4 @@
-![](./images/Imagen/Logo-gecos-v2b.png)[[Image:400px-Logo-gecos-v2b.png|]] 
+![](images/Imagen/Logo-gecos-v2b.png)
 ***Una infraestructura microinformática corporativa basada en software libre***
 
 
