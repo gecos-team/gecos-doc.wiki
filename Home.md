@@ -1,4 +1,5 @@
-![](/gecos-team/gecos-doc/wiki/images/Imagen/Logo-gecos-v2b.png =400x)
+<img src="/gecos-team/gecos-doc/wiki/images/Imagen/Logo-gecos-v2b.png" width="400">
+
 ***Una infraestructura microinformática corporativa basada en software libre***
 
 
@@ -16,7 +17,7 @@ El Puesto de Trabajo GECOS
  
 El ***Puesto GECOS*** se instala muy fácilmente desde un ***DVD*** o una ***memoria USB***, e incluye el sistema operativo básico con un escritorio gráfico, un navegador web y algunas utilidades de configuración y diagnóstico.
 
-![](/gecos-team/gecos-doc/wiki/images/Imagen/Escritorio-GECOS-v2.png =400x)
+<img src="/gecos-team/gecos-doc/wiki/images/Imagen/Escritorio-GECOS-v2.png" width="400">
 
 El fabricante de los PCs puede instalarlo en cuestión de minutos, y servir los equipos ya preparados para su configuración final.
 
@@ -40,7 +41,7 @@ El ***Centro de Control GECOS*** se encarga del ***inventariado*** del parque de
 Mediante una ***sencilla interfaz web*** organizará sus puestos de trabajo en grupos -según los criterios que decida- y podrá realizar las acciones antes mencionadas sobre un sólo puesto o sobre uno o más grupos.
 
 
-![](/gecos-team/gecos-doc/wiki/images/Imagen/GECOS-CC-puesto1.png =400x)
+<img src="/gecos-team/gecos-doc/wiki/images/Imagen/GECOS-CC-puesto1.png" width="400">
 
 
 ### Inventario 
