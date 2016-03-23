@@ -1,7 +1,7 @@
 Esta es la **documentación de GECOS v2**. Aquí podrá aprender **qué es** y **para qué sirve** este software, cómo **probarlo e instalarlo** en su equipo, su **manejo** a nivel de usuario y a nivel técnico, las diversas **aplicaciones incluidas** y cómo instalar otras nuevas, la configuración de herramientas de **accesibilidad** y también la **solución de problemas** que puedan surgirle durante su uso.
 
 # Documentación de GECOS v2 #
-<img src="/gecos-team/gecos-doc/wiki/images/Imagen/logo-gecos-v2b.png" width="400" alt="">
+<img src="/gecos-team/gecos-doc/wiki/images/logo-gecos-v2b.png" width="400" alt="">
 
   * [Manual del Centro de Control GECOS](https://github.com/gecos-team/gecos-doc/wiki/:gecoscc:indice)  
 
