@@ -19,9 +19,9 @@ td{width:33%;}
 </style>
 <table class="tg">
   <tr>
-    <th class="tg-yw4l">{{:gecoscc:gecoscc-admin1.png?280|}}</th>
-    <th class="tg-yw4l">{{:gecoscc:gecoscc-admin2.png?280|}}</th>
-    <th class="tg-yw4l">{{:gecoscc:gecoscc-admin3.png?280|}}</th>
+    <th class="tg-yw4l"><img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-admin1.png" width="280"></th>
+    <th class="tg-yw4l"><img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-admin2.png" width="280"></th>
+    <th class="tg-yw4l"><img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-admin3.png" width="280"></th>
   </tr>
   <tr>
     <td class="tg-yw4l">Paso 1: Vaya a la pestaña «Administradores» y pulse en «Añadir administrador».</td>
