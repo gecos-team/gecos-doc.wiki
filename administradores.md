@@ -41,17 +41,17 @@ Existen dos opciones a marcar:
 
 Esta división en dos tipos está pensada por si se desea dar permiso a ciertos administradores para vincular puestos pero que no puedan aplicar políticas sobre ellos. La labor de aplicación de políticas se dejaría para otro administrador o superadministrador.
 
-|  {{:gecoscc:gecoscc-asignarou1.png?280|}}  |  {{:gecoscc:gecoscc-asignarou2.png?280|}}  |  {{:gecoscc:gecoscc-asignarou3.png?280|}}  |
+|  <img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-asignarou1.png" width="280">  |  <img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-asignarou2.png" width="280">  |  <img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-asignarou3.png" width="280">  |
 |  Paso 1: Vaya al perfil del administrador en la pestaña «Administradores». Haga clic en «Asignar OU».  |  Paso 2: Seleccione las unidades organizativas que dicho administrador controlará y/o a las que podrá vincular puestos de trabajo.  |  Paso 3: Pulse en «Enviar» y los cambios quedan guardados.  |
 
 # Eliminación de administradores #
 
 Para **eliminar un administrador** vaya a la pestaña «Administradores», haga clic en el nombre y luego en «Borrar».
 
-|  {{:gecoscc:gecoscc-admin4.png?280|}}  |  {{:gecoscc:gecoscc-admin5.png?280|}}  |  {{:gecoscc:gecoscc-admin6.png?280|}}  |
+|  <img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-asignarou4.png" width="280">  |  <img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-asignarou5.png" width="280">  |  <img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-asignarou6.png" width="280">  |
 |  Paso 1: Vaya a la pestaña «Administradores» y pulse en el nombre del administrador a borrar.  |  Paso 2: Haga clic en el botón «Borrar».  |  Paso 3: Le pedirá confirmación, acepte.  |
 
-|  {{:gecoscc:gecoscc-admin7.png?280|}}  |
+|  <img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-admin7.png" width="280">  |
 |  Paso 4: El administrador queda eliminado.  |
 
 Borrar un administrador **no borra ninguna unidad organizativa** que tuviera asignada ni políticas que hubiera aplicado. Simplemente quedan a la espera de que se le asigne otro administrador.
