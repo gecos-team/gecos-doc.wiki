@@ -179,10 +179,16 @@ Los **temas** de escritorio permiten modificar el diseño de las ventanas, los i
 # Paneles #
 
 Por defecto, el escritorio trae un **panel** en la zona inferior de la pantalla. Puede configurar distintos aspectos de éste.
-
-|  {{ :desktops:cinnamon-gecos-panel1.png?280 }}  |  {{ :desktops:cinnamon-gecos-panel2.png?280 }}  |
-|  --------- |  --------- |
-|  Paso 1: Haciendo clic derecho sobre el\\ panel inferior puede acceder a su\\ configuración y agregar o quitar elementos.  |  Paso 2: Configuración del panel, ocultado\\ automático y su tamaño.  |
+<table>
+    <tr>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-panel1.png" width="280"></td>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-panel2.png" width="280"></td>
+    </tr>
+    <tr>
+        <td>Paso 1: Haciendo clic derecho sobre el\\ panel inferior puede acceder a su\\ configuración y agregar o quitar elementos.</td>
+        <td>Paso 2: Configuración del panel, ocultado\\ automático y su tamaño.</td>
+    </tr>    
+</table>
 
 # <a name="Applets"/>Applets #
 
@@ -190,20 +196,43 @@ Existe una gran variedad de //**applets**// o //**desklets**// que puede agregar
 
 Los //**applets**// se encuentran haciendo clic derecho sobre el panel inferior y luego en «Añadir applets al panel».
 
-|  {{ :desktops:cinnamon-gecos-applets.png?280 }}  |  {{ :desktops:cinnamon-gecos-applets2.png?280 }}  |  {{ :desktops:cinnamon-gecos-applets3.png?280 }}  |
-| --------- | --------- | --------- |
-|  Paso 1: Menú de //applets// disponibles.  |  Paso 2: También la posibilidad de descargar más de la red.  |  Paso 3: Cuando quiera eliminar un //applet// solo tiene que hacer clic derecho sobre él y elegir «Quitar este applet».  |
+<table>
+    <tr>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-applets.png" width="280"></td>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-applets2.png" width="280"></td>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-applets3.png" width="280"></td>
+    </tr>
+    <tr>
+        <td>Paso 1: Menú de //applets// disponibles.</td>
+        <td>Paso 2: También la posibilidad de descargar más de la red.</td>
+        <td>Paso 3: Cuando quiera eliminar un //applet// solo tiene que hacer clic derecho sobre él y elegir «Quitar este applet». </td>
+    </tr>    
+</table>
 
 Los //**desklets**// se encuentran en el manú «Preferencias», «Configuración del sistema» y «Desklets».
-
-|  {{ :desktops:cinnamon-gecos-desklets.png?280 }}  |  {{ :desktops:cinnamon-gecos-desklets2.png?280 }}  |  {{ :desktops:cinnamon-gecos-desklets3.png?280 }}  |
-| --------- | --------- | --------- |
-|  Paso 1: Escoja uno de los //desklets// disponibles.  |  Paso 2: Opciones del //desklet// de reloj.  |  Paso 3: En la red puede encontrar muchos más.  |
+<table>
+    <tr>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-desklets.png" width="280"></td>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-desklets2.png" width="280"></td>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-desklets3.png" width="280"></td>
+    </tr>
+    <tr>
+        <td>Paso 1: Menú de //applets// disponibles.</td>
+        <td>Paso 2: Opciones del //desklet// de reloj.</td>
+        <td>Paso 3: En la red puede encontrar muchos más.</td>
+    </tr>    
+</table>
 
 # Apagado #
 
 Cuando necesite **apagar** su equipo, para hacerlo correctamente debe ir al menú «Salir» y elegir «Apagar».
-
-|  {{ :desktops:cinnamon-gecos-apagar1.png?280 }}  |  {{ :desktops:cinnamon-gecos-apagar2.png?280 }}  |
-| --------- | --------- | 
-|  En el menú principal encontrará un\\ menú flotante a la izquierda\\ con un botón para «Salir».  |  Escoja la opción «Apagar» o deje\\ que se apague automáticamente\\ en los próximos 60 segundos.  |
+<table>
+    <tr>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-apagar1.png" width="280"></td>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-apagar2.png" width="280"></td>
+    </tr>
+    <tr>
+        <td>En el menú principal encontrará un\\ menú flotante a la izquierda\\ con un botón para «Salir».</td>
+        <td>Escoja la opción «Apagar» o deje\\ que se apague automáticamente\\ en los próximos 60 segundos.</td>
+    </tr>    
+</table>
