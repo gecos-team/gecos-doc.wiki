@@ -5,7 +5,8 @@ Con este **manual de GECOS Centro de Control** (GECOS CC) aprenderá a administr
 # ¿Qué es GECOS CC? #
 | |
 |---- |
-{{:logo-gecos-v2b.png?200 |}}
+
+<img src="/gecos-team/gecos-doc/wiki/images/Imagen/Logo-gecos-v2b.png" width="200">
 **GECOS** (acrónimo de **G**uadalinex **E**scritorio **CO**rporativo e**S**tándar) es una **infraestructura microinformática corporativa basada en software libre**.
 
 Se compone de un [sistema operativo y un numeroso catálogo de aplicaciones](https://github.com/gecos-team/gecos-doc/wiki/indice) -con licencia libre- para el puesto de trabajo, más un servidor capaz de controlar estos puestos remotamente desde una interfaz web centralizada llamada **GECOS Centro de Control**.
