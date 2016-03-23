@@ -7,7 +7,7 @@ En la **versión Integral** las opciones de accesibilidad se encuentran en el ap
 
 La opciones de accesibilidad de **visión** permiten aumentar el tamaño del texto o su contraste.
 
-|  {{ :cinnamon-accesibilidad1.png?280 }}  |  {{ :cinnamon-accesibilidad2.png?280 }}  |  {{ :cinnamon-accesibilidad3.png?280 }}  |
+|  <img src="/gecos-team/gecos-doc/wiki/images/Imagen/cinnamon-accesibilidad1.png" width="450" alt="">{{ :cinnamon-accesibilidad1.png?280 }}  |  {{ :cinnamon-accesibilidad2.png?280 }}  |  {{ :cinnamon-accesibilidad3.png?280 }}  |
 | ----- | ----- | ----- |
 |  Opciones de accesibilidad para **visión**.  |  **Alto contraste** activado.  |  **Texto grande** activado.  |
 
