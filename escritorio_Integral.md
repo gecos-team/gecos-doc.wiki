@@ -46,6 +46,7 @@ Todo ello es **altamente configurable**, desde el fondo de escritorio, los temas
 # Atajos de teclado #
 
 Los **atajos de teclado** permiten controlar ciertas funciones a través de la pulsación de teclas. Por defecto algunos atajos ya vienen definidos, pero se pueden configurar y añadir otros nuevos. A continuación se detallan algunos de los atajos de teclado que están disponibles y las funciones que realizan.
+
 <img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-atajos.png" width="300" alt="Configuración de atajos">
 
 |  Atajo  |  Función  |
