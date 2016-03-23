@@ -75,18 +75,23 @@ Para modificar estos atajos o añadir otros nuevos, vaya al menú «Preferencias
 # <a name="Iconos o lanzadores"/>Iconos o lanzadores #
 
 Los **iconos o lanzadores** permiten abrir aplicaciones rápidamente. Puede crearlos de forma muy sencilla.
+<table>
+    <tr>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-lanzador1.png" width="280"></td>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-lanzador2.png" width="280"></td>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-lanzador3.png" width="280"></td>
+    </tr>
+    <tr>
+        <td>Paso 1: Haga clic derecho sobre el escritorio. Escoja «Crear un nuevo lanzador aquí».</td>
+        <td>Paso 2: Rellene los datos para la aplicación que desee vincular al lanzador.</td>
+        <td>Otra opción es ir al menú de aplicaciones, hacer clic derecho y elegir «Añadir al escritorio».</td>
+    </tr>    
+</table>
 
-|  {{ :desktops:cinnamon-gecos-lanzador1.png?280 }}  |  {{ :desktops:cinnamon-gecos-lanzador2.png?280 }}  |  {{ :desktops:cinnamon-gecos-lanzador3.png?280 }}  |
- |--------- |
-|  Paso 1: Haga clic derecho sobre el escritorio. Escoja «Crear un nuevo lanzador aquí».   |  Paso 2: Rellene los datos para la aplicación que desee vincular al lanzador.  |  Otra opción es ir al menú de aplicaciones, hacer clic derecho y elegir «Añadir al escritorio».  |
-
-|  {{ :desktops:cinnamon-gecos-lanzador4.png?280 }}  |
-|  --------- |
-|  En ambos casos los lanzadores quedarán\\ agregados al escritorio.  |
+En ambos casos los lanzadores quedarán\\ agregados al escritorio.  |
 # <a name="Menú" />Menú #
-||
-| --------- |
-| {{ :desktops:cinnamon-gecos-menu.png?300}}|
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-menu.png" width="300">
+
 En la parte inferior de la pantalla se encuentra el panel y a la izquierda el **menú principal**. Si pulsa sobre él se desplegará mostrando todas las [aplicaciones y componentes incluidos](https://github.com/gecos-team/gecos-doc/wiki/escritorio_Integral_Aplicaciones). Se encuentra dividido en:
 
   * [Accesorios](https://github.com/gecos-team/gecos-doc/wiki/escritorio_Integral_Aplicaciones#Accesorios)
