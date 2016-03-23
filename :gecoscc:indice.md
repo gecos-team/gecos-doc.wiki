@@ -74,6 +74,7 @@ Los **servicios que presta GECOS pueden ampliarse o adaptarse con facilidad** gr
 | |
 |---- |
 | {{ :gecoscc:gecoscc-vacia.png?300 Interfaz de GECOS Centro de Control recién instalado.}}| 
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-vacia.png" width="300" alt="Interfaz de GECOS Centro de Control recién instalado."><br />
 El proceso de **instalación de GECOS Centro de Control** se ha probado en CentOS 6.5. Recuerde que la máquina debe tener unos requisitos mínimos. ([Seguir leyendo...](https://github.com/gecos-team/gecos-doc/wiki/Instalaci%C3%B3n_GECOSCC))
 
 # Uso de la interfaz #
@@ -83,6 +84,7 @@ Desde la **interfaz** web centralizada podrá definir la autoconfiguración que 
 | |
 |---- |
 | {{ :gecoscc:gecoscc-encoladas.png?300 Interfaz de GECOS Centro de Control}}| 
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-encoladas.png" width="300" alt="Interfaz de GECOS Centro de Control"><br />
 La pantalla principal se compone de cuatro zonas bien diferenciadas. En la izquierda se sitúa el **árbol de elementos** de la red y abajo de éste aparece un **registro de eventos**. En la zona central, ocupando casi todo el espacio, se muestra un **resumen global**. En esta parte también se verán las propiedades del elemento sobre el que esté trabajando en cada momento. En la zona superior derecha de la pantalla se encuentra un menú para acceder a las páginas de gestión de administradores, informes, ayuda y al perfil del usuario actual.
 
 # Administradores #
@@ -90,7 +92,7 @@ La pantalla principal se compone de cuatro zonas bien diferenciadas. En la izqui
 | |
 |---- |
 | {{ :gecoscc:gecoscc-admin3.png?300 Control de administradores}}| 
-
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-admin3.png" width="300" alt="Control de administradores"><br />
 En esta pestaña situada en la zona superior derecha podrá gestionar los **administradores** de GECOS Centro de Control. Existen tres tipos con capacidades distintas. ([Seguir leyendo...](https://github.com/gecos-team/gecos-doc/wiki/administradores))
 # Autoconfiguración #
 
@@ -101,7 +103,7 @@ Para simplificar el [primer arranque y configuración](https://github.com/gecos-
 | |
 |---- |
 | {{ :gecoscc:elementos.png?300 Elementos que se pueden añadir}}| 
-
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/elementos.png" width="300" alt="Elementos que se pueden añadir"><br />
 Los **elementos** disponibles en GECOS Centro de Control se clasifican en los siguientes tipos:
 
   * **[Puestos de trabajo](https://github.com/gecos-team/gecos-doc/wiki/Elementos#Puestos)**: las máquinas donde se identifican y trabajan los usuarios. Estos elementos son creados automáticamente cuando un puesto de trabajo se vincula con GECOS Centro de Control.
@@ -118,6 +120,7 @@ Puede organizarlos a su vez en unidades organizativas y grupos conformando un á
 | |
 |---- |
 | {{ :gecoscc:políticas:gecoscc-filebrowser.png?300 Ejemplo de política}}| 
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/políticas/gecoscc-filebrowser.png" width="300" alt="Ejemplo de política"><br />
 Las **políticas** son instrucciones y parámetros que se aplican a un puesto de trabajo (u otros elementos o grupos de ellos) para hacer que se comporten de una manera determinada. Están clasificadas en:
 
   * **[Control de puestos](https://github.com/gecos-team/gecos-doc/wiki/politicasPoliticas#puestos)**: fondos de escritorio, operaciones con ficheros, usuarios y grupos, lanzamiento de scripts, sincronización de fecha y hora, etc.
@@ -135,6 +138,7 @@ GECOS es software libre. Usted puede desarrollar nuevas políticas o adaptar las
 | |
 |---- |
 | {{ :gecoscc:gecoscc-eventoscola.png?300}}| 
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-eventoscola.png" width="300" alt=""><br />
 GECOS Centro de Control mantiene un registro de **eventos y cola** visible en la parte inferior izquierda de la interfaz. Podrá ver las políticas, los elementos a los que afectan y su estado.
 
 Dispone de dos botones, uno para actualizar el progreso y otro para ampliar la zona a pantalla completa. Si pulsa en este último, podrá observar el registro con todos sus campos y una serie de filtros que le ayudarán a conocer de un vistazo el estado de la red. ([Seguir leyendo...](https://github.com/gecos-team/gecos-doc/wiki/Tareas))
@@ -144,6 +148,7 @@ Dispone de dos botones, uno para actualizar el progreso y otro para ampliar la z
 | |
 |---- |
 | {{ :gecoscc:gecoscc-informe.png?300}}| 
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-informe.png" width="300" alt=""><br />
 GECOS Centro de Control genera **informes** con el listado de usuarios o estaciones de trabajo existentes. Solo los **superusuarios** tienen acceso a los distintos informes.
 
 
