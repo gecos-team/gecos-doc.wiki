@@ -90,6 +90,7 @@ Los **iconos o lanzadores** permiten abrir aplicaciones rápidamente. Puede crea
 
 En ambos casos los lanzadores quedarán\\ agregados al escritorio.  |
 # <a name="Menú" />Menú #
+
 <img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-menu.png" width="300">
 
 En la parte inferior de la pantalla se encuentra el panel y a la izquierda el **menú principal**. Si pulsa sobre él se desplegará mostrando todas las [aplicaciones y componentes incluidos](https://github.com/gecos-team/gecos-doc/wiki/escritorio_Integral_Aplicaciones). Se encuentra dividido en:
@@ -108,9 +109,9 @@ Navegue por ellos y descubra todas las aplicaciones disponibles. En la parte sup
 Finalmente en la izquierda hay un **menú flotante** con accesos a Mozilla Firefox, el gestor de archivos, Mozilla Thunderbird, bloquear pantalla, cerrar sesión y salir.
 
 # <a name="Navegacion"/>Navegación de carpetas #
-||
-| --------- |
-|{{ :desktops:cinnamon-gecos-archivos.png?280}}|
+
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-archivos.png" width="280">
+
 Con el gestor de archivos **Nemo** podrá **navegar sus carpetas** y hacer operaciones con sus ficheros. Su directorio personal se encuentra en la ruta ''/home/nombredeusuario'' (siendo ''nombredeusuario'' el nombre que escogió durante la instalación). Dentro de este directorio, que se mostrará al abrir el gestor de archivos, existe una estructura de carpetas que puede servirle para organizar sus ficheros, aunque si no le gusta puede modificarla completamente.
 
   * **Documentos:** para documentos en general, por ejemplo de ofimática.
@@ -120,10 +121,18 @@ Con el gestor de archivos **Nemo** podrá **navegar sus carpetas** y hacer opera
   * **Escritorio:** el lugar donde se guardan los iconos y lanzadores.
 
 Los contenidos de las carpetas se pueden explorar con distintas **vistas: iconos, lista o compacta**. Se puede escoger si mostrar ficheros ocultos o no. Y también en qué orden se muestran, ya sea alfabéticamente, por fecha de modificación, tamaño o tipo.
-
-|  {{ :desktops:cinnamon-gecos-archivos2.png?280 }}  |  {{ :desktops:cinnamon-gecos-archivos3.png?280 }}  |  {{ :desktops:cinnamon-gecos-archivos4.png?280 }}  |
-| --------- |--------- |--------- |
-|  Vista de iconos.  |  Vista de lista.  |  Vista compacta.  |
+<table>
+    <tr>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-archivos2.png" width="280"></td>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-archivos3.png" width="280"></td>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-archivos4.png" width="280"></td>
+    </tr>
+    <tr>
+        <td>Vista de iconos.</td>
+        <td>Vista de lista.</td>
+        <td>Vista compacta.</td>
+    </tr>    
+</table>
 
 
 # Personalización del escritorio #
@@ -133,24 +142,39 @@ La **personalización del escritorio** cubre tanto el fondo de escritorio como e
 # Fondos de pantalla #
 
 Cada versión del sistema incorpora unos **fondos de pantalla** de temática software libre, pero puede poner cualquier imagen que prefiera como fondo. 
+<table>
+    <tr>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-fondo1.png" width="280"></td>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-fondo2.png" width="280"></td>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-fondo3.png" width="280"></td>
+    </tr>
+    <tr>
+        <td>Paso 1: Haga clic derecho sobre el escritorio y escoja «Cambiar el fondo del escritorio».</td>
+        <td>Paso 2: Elija una de las imágenes que aparecen o busque un fichero en su disco duro con el botón «Añadir».</td>
+        <td>Paso 3: Cuando lo haya escogido, pulse «Cerrar» y el fondo quedará configurado.</td>
+    </tr>    
+</table>
 
-|  {{ :desktops:cinnamon-gecos-fondo1.png?280 }}  |  {{ :desktops:cinnamon-gecos-fondo2.png?280 }}  |  {{ :desktops:cinnamon-gecos-fondo3.png?280 }}  |
-|  --------- | ------- |------- |
-|  Paso 1: Haga clic derecho sobre el escritorio y escoja «Cambiar el fondo del escritorio».   |  Paso 2: Elija una de las imágenes que aparecen o busque un fichero en su disco duro con el botón «Añadir».  |  Paso 3: Cuando lo haya escogido, pulse «Cerrar» y el fondo quedará configurado.  |
 
 En el caso de que el fondo no tenga el tamaño adecuado a la pantalla, se podrá estirar para que ocupe todo, centrarlo o repetirlo en modo mosaico. Puede hacer que el fondo de pantalla sea únicamente un color liso escogiendo la opción «Llenar sólo con el color de fondo».
 
 # Temas #
 
 Los **temas** de escritorio permiten modificar el diseño de las ventanas, los iconos y otros elementos. 
-
-|  {{ :desktops:cinnamon-gecos-temas.png?280 }}  |  {{ :desktops:cinnamon-gecos-temas2.png?280 }}  |  {{ :desktops:cinnamon-gecos-temas3.png?280 }}  |
-|  --------- | ------- |------- |
-|  Paso 1: Vaya al menú «Preferencias», «Configuración del sistema» y luego haga clic en el botón «Temas».  |  Paso 2: Escoja entre uno de los temas instalados.  |  Paso 3: O también puede ver los que están disponibles en la red.  |
-
-|  {{ :desktops:cinnamon-gecos-temas4.png?280 }}  |
-|  --------- |
-|  Paso 4: Finalmente en la pestaña «Otras\\ opciones» puede elegir estilo de controles,\\ iconos, bordes, puntero y más.  |
+<table>
+    <tr>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-temas.png" width="280"></td>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-temas2.png" width="280"></td>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-temas3.png" width="280"></td>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-temas4.png" width="280"></td>
+    </tr>
+    <tr>
+        <td>Paso 1: Vaya al menú «Preferencias», «Configuración del sistema» y luego haga clic en el botón «Temas».</td>
+        <td>Paso 2: Escoja entre uno de los temas instalados.</td>
+        <td>Paso 3: O también puede ver los que están disponibles en la red.</td>
+        <td>Paso 4: Finalmente en la pestaña «Otras\\ opciones» puede elegir estilo de controles,\\ iconos, bordes, puntero y más. </td>
+    </tr>    
+</table>
 
 # Paneles #
 
