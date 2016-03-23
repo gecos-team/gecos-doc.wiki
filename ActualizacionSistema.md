@@ -12,7 +12,7 @@ Para realizar una **actualización sin cambio de versión**  debe utilizar el co
 
 Esta opción solo actualiza los paquetes cuyas dependencias no requieran instalar o desinstalar otros paquetes.
 
-|  {{ :gecos-tec:actualizar1.png?280 }}  |  {{ :gecos-tec:actualizar2.png?280 }}  |  {{ :gecos-tec:actualizar3.png?280 }}  |
+|  <img src="/gecos-team/gecos-doc/wiki/images/gecos-tec/actualizar1.png" width="280">{{ :gecos-tec:actualizar1.png?280 }}  |  <img src="/gecos-team/gecos-doc/wiki/images/gecos-tec/actualizar2.png" width="280">{{ :gecos-tec:actualizar2.png?280 }}  |  <img src="/gecos-team/gecos-doc/wiki/images/gecos-tec/actualizar3.png" width="280">{{ :gecos-tec:actualizar3.png?280 }}  |
 | ------------ |------------ |------------ |
 |  Paso 1: Actualice la lista de paquetes con <code>sudo apt-get update</code>.  |  Paso 2: La lista de paquetes queda actualizada.  |  Paso 3: Actualice los paquetes instalados con <code>sudo apt-get upgrade</code>. Este paso requiere confirmación.  |
 
