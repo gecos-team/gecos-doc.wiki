@@ -14,7 +14,7 @@ GECOS Centro de Control es un panel de control simplificado y orientado específ
 | |
 | ---- |
 | {{ :gecoscc:esquema-gecos.png?450| Esquema de una infraestructura microinformática usando GECOS}}
-<img src="/gecos-team/gecos-doc/wiki/images/Imagen/gecoscc/esquema-gecos.png" width="450"><br />
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/esquema-gecos.png" width="450"><br />
 GECOS Centro de Control evita desplazamientos, incrementa la productividad, facilita la organización de la red, inventaria automáticamente los recursos y monitoriza el despliegue. Las **funcionalidades** de GECOS incluyen: inventariar hardware, gestionar usuarios y permisos, añadir o eliminar software y modificar configuraciones.
 
 Los **servicios que presta GECOS pueden ampliarse o adaptarse con facilidad** gracias a su estructura modular.
