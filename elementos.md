@@ -212,7 +212,7 @@ Esta misma visibilidad es la que se aplica para que un usuario o una estación d
 Como regla general si tenemos impresoras, repositorios, almacenamientos o grupos que no sabemos que puestos/usuarios van a necesitar verlos lo mejor es ponerlos colgando directamente del Dominio. Pero siempre que conozcamos que uno de estos elementos solo debe de ser visible por una parte del árbol es mejor colocarlo debajo de la unidad organizativa correspondiente.
 # Borrar elementos #
 
-<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/elementos-borrar.png" width="280" alt="Botón de borrar">
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/elementos-borrar.png" width="100" alt="Botón de borrar">
 Para **borrar elementos** debe presionar sobre su nombre para acceder al asistente, donde encontrará un botón de borrado. Al presionarlo, la acción será encolada y se aplicará finalmente cuando pulse en el botón «Aplicar cambios».
 
 <img src="/gecos-team/gecos-doc/wiki/images/gecoscc/elementos-borrar2.png" width="280" alt="Cola de elementos a borrar.">
