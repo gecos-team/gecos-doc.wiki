@@ -14,28 +14,35 @@ Los **elementos** disponibles en GECOS Centro de Control se clasifican en los si
 
 Para comenzar a ordenar su parque informático, debería **crear una primera unidad organizativa**.
 
-|  {{:gecoscc:gecoscc-crearou1.png?280}}  |  {{:gecoscc:gecoscc-crearou2.png?280}}  |  {{:gecoscc:gecoscc-crearou3.png?280}}  |
-| ------------ | ------------ | ------------ | 
-|  Paso 1: Haga clic en «Añadir nueva OU raiz», rellene los campos y guárdelos.  |  Paso 2: Haga clic en «Aplicar cambios» para aplicarlos.  |  Paso 3: La nueva unidad organizativa queda creada, lista para añadirle elementos.  |
-
-||
-| ------------ | 
-|{{ :gecoscc:gecoscc-crearelemento.png?100}}|
+<table>
+    <tr>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-crearou1.png" width="280"></td>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-crearou2.png" width="280"></td>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-crearou3.png" width="280"></td>
+    </tr>
+    <tr>
+        <td>Paso 1: Haga clic en «Añadir nueva OU raiz», rellene los campos y guárdelos. </td>
+        <td>Paso 2: Haga clic en «Aplicar cambios» para aplicarlos.</td>
+        <td>Paso 3: La nueva unidad organizativa queda creada, lista para añadirle elementos.</td>
+    </tr>    
+</table>
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-crearelemento.png" width="100">
 
 Para **añadir** alguno de los **elementos** disponibles (excepto los puestos de trabajo que se crean solos al vincularlos), haga clic sobre la flecha situada junto al nombre de la unidad organizativa. En el desplegable elija «Añadir nuevo».
 
-
-|  {{:gecoscc:elementos.png?600|El menú de creación de elementos}}  |
-| ------------ | 
-|  El menú de creación de elementos.  |
-
+<table>
+    <tr>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/gecoscc/elementos.png" width="280"></td>
+    </tr>
+    <tr>
+        <td>El menú de creación de elementos.</td>
+    </tr>    
+</table>
 Puede organizarlos a su vez en unidades organizativas y grupos conformando un árbol. Podrá aplicar [políticas](https://github.com/gecos-team/gecos-doc/wiki/politicasPoliticas) sobre ellos individualmente o sobre conjuntos de ellos.
 
 # <a name="Puestos" /> Puestos de trabajo #
 
-||
-| ------------ | 
-{{ :gecoscc:elementos-computer2.png?250|Hardware del puesto inventariado automáticamente}}
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/elementos-computer2.png" width="250" alt="Hardware del puesto inventariado automáticamente">
 Los **puestos de trabajo** son las máquinas donde se identifican y trabajan los usuarios. La información que se puede guardar sobre ellos es el nombre, tipo, número de registro y grupos.
 
 Además, cierta información es **inventariada automáticamente** por GECOS Centro de Control, como los usuarios que se han conectado alguna vez, el tiempo que lleva en funcionamiento,  la última ejecución de políticas y el fabricante y modelo del equipo. Entre las características que se recopilan están el modelo de CPU, memoria RAM, tarjeta gráfica y discos duros.
@@ -44,9 +51,7 @@ Estos elementos son creados automáticamente cuando un puesto de trabajo se vinc
 
 # <a name="Asistente" /> Asistente  #
 
-||
-| ------------ | 
-|  {{:gecoscc:elementos-computer.png?600|Asistente para el elemento puesto de trabajo}}  |
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/elementos-computer.png" width="600" alt="Asistente para el elemento puesto de trabajo">
 
 # <a name="Parametros" /> Parámetros #
 
@@ -61,17 +66,13 @@ Estos elementos son creados automáticamente cuando un puesto de trabajo se vinc
 
 # <a name="Usuarios" /> Usuarios #
 
-||
-| ------------ | 
-{{ :gecoscc:elementos-user.png?150|Elemento usuario}}
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/elementos-user.png" width="150" alt="Elemento usuario">
 
 Los **usuarios** son las personas que pueden identificarse y trabajar en los puestos de trabajo. La información que se puede almacenar se divide en nombre de usuario, nombre, apellidos, correo electrónico, dirección, teléfono y grupos.
 
 # <a name="Asistente" /> Asistente  #
 
-||
-| ------------ | 
-|  {{:gecoscc:crear-usuario.png?600px|Asistente para el elemento usuario}} |
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/crear-usuario.png" width="600" alt="Asistente para el elemento usuario">
 
 # <a name="Parámetros2" /> Parámetros #
 
@@ -86,16 +87,14 @@ Los **usuarios** son las personas que pueden identificarse y trabajar en los pue
 |  **Grupos**  | Grupos a los que pertenece el usuario. Útil para luego aplicar políticas sobre conjuntos de usuarios. |
 
 # <a name="Unidades" />Unidades organizativas #
-{{ :gecoscc:elementos-ou.png?150|Elemento unidad organizativa}}
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/elementos-ou.png" width="150" alt="Elemento unidad organizativa">
 Las **unidades organizativas** son las estructuras que contienen a los demás elementos y también otras unidades. Los campos disponibles son el nombre y uno para información adicional. Cuando vaya a vincular un puesto de trabajo a GECOS Centro de Control con el [Asistente de Configuración de GECOS](https://github.com/gecos-team/gecos-doc/wiki/firstboot), deberá escoger una de las unidades organizativas que haya creado.
 
 Cuando se **elimina** una unidad organizativa, se eliminan **todos los elementos** que estén contenidos en ella, muévalos a otra unidad si no desea perderlos.
 
 # <a name="Asistente" />Asistente #
 
-||
-| ------------ | 
-|  {{:gecoscc:crear-ou.png?600px|Asistente para el elemento unida organizativa}} |
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/crear-ou.png" width="600" alt="Asistente para el elemento unida organizativa">
 
 # <a name="Parámetros3" />Parámetros #
 
@@ -106,18 +105,14 @@ Cuando se **elimina** una unidad organizativa, se eliminan **todos los elementos
 
 # <a name="Grupos" />Grupos #
 
-||
-| ------------ | 
-{{ :gecoscc:elementos-group.png?150|Elemento grupo}}
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/elementos-group.png" width="150" alt="Elemento grupo">
 
 Los **grupos** son estructuras para organizar elementos que compartan alguna característica. Los campos son el nombre, los puestos de trabajo y/o usuarios que pertenecen a él y otros grupos que contienen al presente grupo.
 
 Si se borra un grupo, no se borran los elementos que lo contienen.
 # Asistente #
 
-||
-| ------------ | 
-|  {{:gecoscc:crear-grupo.png?600px|Asistente para el elemento grupo}} |
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/crear-grupo.png" width="600" alt="Asistente para el elemento grupo">
 
 # Parámetros #
 
@@ -127,16 +122,12 @@ Si se borra un grupo, no se borran los elementos que lo contienen.
 |  **Elementos de este grupo**  | Listado automático de los elementos que pertenecen a este grupo. |
 # <a name="Impresoras" />Impresoras #
 
-||
-| ------------ | 
-{{ :gecoscc:elementos-printer.png?150|Elemento impresora}}
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/elementos-printer.png" width="150" alt="Elemento impresora">
 Los campos para **impresoras** son por un lado el tipo, fabricante, modelo, número de serie, número de registro y por otro lado el nombre, descripción, lugar, tipo de conexión, ruta, controlador y grupos.
 
 # Asistente #
 
-||
-| ------------ | 
-|  {{:gecoscc:crear-impresora.png?600px|Asistente para el elemento impresora}} |
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/crear-impresora.png" width="600" alt="Asistente para el elemento impresora">
 
 # Parámetros #
 |  Parámetro  | Descripción |
@@ -159,16 +150,12 @@ Los campos para **impresoras** son por un lado el tipo, fabricante, modelo, núm
 
 # <a name="Almacenamientos" />Almacenamientos remotos #
 
-||
-| ------------ | 
-{{ :gecoscc:elementos-remotestorage.png?150|Elemento almacenamiento remoto}}
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/elementos-remotestorage.png" width="150" alt="Elemento almacenamiento remoto">
 Los campos para los **almacenamientos remotos** son nombre, ruta y grupos.
 
 # Asistente #
 
-||
-| ------------ | 
-|  {{:gecoscc:crear-almacenamiento.png?600px|Asistente para el elemento almacenamiento remoto}} |
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/crear-almacenamiento.png" width="600" alt="Asistente para el elemento almacenamiento remoto">
 
 # Parámetros #
 
@@ -180,16 +167,12 @@ Los campos para los **almacenamientos remotos** son nombre, ruta y grupos.
 
 # <a name="Repositorios" />Repositorios de software #
 
-||
-| ------------ |
-{{ :gecoscc:elementos-repo.png?150|Elemento repositorio}}
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/elementos-repo.png" width="150" alt="Elemento repositorio">
 Los **repositorios de software** son catálogos de aplicaciones para su uso por los puestos de trabajo. Los campos incluyen el nombre, distribución, ruta, clave, servidor de claves y las fuentes deb.
 
 # Asistente #
 
-||
-| ------------ |
-|  {{:gecoscc:crear-repo.png?600px|Asistente para el elemento repositorio de software}} |
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/crear-repo.png" width="600" alt="Asistente para el elemento repositorio de software">
 
 # Parámetros #
 
@@ -205,9 +188,7 @@ Los **repositorios de software** son catálogos de aplicaciones para su uso por 
 
 # <a name="Visibilidad" />Visibilidad de los elementos #
 
-||
-| ------------ |
-{{ :gecoscc:gecoscc-arbol.png?300|Árbol de ejemplo}}
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-arbol.png" width="300" alt="Árbol de ejemplo">
 
 Los elementos se estructuran en forma de **árbol**, donde las unidades organizativas pueden contener a los demás elementos y a su vez a otras unidades. Los elementos se dividen en:
 
@@ -231,14 +212,9 @@ Esta misma visibilidad es la que se aplica para que un usuario o una estación d
 Como regla general si tenemos impresoras, repositorios, almacenamientos o grupos que no sabemos que puestos/usuarios van a necesitar verlos lo mejor es ponerlos colgando directamente del Dominio. Pero siempre que conozcamos que uno de estos elementos solo debe de ser visible por una parte del árbol es mejor colocarlo debajo de la unidad organizativa correspondiente.
 # Borrar elementos #
 
-|| |
-| ------------ | ------------ |
-{{ :gecoscc:elementos-borrar.png|Botón de borrar}}
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/elementos-borrar.png" width="280" alt="Botón de borrar">
 Para **borrar elementos** debe presionar sobre su nombre para acceder al asistente, donde encontrará un botón de borrado. Al presionarlo, la acción será encolada y se aplicará finalmente cuando pulse en el botón «Aplicar cambios».
 
-||
-| ------------ |
-|  {{:gecoscc:elementos-borrar2.png?280}}  |
-|  Cola de elementos a borrar.  |
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/elementos-borrar2.png" width="280" alt="Cola de elementos a borrar.">
 
 Verifique los elementos antes de borrar pues una vez eliminados no se pueden recuperar.
