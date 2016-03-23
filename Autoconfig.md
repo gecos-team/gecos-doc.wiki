@@ -4,9 +4,9 @@ Para simplificar el [primer arranque y configuración](https://github.com/gecos-
 
 || 
 |----|
-{{ :gecos-tec:firstboot-auto.png?300 Pantalla de descarga de la autoconfiguración, en el Asistente de Configuración de GECOS.}} |
+{{ :gecos-tec:firstboot-auto.png?300 }} |
 
-
+<img src="/gecos-team/gecos-doc/wiki/images/gecos-tec/firstboot-auto.png" width="300" alt="Pantalla de descarga de la autoconfiguración, en el Asistente de Configuración de GECOS.">
 
 Basta rellenar esta pantalla una sola vez y guardar los datos en el servidor GECOS. Cuando configure por primera vez un puesto de trabajo, sólo tiene que proporcionar en la pantalla de «[Autoconfiguración](https://github.com/gecos-team/gecos-doc/wiki/firstboot#Autoconfiguracion)» la siguiente URL: ''http://GECOS-SERVER/auth/config/''. Por seguridad, le pedirá el usuario y contraseña de administrador de GECOS Centro de Control para poder bajarse la autoconfiguración.
 
