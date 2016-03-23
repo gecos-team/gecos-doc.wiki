@@ -11,9 +11,7 @@ Se compone de un [sistema operativo y un numeroso catálogo de aplicaciones](htt
 
 GECOS Centro de Control es un panel de control simplificado y orientado específicamente a la **gestión de un parque microinformático** típico. Aprovechando la potencia del gestor de despliegues Chef, pero eliminando su complejidad, GECOS Centro de Control hace que los procedimientos habituales de un administrador de microinformática sean intuitivos y eficaces.
 
-| |
-| ---- |
-| {{ :gecoscc:esquema-gecos.png?450| Esquema de una infraestructura microinformática usando GECOS}}
+
 <img src="/gecos-team/gecos-doc/wiki/images/gecoscc/esquema-gecos.png" width="450"><br />
 GECOS Centro de Control evita desplazamientos, incrementa la productividad, facilita la organización de la red, inventaria automáticamente los recursos y monitoriza el despliegue. Las **funcionalidades** de GECOS incluyen: inventariar hardware, gestionar usuarios y permisos, añadir o eliminar software y modificar configuraciones.
 
