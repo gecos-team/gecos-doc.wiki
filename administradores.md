@@ -40,14 +40,21 @@ Existen dos opciones a marcar:
   * **Unidades organizativas a las que puede vincular puestos**: aquellas unidades a las que el administrador puede vincular puestos de trabajo con el [Asistente de Configuración de GECOS](https://github.com/gecos-team/gecos-doc/wiki/firstboot). Si solo se escoge esta opción, no podrá controlarlas desde GECOS Centro de Control.
 
 Esta división en dos tipos está pensada por si se desea dar permiso a ciertos administradores para vincular puestos pero que no puedan aplicar políticas sobre ellos. La labor de aplicación de políticas se dejaría para otro administrador o superadministrador.
-|  <img src="/gecos-team/gecos-doc/wiki/images/cinnamon-accesibilidad1.png" width="280" alt="">{{ :cinnamon-accesibilidad1.png?280 }}  |  <img src="/gecos-team/gecos-doc/wiki/images/cinnamon-accesibilidad2.png" width="280" alt="">{{ :cinnamon-accesibilidad2.png?280 }}  |  <img src="/gecos-team/gecos-doc/wiki/images/cinnamon-accesibilidad3.png" width="280" alt="">{{ :cinnamon-accesibilidad3.png?280 }}  |
-| ----- | ----- | ----- |
-|  Opciones de accesibilidad para **visión**.  |  **Alto contraste** activado.  |  **Texto grande** activado.  |
 
+<table>
+    <tr>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-asignarou1.png" width="280"></td>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-asignarou2.png" width="280"></td>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-asignarou3.png" width="280"></td>
+    </tr>
+    <tr>
+        <td>Paso 1: Vaya al perfil del administrador en la pestaña «Administradores». Haga clic en «Asignar OU».</td>
+        <td>Paso 2: Seleccione las unidades organizativas que dicho administrador controlará y/o a las que podrá vincular puestos de trabajo.</td>
+        <td>Paso 3: Pulse en «Enviar» y los cambios quedan guardados.</td>
+    </tr>    
+</table>
 
-
-
-|  <img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-asignarou1.png" width="280">  |  <img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-asignarou2.png" width="280">  |  <img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-asignarou3.png" width="280">  || ----- | ----- | ----- ||  Paso 1: Vaya al perfil del administrador en la pestaña «Administradores». Haga clic en «Asignar OU».  |  Paso 2: Seleccione las unidades organizativas que dicho administrador controlará y/o a las que podrá vincular puestos de trabajo.  |  Paso 3: Pulse en «Enviar» y los cambios quedan guardados.  |
+|    |    |    || ----- | ----- | ----- ||    |    |    |
 
 # Eliminación de administradores #
 
