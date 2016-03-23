@@ -14,9 +14,7 @@ Basta rellenar esta pantalla una sola vez y guardar los datos en el servidor GEC
 |  **Tipo de autenticación**  | Modo de identificación de usuarios, puede ser LDAP o Directorio Activo. |
 
 # LDAP #
-| |
-| ------------ |
-{{ :gecoscc:autoconfig.png?400|Editor de autoconfiguración, con LDAP.}}
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/autoconfig.png" width="600" alt="Editor de autoconfiguración, con LDAP.">
 
 |  Parámetro  | Descripción |
 | ------------ | ------------ |
@@ -27,9 +25,7 @@ Basta rellenar esta pantalla una sola vez y guardar los datos en el servidor GEC
 |  **bindpwd**  | Clave para conexión. |
 
 # Directorio Activo #
-| |
-| ------------ |
-{{ :gecoscc:autoconfig2.png?400|Editor de autoconfiguración, con Directorio Activo.}}
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/autoconfig2.png" width="600" alt="Editor de autoconfiguración, con Directorio Activo.">
 
 |  Parámetro  | Descripción |
 | ------------ | ------------ |
@@ -42,5 +38,4 @@ Basta rellenar esta pantalla una sola vez y guardar los datos en el servidor GEC
 |  **KRB5 conf**  | Fichero de configuración para Kerberos. |
 |  **SMB conf**  | Fichero de configuración para Samba. |
 |  **PAM conf**  | Fichero de configuración para PAM. |
-
 
