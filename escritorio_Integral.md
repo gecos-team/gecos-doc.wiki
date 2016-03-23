@@ -19,7 +19,7 @@ Cuando arranque el ordenador y el sistema se inicie, le preguntará su nombre de
 </table>
 
 # El escritorio #
-<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-escritorio.png" width="500"><br />
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-escritorio.png" width="600"><br />
 El **escritorio Integral**, basado en Cinnamon, cuenta con los siguientes elementos: 
 
   * El **escritorio** en sí mismo que ocupa la mayor parte de la pantalla.
