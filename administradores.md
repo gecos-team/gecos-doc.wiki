@@ -55,16 +55,22 @@ Esta división en dos tipos está pensada por si se desea dar permiso a ciertos 
     </tr>    
 </table>
 
-|    |    |    || ----- | ----- | ----- ||    |    |    |
-
 # Eliminación de administradores #
 
 Para **eliminar un administrador** vaya a la pestaña «Administradores», haga clic en el nombre y luego en «Borrar».
-
-|  <img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-admin4.png" width="280">  |  <img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-admin5.png" width="280">  |  <img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-admin6.png" width="280">  |
-|  Paso 1: Vaya a la pestaña «Administradores» y pulse en el nombre del administrador a borrar.  |  Paso 2: Haga clic en el botón «Borrar».  |  Paso 3: Le pedirá confirmación, acepte.  |
-
-|  <img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-admin7.png" width="280">  |
-|  Paso 4: El administrador queda eliminado.  |
+<table>
+    <tr>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-admin4.png" width="280"></td>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-admin5.png" width="280"></td>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-admin6.png" width="280"></td>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-admin7.png" width="280"></td>
+    </tr>
+    <tr>
+        <td>Paso 1: Vaya a la pestaña «Administradores» y pulse en el nombre del administrador a borrar.</td>
+        <td>Paso 2: Haga clic en el botón «Borrar».</td>
+        <td>Paso 3: Le pedirá confirmación, acepte.</td>
+        <td>Paso 4: El administrador queda eliminado.</td>
+    </tr>    
+</table>
 
 Borrar un administrador **no borra ninguna unidad organizativa** que tuviera asignada ni políticas que hubiera aplicado. Simplemente quedan a la espera de que se le asigne otro administrador.
