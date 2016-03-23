@@ -10,7 +10,7 @@ Cuando arranque el ordenador y el sistema se inicie, le preguntará su nombre de
 <table>
     <tr>
         <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-login1.png" width="280"></td>
-        <td><img src="/gecos-team/gecos-doc/wiki/images/gecoscc/cinnamon-gecos-login2.png" width="280"></td>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-login2.png" width="280"></td>
     </tr>
     <tr>
         <td>Paso 1: Introduzca su nombre de usuario.</td>
@@ -185,4 +185,3 @@ Cuando necesite **apagar** su equipo, para hacerlo correctamente debe ir al men�
 |  {{ :desktops:cinnamon-gecos-apagar1.png?280 }}  |  {{ :desktops:cinnamon-gecos-apagar2.png?280 }}  |
 | --------- | --------- | 
 |  En el menú principal encontrará un\\ menú flotante a la izquierda\\ con un botón para «Salir».  |  Escoja la opción «Apagar» o deje\\ que se apague automáticamente\\ en los próximos 60 segundos.  |
-
