@@ -12,7 +12,7 @@ Desde el menú **accesorios** podrá acceder al navegador de ficheros, la calcul
   * **gedit:** un **editor** de texto plano.
   * **Terminal:** es una **consola** para introducir órdenes y comandos. Puede parecer compleja de usar pero los comandos básicos son sencillos.
 
-|  {{ :desktops:cinnamon-gecos-archivos.png?280 |}}  |  {{ :desktops:cinnamon-gecos-gedit.png?280 |}}  |  {{ :desktops:cinnamon-gecos-terminal.png?280 |}}  |
+|  {{ :desktops:cinnamon-gecos-archivos.png?280 }}  |  {{ :desktops:cinnamon-gecos-gedit.png?280 }}  |  {{ :desktops:cinnamon-gecos-terminal.png?280 }}  |
 |  El **gestor de archivos**, con él podrá trabajar con sus ficheros de manera visual.   |  El editor de texto plano **gedit**.  |  La **terminal** de comandos.  |
 
 # Gráficos #
