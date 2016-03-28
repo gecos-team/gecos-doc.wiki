@@ -22,7 +22,7 @@ Las opciones de accesibilidad de **audición** permite activar alertas visuales 
 
 |  <img src="/gecos-team/gecos-doc/wiki/images/cinnamon-accesibilidad4.png" width="280" alt="">|  <img src="/gecos-team/gecos-doc/wiki/images/cinnamon-accesibilidad5.png" width="280" alt="">|
 | ----- | ----- |
-|  Pestaña de accesibilidad de **audición**.  |  Activadas las **alertas visuales** para\\ que parpadee la pantalla cuando\\ haya una alerta de sonido.  |
+|  Pestaña de accesibilidad de **audición**.  | <center> Activadas las **alertas visuales** para que parpadee la pantalla cuando haya una alerta de sonido. </center> |
 
 Las **alertas visuales** consisten en el parpadeo de la ventana o de la pantalla completa.
 
