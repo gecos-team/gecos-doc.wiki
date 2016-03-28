@@ -5,14 +5,13 @@
 Las **aplicaciones y componentes incluidos en Integral** cubren lo más básico: navegar por Internet, explorar sus ficheros y ejecutar comandos. Si desea instalar más programas vea la sección «[Instalación de nuevas aplicaciones](https://github.com/gecos-team/gecos-doc/wiki/Instalacion_Aplicaciones)».
 # Accesorios #
 
-Desde el menú **accesorios** podrá acceder al navegador de ficheros, la calculadora, un editor básico, la consola de comandos y un grabador de CD/DVD, entre otros:
-{{ :desktops:cinnamon-gecos-accesorios.png?300|Menú «Accesorios»}}
+Desde el menú **accesorios** podrá acceder al navegador de ficheros, la calculadora, un editor básico, la consola de comandos y un grabador de CD/DVD, entre otros:<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-accesorios.png" width="300" alt="2Menú «Accesorios»2">
   * **Archivos:** se trata de un programa para **[navegar por sus carpetas](https://github.com/gecos-team/gecos-doc/wiki/escritorio_Integral#Navegacion)**, discos duros y cualquier dispositivo de almacenamiento. Puede mostrar los contenidos con distintas vistas (iconos, lista, compacta), hacer operaciones con sus archivos como copiar y pegar, etc.
   * **Capturar pantalla:** para tomar **instantáneas** de la pantalla.
   * **gedit:** un **editor** de texto plano.
   * **Terminal:** es una **consola** para introducir órdenes y comandos. Puede parecer compleja de usar pero los comandos básicos son sencillos.
 
-|  {{ :desktops:cinnamon-gecos-archivos.png?280 }}  |  {{ :desktops:cinnamon-gecos-gedit.png?280 }}  |  {{ :desktops:cinnamon-gecos-terminal.png?280 }}  |
+|  <img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-archivos.png" width="280" alt="">  |  <img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-gedit.png" width="280" alt="">  |  <img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-terminal.png" width="280" alt="">  |
 |  El **gestor de archivos**, con él podrá trabajar con sus ficheros de manera visual.   |  El editor de texto plano **gedit**.  |  La **terminal** de comandos.  |
 
 # Gráficos #
