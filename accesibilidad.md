@@ -9,7 +9,7 @@ La opciones de accesibilidad de **visión** permiten aumentar el tamaño del tex
 
 |  <img src="/gecos-team/gecos-doc/wiki/images/cinnamon-accesibilidad1.png" width="280" alt="">|  <img src="/gecos-team/gecos-doc/wiki/images/cinnamon-accesibilidad2.png" width="280" alt="">| <img src="/gecos-team/gecos-doc/wiki/images/cinnamon-accesibilidad3.png" width="280" alt="">|
 | ----- | ----- | ----- |
-|  Opciones de accesibilidad para **visión**.  |  **Alto contraste** activado.  |  **Texto grande** activado.  |
+|  Opciones de accesibilidad para **visión**.  |<center>**Alto contraste** activado.</center>|  **Texto grande** activado.  |
 
 También puede activar el **lector de pantalla** o **sonidos** para las teclas de **bloqueo de mayúsculas** y bloqueo numérico.
 
