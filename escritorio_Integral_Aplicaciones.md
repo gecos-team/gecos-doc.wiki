@@ -10,12 +10,21 @@ Desde el menú **accesorios** podrá acceder al navegador de ficheros, la calcul
   * **Capturar pantalla:** para tomar **instantáneas** de la pantalla.
   * **gedit:** un **editor** de texto plano.
   * **Terminal:** es una **consola** para introducir órdenes y comandos. Puede parecer compleja de usar pero los comandos básicos son sencillos.
-
-|  <img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-archivos.png" width="280" alt="">  |  <img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-gedit.png" width="280" alt="">  |  <img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-terminal.png" width="280" alt="">  |
-|  El **gestor de archivos**, con él podrá trabajar con sus ficheros de manera visual.   |  El editor de texto plano **gedit**.  |  La **terminal** de comandos.  |
+<table>
+    <tr>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-archivos.png" width="280" alt=""></td>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-gedit.png" width="280" alt=""></td>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-terminal.png" width="280" alt=""></td>
+    </tr>
+    <tr>
+        <td>El **gestor de archivos**, con él podrá trabajar con sus ficheros de manera visual.</td>
+        <td>El editor de texto plano **gedit**.</td>
+        <td>La **terminal** de comandos.</td>
+    </tr>    
+</table>
 
 # Gráficos #
-{{ :desktops:cinnamon-gecos-graficos.png?300|Menú «Gráficos»}}
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-graficos.png" width="300" alt="Menú «Gráficos»">
 En el apartado **gráficos** encontrará:
 
   * **Visor de documentos:** útil para ver documentos **PDF** y PostScript entre otros.
@@ -25,12 +34,19 @@ En el apartado **gráficos** encontrará:
 Cuenta con software para navegar por **Internet**:
 
   * **Navegador web:** es la aplicación para **navegar por Internet**. Por defecto es Mozilla Firefox aunque hay otras opciones que puede instalar.
-
-|  {{ :desktops:cinnamon-gecos-internet.png?280 |}}  |  {{ :desktops:cinnamon-gecos-firefox.png?280 |}}  |
-|  Menú «Internet».  |  Navegador web **Mozilla Firefox**.  |
+<table>
+    <tr>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-internet.png" width="280"></td>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-firefox.png" width="280"></td>
+    </tr>
+    <tr>
+        <td> Menú «Internet».</td>
+        <td>Navegador web **Mozilla Firefox**.</td>
+    </tr>    
+</table>
 
 # Oficina #
-{{ :desktops:cinnamon-gecos-oficina.png?300|Menú «Oficina»}}
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-oficina.png" width="300" alt"Menú «Oficina»">
 En el apartado **oficina** encontrará:
 
   * **Visor de documentos**: útil para ver documentos **PDF** y PostScript entre otros.
