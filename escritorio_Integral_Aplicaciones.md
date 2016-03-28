@@ -57,7 +57,7 @@ En las **preferencias** puede escoger entre numerosas opciones de configuración
   * **Acceso universal:** desde aquí se configuran distintas opciones de **[accesibilidad](https://github.com/gecos-team/gecos-doc/wiki/accesibilidad)** disponibles según sean de carácter visual, auditivo, relacionado con el teclado o ratón, etc. Se puede aumentar el contraste de la pantalla, el tamaño del texto, configurar alertas visuales cuando ocurran sonidos, activar el teclado en pantalla y más.
   * **Aplicaciones al inicio:** determina qué programas se **ejecutarán al iniciar** el sistema.
   * **Bluetooth:** configuración de las opciones de Bluetooth.
-{{ :desktops:cinnamon-gecos-preferencias.png?300|Menú «Preferencias»}}
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-preferencias.png" width="300" alt"Menú «Preferencias»">
   * **Color:** configuración de la **gestión de color** para cada dispositivo.
   * **Conexiones de red:** permite añadir, modificar y eliminar todo tipo de conexiones, ya sean cableadas, inalámbricas, banda ancha, VPN o DSL.
   * **Configuración del sistema:** desde aquí puede acceder a configuraciones de todo tipo. Dependiendo si se encuentra en «Modo normal» o «Modo avanzado», aparecerán menos o más opciones respectivamente. Se clasifican en opciones de apariencia (fondos, efectos, tipos de letra, temas), preferencias (//applets//, fecha y hora, aplicaciones y medios extraíbles, desklets, escritorio, extensiones, general, esquinas activas, panel, opciones de salvapantallas y bloqueo, mosaico de ventanas y volteado de bordes, detalles de cuenta, ventanas, áreas de trabajo, configuración regional, acceso universal, programas al inicio), hardware (información del sistema, teclado, ratón y ratón táctil, red, pantalla, gestión de energía, sonido, color e impresoras) y administración (pantalla de inicio de sesión y usuarios y grupos).
@@ -67,21 +67,60 @@ En las **preferencias** puede escoger entre numerosas opciones de configuración
   * **Red:** opciones de las distintas conexiones de red de las que disponga.
   * **Región e idioma:** permite escoger el **idioma del sistema**, los formatos de fecha, hora, cifras, moneda y medidas, así como la distribución del teclado.
   * **Sonido:** configuración de la salida y entrada de sonido, y de los **efectos**.
-
-|  {{ :desktops:cinnamon-gecos-accesouniversal.png?280 |}}  |  {{ :desktops:cinnamon-gecos-inicio.png?280 |}}  |  {{ :desktops:cinnamon-gecos-color.png?280 |}}  |
-|  Configuración de [accesibilidad](https://github.com/gecos-team/gecos-doc/wiki/accesibilidad) en **acceso universal**.  |  **Aplicaciones al inicio**.  |  Gestión del **color** de los dispositivos.  |
-
-|  {{ :desktops:cinnamon-gecos-conexiones.png?280 |}}  |  {{ :desktops:cinnamon-gecos-sistema.png?280 |}}  |  {{ :desktops:cinnamon-gecos-energia.png?280 |}}  |
-|  Configuración de redes en **conexiones de red**.  |  La **configuración del sistema**.  |  Gestión de la **energía**.  |
-
-|  {{ :desktops:cinnamon-gecos-pantalla.png?280 |}}  |  {{ :desktops:cinnamon-gecos-proxy.png?280 |}}  |  {{ :desktops:cinnamon-gecos-regiones.png?280 |}}  |
-|  Configuración de **pantallas**.  |  Opciones de **red**.  |  La **región e idioma** del sistema.  |
-
-|  {{ :desktops:cinnamon-gecos-sonido.png?280 |}}  |
-|  Salida y entrada de **sonido**.  |
-
+<table>
+    <tr>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-accesouniversal.png" width="280" alt=""></td>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-inicio.png" width="280" alt=""></td>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-color.png" width="280" alt=""></td>
+    </tr>
+    <tr>
+        <td>Configuración de [accesibilidad](https://github.com/gecos-team/gecos-doc/wiki/accesibilidad) en **acceso universal**.</td>
+        <td>**Aplicaciones al inicio**.</td>
+        <td>Gestión del **color** de los dispositivos.</td>
+    </tr>    
+</table>
+<table>
+    <tr>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-conexiones.png" width="280" alt=""></td>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-sistema.png" width="280" alt=""></td>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-energia.png" width="280" alt=""></td>
+    </tr>
+    <tr>
+        <td>Configuración de redes en **conexiones de red**.</td>
+        <td>La **configuración del sistema**.</td>
+        <td>Gestión de la **energía**.</td>
+    </tr>    
+</table>
+<table>
+    <tr>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-pantalla.png" width="280" alt=""></td>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-proxy.png" width="280" alt=""></td>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-regiones.png" width="280" alt=""></td>
+    </tr>
+    <tr>
+        <td>Configuración de **pantallas**.</td>
+        <td>Opciones de **red**.</td>
+        <td>La **región e idioma** del sistema.</td>
+    </tr>    
+</table>
+<table>
+    <tr>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-sonido.png" width="280" alt=""></td>
+    </tr>
+    <tr>
+        <td>Salida y entrada de **sonido**.</td>
+    </tr>    
+</table>
+<table>
+    <tr>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-administracion.png" width="280" alt="Menú «Administración»"></td>
+    </tr>
+    <tr>
+        <td>Menú «Administración»</td>
+    </tr>    
+</table>
 # Administración #
-{{ :desktops:cinnamon-gecos-administracion.png?300|Menú «Administración»}}
+
 En el menú **administración** encontrará herramientas para analizar y configurar su sistema:
 
   * **Creador de discos de arranque:** permite lanzar el sistema desde un **disquete**.
@@ -99,15 +138,33 @@ En el menú **administración** encontrará herramientas para analizar y configu
   * **Usuarios y Grupos:** permite añadir, eliminar y modificar usuarios y grupos de **usuarios**.
 
   * **Ventana de entrada:** puede personalizar la **pantalla de bienvenida** desde aquí, el mensaje, estilo, activar la entrada automática y más.
-
-|  {{ :desktops:cinnamon-gecos-creardiscos.png?280 |}}  |  {{ :desktops:cinnamon-gecos-actualizaciones.png?280 |}}  |  {{ :desktops:cinnamon-gecos-synaptic.png?280 |}}  |
-|  El **creador de discos de arranque**.  |  El instalador de **actualizaciones**.  |  El **gestor de paquetes Synaptic**.  |
-
-|  {{ :desktops:cinnamon-gecos-monitor.png?280 |}}  |  {{ :desktops:cinnamon-gecos-usuarios.png?280 |}}  |  {{ :desktops:cinnamon-gecos-bienvenida.png?280 |}}  |
-|  **Monitor** de recursos.  |  Añada, elimine o modifique **usuarios y grupos**.  |  Configuración de la **ventana de entrada**.  |
+<table>
+    <tr>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-creardiscos.png" width="280" alt=""></td>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-actualizaciones.png" width="280" alt=""></td>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-synaptic.png" width="280" alt=""></td>
+    </tr>
+    <tr>
+        <td>El **creador de discos de arranque**.</td>
+        <td>El instalador de **actualizaciones**.</td>
+        <td>El **gestor de paquetes Synaptic**.</td>
+    </tr>    
+</table>
+<table>
+    <tr>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-monitor.png" width="280" alt=""></td>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-usuarios.png" width="280" alt=""></td>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-bienvenida.png" width="280" alt=""></td>
+    </tr>
+    <tr>
+        <td>**Monitor** de recursos.</td>
+        <td>Añada, elimine o modifique **usuarios y grupos**.</td>
+        <td>Configuración de la **ventana de entrada**.</td>
+    </tr>    
+</table>
 
 # Lugares #
-{{ :desktops:cinnamon-gecos-lugares.png?300|Menú «Lugares»}}
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-lugares.png" width="280" alt="Menú «Lugares»">
 
 En el menú **lugares** hay accesos directos a distintas carpetas frecuentes.
 
@@ -120,12 +177,17 @@ En el menú **lugares** hay accesos directos a distintas carpetas frecuentes.
 # Archivos recientes #
 
 En esta sección se muestran los **archivos recientes**, aquellos que haya abierto con alguna aplicación. Hay un botón para borrar la lista.
-
-|  {{:desktops:cinnamon-gecos-recientes.png?300 |}}  |
-|  Se muestran los archivos que se han usado\\ recientemente. Se puede limpiar\\ con «Borrar lista».  |
+<table>
+    <tr>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-recientes.png" width="300" alt=""></td>
+    </tr>
+    <tr>
+        <td>Se muestran los archivos que se han usado\\ recientemente. Se puede limpiar\\ con «Borrar lista».</td>
+    </tr>    
+</table>
 
 # Editar el menú #
-{{ :desktops:cinnamon-menueditor.png?300|Editor del menú}}
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-menueditor.png" width="300" alt="Editor del menú">
 
 Es posible **editar el menú**, ocultando secciones, reordenándolas o añadiendo nuevas y también agregar más lanzadores de aplicaciones.
 
