@@ -7,16 +7,19 @@ El **manejo del escritorio Integral** es sencillo. Aquí aprenderá a usarlo y a
 # Identificación #
 
 Cuando arranque el ordenador y el sistema se inicie, le preguntará su nombre de usuario y contraseña. Estos datos se usan a modo de **identificación** para que solo la persona que los conozca pueda acceder.
-
-|  {{ :desktops:cinnamon-gecos-login1.png?280 }}  |  {{ :desktops:cinnamon-gecos-login2.png?280 }}  |
-| --------- | -----------|
-|  Paso 1: Introduzca su nombre de usuario.  |  Paso 2: Introduzca su contraseña.  |
+<table>
+    <tr>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-login1.png" width="280" alt=""></td>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-login2.png" width="280" alt=""></td>
+    </tr>
+    <tr>
+        <td>Paso 1: Introduzca su nombre de usuario.</td>
+        <td>Paso 2: Introduzca su contraseña.</td>
+    </tr>    
+</table>
 
 # El escritorio #
-
-||
-|--------- |
-|{{ :desktops:cinnamon-gecos-escritorio.png?300}}|
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-escritorio.png" width="300" alt="">
 El **escritorio Integral**, basado en Cinnamon, cuenta con los siguientes elementos: 
 
   * El **escritorio** en sí mismo que ocupa la mayor parte de la pantalla.
@@ -29,10 +32,14 @@ El **escritorio Integral**, basado en Cinnamon, cuenta con los siguientes elemen
     * **Izquierda**: el **[menú de aplicaciones](#Menú)**, botón de mostrar/ocultar escritorio y algunos lanzadores de aplicaciones (Mozilla Firefox, terminal, gestor de archivos).
     * **Centro**: la **barra de tareas**, donde se acumulan las aplicaciones abiertas.
     * **Derecha**: algunos **[iconos de aplicaciones](#Applets)** (notificaciones, idioma, red, volumen, batería y el reloj).
-
-|  {{ :desktops:cinnamon-gecos-escritorio2.png?850 }}  |
-|--------- |
-|  Panel inferior del escritorio, con menú, lanzadores, barra de tareas y //applets//.  |
+<table>
+    <tr>
+        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-escritorio2.png" width="850" alt=""></td>
+    </tr>
+    <tr>
+        <td>Panel inferior del escritorio, con menú, lanzadores, barra de tareas y //applets//.</td>
+    </tr>    
+</table>
 
 Todo ello es **altamente configurable**, desde el fondo de escritorio, los temas de las ventanas, los iconos, las características del panel inferior (tamaño, alineación, bordes) como los //applets// que lo componen.
 
