@@ -10,7 +10,10 @@ Puede que necesite migrar su **correo electrónico** de aplicación. El cliente 
 
 Puede configurar su **cuenta de correo** desde el menú «Preferencias».
 
-|  {{ :migrar-correo1.png?280 }}  |  {{ :migrar-correo2.png?280 }}  |  {{ :migrar-correo3.png?280 }}  |
+|  <img src="/gecos-team/gecos-doc/wiki/images/migrar-correo1.png" width="280" alt=" ">
+  |  <img src="/gecos-team/gecos-doc/wiki/images/migrar-correo2.png" width="280" alt=" ">
+  |  <img src="/gecos-team/gecos-doc/wiki/images/migrar-correo3.png" width="280" alt=" ">
+  |
 | ------- |------- |------- |
 |  Paso 1: Abra Thunderbird y vaya al menú «Preferencias» y «Configuración de las cuentas».  |  Paso 2: Escoja «Añadir cuenta de correo» en «Operaciones sobre cuentas».  |  Paso 3: Introduzca los datos de su cuenta: nombre, dirección de correo y contraseña.  |
 
