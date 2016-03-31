@@ -10,10 +10,10 @@ Una de las opciones es **grabar en un DVD** el fichero ''.iso'' descargado. A co
 
 Si se encuentra en GNU/Linux y no tiene ningún software grabador, ejecute el siguiente comando para instalar Brasero: ''sudo apt-get install brasero''
 
-<img src="/gecos-team/gecos-doc/wiki/images/:grabar1.png" width="280" alt=" ">
-<img src="/gecos-team/gecos-doc/wiki/images/:grabar2.png" width="280" alt=" ">
-<img src="/gecos-team/gecos-doc/wiki/images/:grabar3.png" width="280" alt=" ">
-<img src="/gecos-team/gecos-doc/wiki/images/:grabar4.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/grabar1.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/grabar2.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/grabar3.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/grabar4.png" width="280" alt=" ">
 
 Paso 1: Abra Brasero y elija «Grabar una imagen».
 
