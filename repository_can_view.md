@@ -7,7 +7,7 @@ La política **Lista de Repositorios** permite establecer la visibilidad de uno 
 # Asistente #
 
 
-<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/políticas:gecoscc-repocanview.png" width="600" alt="px|">
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/politicas/gecoscc-repocanview.png" width="600" alt="px|">
 
 
 
