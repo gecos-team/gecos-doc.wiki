@@ -2,7 +2,7 @@
 
 # <a name="Componentes" /> 1. Componentes del Centro de Control #
 
-<img src="/gecos-team/gecos-doc/wiki/images/gecoscc-sys:grafo_gecos.png" width="300" alt=" Arquitectura de GECOS">
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc-sys/grafo_gecos.png" width="300" alt=" Arquitectura de GECOS">
 
 
 El centro de control de GECOS o **G**ECOS **C**ontrol **C**enter (GCC) es un sistema complejo que tiene varios componentes que iremos comentando a continuación.
