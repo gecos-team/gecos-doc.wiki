@@ -17,8 +17,9 @@ Basta rellenar esta pantalla una sola vez y guardar los datos en el servidor GEC
 # LDAP #
 <img src="/gecos-team/gecos-doc/wiki/images/gecoscc/autoconfig.png" width="400" alt="Editor de autoconfiguración, con LDAP.">
 
-| ------------ | ------------ |
+
 |  Parámetro  | Descripción |
+| ------------ | ------------ |
 |  **uri**  | Dirección para el LDAP. |
 |  **base**  | Base de búsquedas para usuarios. |
 |  **base group**  | Base de búsquedas para grupos. |
@@ -28,8 +29,8 @@ Basta rellenar esta pantalla una sola vez y guardar los datos en el servidor GEC
 # Directorio Activo #
 <img src="/gecos-team/gecos-doc/wiki/images/gecoscc/autoconfig2.png" width="400" alt="Editor de autoconfiguración, con Directorio Activo.">
 
-| ------------ | ------------ |
 |  Parámetro  | Descripción |
+| ------------ | ------------ |
 |  **FQDN**  | Nombre de dominio completamente cualificado. |
 |  **WORKGROUP**  | Grupo de trabajo. |
 

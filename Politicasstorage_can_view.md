@@ -6,7 +6,7 @@ La política **Almacenamientos disponibles** permite establecer la visibilidad d
 
 # Asistente #
 
-<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/políticas:gecoscc-storagecanview.png" width="600" alt="px">
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/politicas/gecoscc-storagecanview.png" width="600" alt="px">
   
 
 

@@ -6,7 +6,7 @@ La política **Aplicaciones que se ejecutarán al inicio** permite añadir **apl
 
 # Asistente #
 
- <img src="/gecos-team/gecos-doc/wiki/images/gecoscc/políticas:gecoscc-autostart.png" width="600" alt="px">
+ <img src="/gecos-team/gecos-doc/wiki/images/gecoscc/politicas/gecoscc-autostart.png" width="600" alt="px">
   
 
 

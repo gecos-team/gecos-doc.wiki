@@ -7,7 +7,7 @@ La política **Panel de control** permite añadir o eliminar **microaplicaciones
 # Asistente #
 
 
-<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/políticas:gecoscc-desktopcontrol.png" width="600" alt="px">
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/politicas/gecoscc-desktopcontrol.png" width="600" alt="px">
   
 
 
