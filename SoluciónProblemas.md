@@ -109,7 +109,7 @@ Paso 2: Mostrará información sobre las aplicaciones (procesos) abiertos ahora 
 
 Paso 3: Los niveles de prioridad son -10 (la más alta), -5, 0, 5 y 10 (la más baja).
 
-<img src="/gecos-team/gecos-doc/wiki/images/:cinnamon-monitordelsistema2.png" width="300" alt="Monitor del sistema">
+<img src="/gecos-team/gecos-doc/wiki/images/cinnamon-monitordelsistema2.png" width="300" alt="Monitor del sistema">
 
 A continuación se explica qué significa cada opción:
 
