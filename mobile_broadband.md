@@ -6,9 +6,9 @@ La política **Conexiones de banda ancha móvil** permite añadir **conexiones B
 
 # Asistente #
 
-||
-| ------ |
-|  {{ :gecoscc:politicas:gecoscc-mobile_broadband.png?600px|}}  |
+
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/politicas/gecoscc-mobile_broadband.png" width="600" alt="px">
+  
 
 
 # Parámetros #

@@ -5,9 +5,9 @@
 La política **Perfiles de Software disponibles** permite instalar o desinstalar **paquetes** de software. Puede controlar el catálogo de aplicaciones disponible con la política [software_sources](https://github.com/gecos-team/gecos-doc/wiki/politicasSoftware).
 
 # Asistente #
-||
-| --- |
-|  {{ :gecoscc:politicas:gecoscc-package-profile.png?600px}}  |
+
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/politicas/gecoscc-package-profile.png" width="600" alt="px">
+  
 
 
 # Parámetros #

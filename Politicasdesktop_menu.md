@@ -6,9 +6,9 @@ La política **Menú de aplicaciones** permite modificar las entradas del **men�
 
 # Asistente #
 
-||
-| ---- |
-|  {{ :gecoscc:políticas:gecoscc-desktopmenu.png?600px|}}  |
+
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/políticas:gecoscc-desktopmenu.png" width="600" alt="px">
+  
 
 
 # Parámetros #

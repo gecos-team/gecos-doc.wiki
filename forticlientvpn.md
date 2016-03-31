@@ -6,9 +6,8 @@ La política **VPN de FortiClient** permite **configurar una conexión VPN**.
 
 # Asistente #
 
-||
-| ------ |
-|  {{ :gecoscc:politicas:gecoscc-vpn.png?600px|}}  |
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/politicas/gecoscc-vpn.png" width="600" alt="px">
+  
 
 
 # Parámetros #

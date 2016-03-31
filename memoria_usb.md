@@ -17,8 +17,15 @@ Si se encuentra en GNU/Linux, puede usar **ImageWriter** (instálelo con ''sudo 
 
 A continuación se explica el procedimiento para UNetbootin.
 
-|  {{ :unetbootin1.png?280 |}}  |  {{ :unetbootin2.png?280 |}}  |  {{ :unetbootin3.png?280 |}}  |
-|  Paso 1: Escoja la opción DiscoImagen con el parámetro «ISO» y seleccione el fichero ''.iso'' que haya descargado. En «Tipo» indique «Unidad USB» y elija la «Unidad» perteneciente a la memoria USB.  |  Paso 2: El proceso tomará unos minutos.  |  Paso 3:  La creación de la memoria USB ha acabado. Puede escoger entre reiniciar ahora y arrancar con la memoria USB o más adelante.  |
+<img src="/gecos-team/gecos-doc/wiki/images/unetbootin1.png" width="280" alt=" |">
+<img src="/gecos-team/gecos-doc/wiki/images/unetbootin2.png" width="280" alt=" |">
+<img src="/gecos-team/gecos-doc/wiki/images/unetbootin3.png" width="280" alt=" |">
+
+Paso 1: Escoja la opción DiscoImagen con el parámetro «ISO» y seleccione el fichero ''.iso'' que haya descargado. En «Tipo» indique «Unidad USB» y elija la «Unidad» perteneciente a la memoria USB.  
+
+Paso 2: El proceso tomará unos minutos.  
+
+Paso 3:  La creación de la memoria USB ha acabado. Puede escoger entre reiniciar ahora y arrancar con la memoria USB o más adelante.  
 
 Una vez haya creado la memoria USB, insértela en su ordenador, reinicie y espere a que arranque.
 

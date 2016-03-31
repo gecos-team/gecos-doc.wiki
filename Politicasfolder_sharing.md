@@ -11,9 +11,8 @@ Esta política no tendrá efecto hasta que el usuario no vuelva a autenticarse. 
 
 # Asistente #
 
-||
-| ---- |
-|  {{ :gecoscc:politicas:gecoscc-sharing.png?600px}}  |
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/politicas/gecoscc-sharing.png" width="600" alt="px">
+  
 
 
 # Parámetros #

@@ -4,9 +4,9 @@ Con este **manual de usuario de GECOS** aprenderá a utilizar su puesto de traba
 
 # <a name="Manejo del escritorio" />Manejo del escritorio #
 
-| |
-| ---- |
-{{ :desktops:lxde-gecos-escritorio.png?250|Escritorio LXDE}}
+
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-escritorio.png" width="250" alt="Escritorio LXDE">
+
 
 El **manejo del escritorio** y sus características variarán en función de si ha escogido la versión Lite o Integral.
   * **[Lite](https://github.com/gecos-team/gecos-doc/wiki/escritorio_Lite)**: utiliza el entorno de **escritorio LXDE** que es más ligero.
@@ -16,9 +16,9 @@ Aprenderá a usarlo y a realizar todas las acciones que le ayudarán en su día 
 
 # Aplicaciones y componentes incluidos #
 
-| |
-| ---- |
-{{ :desktops:cinnamon-gecos-escritorio.png?250|Escritorio Cinnamon}}
+
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-escritorio.png" width="250" alt="Escritorio Cinnamon">
+
 
 Las **aplicaciones y componentes incluidos** en la versión Lite e Integral cubren lo más básico.
   * **[Lite](https://github.com/gecos-team/gecos-doc/wiki/Escritorio_Lite_GECOS_Aplicaciones)**: navegar por Internet, explorar sus ficheros y ejecutar comandos.

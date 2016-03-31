@@ -12,7 +12,7 @@ Lo más importante y lo que soluciona la mayor parte de los problemas gráficos 
 
 Desde el menú «Preferencias» puede acceder a «Controladores adicionales». Tras una búsqueda automática, el programa le indicará si ha encontrado drivers que puedan servirle a su sistema.
 
-|  {{ :problemas-jockey1.png?280 |}}  |  {{ :problemas-jockey2.png?280 |}}  |
+    |  <img src="/gecos-team/gecos-doc/wiki/images/problemas-jockey1.png" width="280" alt="">{{ :problemas-jockey1.png?280 |}}  |  {{ :problemas-jockey2.png?280 |}}  |
 |  Paso 1: Abra «Controladores adicionales»\\ en el menú «Preferencias».  |  Paso 2: Si hay alguno disponible\\ escoja el adecuado para su tarjeta.  |
 
 Si esto tampoco arregla el problema, lo más conveniente es conocer el modelo exacto de su tarjeta gráfica, para ello puede usar el comando ''lspci''. Entre los dispositivos que aparecen listados, mire las entradas que comienzan por «VGA». Con esto podrá buscar una solución específica para su tarjeta.

@@ -5,9 +5,9 @@
 La política **Configuración de aplicaciones** permite establecer **configuraciones especiales** para determinadas aplicaciones.
 
 ### Asistente
-||
-| -----|
-|  {{ :gecoscc:politicas:gecoscc-appconfig.png?600px|}}  |
+
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/politicas/gecoscc-appconfig.png" width="600" alt="px">
+  
 
 
 ### Parámetros

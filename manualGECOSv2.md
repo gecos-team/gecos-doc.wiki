@@ -3,9 +3,9 @@
 Con este **manual de GECOS Centro de Control** (GECOS CC) aprenderá a administrar los puestos de trabajo de su organización remotamente desde una interfaz web centralizada.
 
 # ¿Qué es GECOS? #
-||
-| ---- |
-|{{ :logo-gecos-v2b.png?200}}|
+
+<img src="/gecos-team/gecos-doc/wiki/images/logo-gecos-v2b.png" width="200" alt="">
+
 **GECOS** (acrónimo de **G**uadalinex **E**scritorio **CO**rporativo e**S**tándar) es una **infraestructura microinformática corporativa basada en software libre**. Se compone de un **sistema operativo** y un numeroso catálogo de aplicaciones -con licencia libre- para el puesto de trabajo, más un servidor capaz de controlar estos puestos remotamente desde una interfaz web centralizada llamada [GECOS Centro de Control](https://github.com/gecos-team/gecos-doc/wiki/:gecoscc:indice).
 # Requisitos #
 
@@ -90,7 +90,8 @@ Para crear los perfiles de software definidos, necesarios para el funcionamiento
 # Acceder a GECOS CC #
 ||
 | ------ |
-|{{ :gecoscc:gecoscc-vacia.png? 300 Interfaz de GECOS Centro de Control recién instalado.}}|
+|<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-vacia.png? 300 Interfaz de GECOS Centro de Control recién instalado.}}
+|
 Para **acceder a GECOS Centro de Control**, abra el navegador y cargue la dirección http://servidor:80/. En la pantalla de bienvenida e identificación que se muestra, rellene el nombre y contraseña del administrador que creó en la sección anterior.
 
 Si lo necesita, <code>chef-server</code> se encuentra en https://servidor:443/.
@@ -202,9 +203,15 @@ En esta pestaña situada en la zona superior derecha podrá gestionar los **admi
 
 Para **crear un administrador** vaya a la pestaña «Administradores» y siga el asistente.
 
-|  {{:gecoscc:gecoscc-admin1.png?280}}  |  {{:gecoscc:gecoscc-admin2.png?280}}  |  {{:gecoscc:gecoscc-admin3.png?280}}  |
-|  ------ |  ------ |  ------ |
-|  Paso 1: Vaya a la pestaña «Administradores» y pulse en «Añadir administrador».  |  Paso 2: Rellene los campos para el nuevo administrador.  |  Paso 3: El nuevo administrador queda añadido.  |
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-admin1.png" width="280" alt="">
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-admin2.png" width="280" alt="">
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-admin3.png" width="280" alt="">
+
+Paso 1: Vaya a la pestaña «Administradores» y pulse en «Añadir administrador».  
+
+Paso 2: Rellene los campos para el nuevo administrador.  
+
+Paso 3: El nuevo administrador queda añadido. 
 
 Para convertirlo en **superadministrador**, entre en su perfil y presione en «Definir como superadministrador».
 
@@ -218,21 +225,33 @@ Existen dos opciones a marcar:
 
 Esta división en dos tipos está pensada por si se desea dar permiso a ciertos administradores para vincular puestos pero que no puedan aplicar políticas sobre ellos. La labor de aplicación de políticas se dejaría para otro administrador o superadministrador.
 
-|  {{:gecoscc:gecoscc-asignarou1.png?280}}  |  {{:gecoscc:gecoscc-asignarou2.png?280}}  |  {{:gecoscc:gecoscc-asignarou3.png?280}}  |
-|  ------ |  ------ |  ------ |
-|  Paso 1: Vaya al perfil del administrador en la pestaña «Administradores». Haga clic en «Asignar OU».  |  Paso 2: Seleccione las unidades organizativas que dicho administrador controlará y/o a las que podrá vincular puestos de trabajo.  |  Paso 3: Pulse en «Enviar» y los cambios quedan guardados.  |
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-asignarou1.png" width="280" alt="">
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-asignarou2.png" width="280" alt="">
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-asignarou3.png" width="280" alt="">
+
+Paso 1: Vaya al perfil del administrador en la pestaña «Administradores». Haga clic en «Asignar OU».  
+
+Paso 2: Seleccione las unidades organizativas que dicho administrador controlará y/o a las que podrá vincular puestos de trabajo.  
+
+Paso 3: Pulse en «Enviar» y los cambios quedan guardados.  
 
 # Eliminación de administradores #
 
 Para **eliminar un administrador** vaya a la pestaña «Administradores», haga clic en el nombre y luego en «Borrar».
 
-|  {{:gecoscc:gecoscc-admin4.png?280}}  |  {{:gecoscc:gecoscc-admin5.png?280}}  |  {{:gecoscc:gecoscc-admin6.png?280}}  |
-|  ------ |  ------ |  ------ |
-|  Paso 1: Vaya a la pestaña «Administradores» y pulse en el nombre del administrador a borrar.  |  Paso 2: Haga clic en el botón «Borrar».  |  Paso 3: Le pedirá confirmación, acepte.  |
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-admin4.png" width="280" alt="">
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-admin5.png" width="280" alt="">
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-admin6.png" width="280" alt="">
 
-|  {{:gecoscc:gecoscc-admin7.png?280}}  |
-|  ------ | 
-|  Paso 4: El administrador queda eliminado.  |
+Paso 1: Vaya a la pestaña «Administradores» y pulse en el nombre del administrador a borrar.  
+
+Paso 2: Haga clic en el botón «Borrar».  
+
+Paso 3: Le pedirá confirmación, acepte. 
+
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-admin7.png" width="280" alt="">
+
+Paso 4: El administrador queda eliminado.  
 
 Borrar un administrador **no borra ninguna unidad organizativa** que tuviera asignada ni políticas que hubiera aplicado. Simplemente quedan a la espera de que se le asigne otro administrador.
 
@@ -240,9 +259,9 @@ Borrar un administrador **no borra ninguna unidad organizativa** que tuviera asi
 
 Para simplificar el [primer arranque y configuración](https://github.com/gecos-team/gecos-doc/wiki/firstboot) tras la instalación de GECOS en los puestos de trabajo, en GECOS Centro de Control dispone de un editor de **autoconfiguración** que permite almacenar parámetros comunes para descargarlos en los puestos de trabajo a través de la red. Este **editor de parámetros** se encuentra en el menú superior, perfil de usuario, opción «**Establecer variables**».
 
-||
-| ------ |  
-|{{ :gecos-tec:firstboot-auto.png?300 Pantalla de descarga de la autoconfiguración, en el Asistente de Configuración de GECOS.}}|
+
+<img src="/gecos-team/gecos-doc/wiki/images/gecos-tec/firstboot-auto.png" width="300" alt=" Pantalla de descarga de la autoconfiguración, en el Asistente de Configuración de GECOS.">
+
 
 Basta rellenar esta pantalla una sola vez y guardar los datos en el servidor GECOS. Cuando configure por primera vez un puesto de trabajo, sólo tiene que proporcionar en la pantalla de «[Autoconfiguración](https://github.com/gecos-team/gecos-doc/wiki/firstboot#Autoconfiguracion)» la siguiente URL: ''http://GECOS-SERVER/auth/config/''. Por seguridad, le pedirá el usuario y contraseña de administrador de GECOS Centro de Control para poder bajarse la autoconfiguración.
 
@@ -254,9 +273,9 @@ Basta rellenar esta pantalla una sola vez y guardar los datos en el servidor GEC
 |  **Tipo de autenticación**  | Modo de identificación de usuarios, puede ser LDAP o Directorio Activo. |
 
 # LDAP #
-||
-|  ------ | 
-|{{ :gecoscc:autoconfig.png?400 Editor de autoconfiguración, con LDAP.}}|
+
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/autoconfig.png" width="400" alt=" Editor de autoconfiguración, con LDAP.">
+
 
 |  Parámetro  | Descripción |
 |  ------ |  ------ | 
@@ -268,9 +287,9 @@ Basta rellenar esta pantalla una sola vez y guardar los datos en el servidor GEC
 
 # Directorio Activo #
 
-| |
-|  ------ |
-|{{ :gecoscc:autoconfig2.png?400 Editor de autoconfiguración, con Directorio Activo.}}|
+
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/autoconfig2.png" width="400" alt=" Editor de autoconfiguración, con Directorio Activo.">
+
 
 |  Parámetro  | Descripción |
 |  ------ |  ------ | 
@@ -301,25 +320,31 @@ Los **elementos** disponibles en GECOS Centro de Control se clasifican en los si
 
 Para comenzar a ordenar su parque informático, debería **crear una primera unidad organizativa**.
 
-|  {{:gecoscc:gecoscc-crearou1.png?280}}  |  {{:gecoscc:gecoscc-crearou2.png?280}}  |  {{:gecoscc:gecoscc-crearou3.png?280}}  |
-|  ------ |  ------ |  ------ | 
-|  Paso 1: Haga clic en «Añadir nueva OU raiz», rellene los campos y guárdelos.  |  Paso 2: Haga clic en «Aplicar cambios» para aplicarlos.  |  Paso 3: La nueva unidad organizativa queda creada, lista para añadirle elementos.  |
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-crearou1.png" width="280" alt="">
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-crearou2.png" width="280" alt="">
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-crearou3.png" width="280" alt="">
 
-||
-|  ------ |
-|{{ :gecoscc:gecoscc-crearelemento.png?100}}|
+Paso 1: Haga clic en «Añadir nueva OU raiz», rellene los campos y guárdelos.  
+
+Paso 2: Haga clic en «Aplicar cambios» para aplicarlos.  
+
+Paso 3: La nueva unidad organizativa queda creada, lista para añadirle elementos.  
+
+
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-crearelemento.png" width="100" alt="">
+
 Para **añadir** alguno de los **elementos** disponibles (excepto los puestos de trabajo que se crean solos al vincularlos), haga clic sobre la flecha situada junto al nombre de la unidad organizativa. En el desplegable elija «Añadir nuevo».
 
-|  {{:gecoscc:elementos.png?600 El menú de creación de elementos}}  |
-| ----|
-|  El menú de creación de elementos.  |
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/elementos.png" width="600" alt=" El menú de creación de elementos">
+
+El menú de creación de elementos.  
 
 Puede organizarlos a su vez en unidades organizativas y grupos conformando un árbol. Podrá aplicar [políticas](https://github.com/gecos-team/gecos-doc/wiki/politicasPoliticas) sobre ellos individualmente o sobre conjuntos de ellos.
 
 # <a name="Puestos" /> Puestos de trabajo #
-||
-|  ------ |
-|{{ :gecoscc:elementos-computer2.png?250 Hardware del puesto inventariado automáticamente}}|
+
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/elementos-computer2.png" width="250" alt=" Hardware del puesto inventariado automáticamente">
+
 Los **puestos de trabajo** son las máquinas donde se identifican y trabajan los usuarios. La información que se puede guardar sobre ellos es el nombre, tipo, número de registro y grupos.
 
 Además, cierta información es **inventariada automáticamente** por GECOS Centro de Control, como los usuarios que se han conectado alguna vez, el tiempo que lleva en funcionamiento,  la última ejecución de políticas y el fabricante y modelo del equipo. Entre las características que se recopilan están el modelo de CPU, memoria RAM, tarjeta gráfica y discos duros.
@@ -327,9 +352,9 @@ Además, cierta información es **inventariada automáticamente** por GECOS Cent
 Estos elementos son creados automáticamente cuando un puesto de trabajo se vincula a través del [Asistente de Configuración de GECOS](https://github.com/gecos-team/gecos-doc/wiki/firstboot);.
 
 # <a name="Asistente" /> Asistente  #
-||
-|  ------ |
-|  {{:gecoscc:elementos-computer.png?600Asistente para el elemento puesto de trabajo}}  |
+
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/elementos-computer.png" width="600" alt="Asistente para el elemento puesto de trabajo">
+  
 
 # <a name="Parametros" /> Parámetros #
 |  Parámetro  | Descripción |
@@ -340,15 +365,15 @@ Estos elementos son creados automáticamente cuando un puesto de trabajo se vinc
 |  **Grupos**  | Grupos a los que pertenece el puesto de trabajo. Útil para luego aplicar políticas sobre conjuntos de puestos de trabajo. |
 
 # <a name="Usuarios" /> Usuarios #
-||
-|  ------ |
-|{{ :gecoscc:elementos-user.png?150 Elemento usuario}}|
+
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/elementos-user.png" width="150" alt=" Elemento usuario">
+
 Los **usuarios** son las personas que pueden identificarse y trabajar en los puestos de trabajo. La información que se puede almacenar se divide en nombre de usuario, nombre, apellidos, correo electrónico, dirección, teléfono y grupos.
 
 # <a name="Asistente" /> Asistente  #
-||
-|  ------ |
-|  {{:gecoscc:crear-usuario.png?600px Asistente para el elemento usuario}} |
+
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/crear-usuario.png" width="600" alt="px Asistente para el elemento usuario">
+ 
 
 # <a name="Parámetros2" /> Parámetros #
 |  Parámetro  | Descripción |
@@ -362,17 +387,17 @@ Los **usuarios** son las personas que pueden identificarse y trabajar en los pue
 |  **Grupos**  | Grupos a los que pertenece el usuario. Útil para luego aplicar políticas sobre conjuntos de usuarios. |
 
 # <a name="Unidades" />Unidades organizativas #
-||
-|  ------ |
-|{{ :gecoscc:elementos-ou.png?150 Elemento unidad organizativa}}|
+
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/elementos-ou.png" width="150" alt=" Elemento unidad organizativa">
+
 Las **unidades organizativas** son las estructuras que contienen a los demás elementos y también otras unidades. Los campos disponibles son el nombre y uno para información adicional. Cuando vaya a vincular un puesto de trabajo a GECOS Centro de Control con el [Asistente de Configuración de GECOS](https://github.com/gecos-team/gecos-doc/wiki/firstboot), deberá escoger una de las unidades organizativas que haya creado.
 
 Cuando se **elimina** una unidad organizativa, se eliminan **todos los elementos** que estén contenidos en ella, muévalos a otra unidad si no desea perderlos.
 
 # <a name="Asistente" />Asistente #
-||
-|  ------ |
-|  {{:gecoscc:crear-ou.png?600px Asistente para el elemento unida organizativa}} |
+
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/crear-ou.png" width="600" alt="px Asistente para el elemento unida organizativa">
+ 
 
 # <a name="Parámetros3" />Parámetros #
 |  Parámetro  | Descripción |
@@ -381,17 +406,17 @@ Cuando se **elimina** una unidad organizativa, se eliminan **todos los elementos
 |  **Información adicional**  | Toda la información que desee añadir para describir la unidad. |
 
 # <a name="Grupos" />Grupos #
-||
-|  ------ |
-|{{ :gecoscc:elementos-group.png?150 Elemento grupo}}|
+
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/elementos-group.png" width="150" alt=" Elemento grupo">
+
 
 Los **grupos** son estructuras para organizar elementos que compartan alguna característica. Los campos son el nombre, los puestos de trabajo y/o usuarios que pertenecen a él y otros grupos que contienen al presente grupo.
 
 Si se borra un grupo, no se borran los elementos que lo contienen.
 # Asistente #
-||
-|  ------ |
-|  {{:gecoscc:crear-grupo.png?600px Asistente para el elemento grupo}} |
+
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/crear-grupo.png" width="600" alt="px Asistente para el elemento grupo">
+ 
 
 # Parámetros #
 |  Parámetro  | Descripción |
@@ -399,15 +424,15 @@ Si se borra un grupo, no se borran los elementos que lo contienen.
 |  **Nombre**  | Nombre del grupo. Es obligatorio. |
 |  **Elementos de este grupo**  | Listado automático de los elementos que pertenecen a este grupo. |
 # <a name="Impresoras" />Impresoras #
-||
-|  ------ |
-|{{ :gecoscc:elementos-printer.png?150 Elemento impresora}}|
+
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/elementos-printer.png" width="150" alt=" Elemento impresora">
+
 Los campos para **impresoras** son por un lado el tipo, fabricante, modelo, número de serie, número de registro y por otro lado el nombre, descripción, lugar, tipo de conexión, ruta, controlador y grupos.
 
 # Asistente #
-||
-|  ------ |
-|  {{:gecoscc:crear-impresora.png?600px Asistente para el elemento impresora}} |
+
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/crear-impresora.png" width="600" alt="px Asistente para el elemento impresora">
+ 
 
 # Parámetros #
 |  Parámetro  | Descripción |
@@ -429,15 +454,15 @@ Los campos para **impresoras** son por un lado el tipo, fabricante, modelo, núm
 |  **Número de registro**  | Número de registro. |
 
 # <a name="Almacenamientos" />Almacenamientos remotos #
-||
-|  ------ |
-|{{ :gecoscc:elementos-remotestorage.png?150 Elemento almacenamiento remoto}}|
+
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/elementos-remotestorage.png" width="150" alt=" Elemento almacenamiento remoto">
+
 Los campos para los **almacenamientos remotos** son nombre, ruta y grupos.
 
 # Asistente #
-||
-|  ------ |
-|  {{:gecoscc:crear-almacenamiento.png?600px Asistente para el elemento almacenamiento remoto}} |
+
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/crear-almacenamiento.png" width="600" alt="px Asistente para el elemento almacenamiento remoto">
+ 
 
 # Parámetros #
 |  Parámetro  | Descripción |
@@ -446,15 +471,15 @@ Los campos para los **almacenamientos remotos** son nombre, ruta y grupos.
 |  **Ruta**  | La dirección desde la que ese accesible. Es obligatorio. |
 
 # <a name="Repositorios" />Repositorios de software #
-||
-|  ------ |
-|{{ :gecoscc:elementos-repo.png?150 Elemento repositorio}}|
+
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/elementos-repo.png" width="150" alt=" Elemento repositorio">
+
 Los **repositorios de software** son catálogos de aplicaciones para su uso por los puestos de trabajo. Los campos incluyen el nombre, distribución, ruta, clave, servidor de claves y las fuentes deb.
 
 # Asistente #
-||
-|  ------ |
-|  {{:gecoscc:crear-repo.png?600px Asistente para el elemento repositorio de software}} |
+
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/crear-repo.png" width="600" alt="px Asistente para el elemento repositorio de software">
+
 
 # Parámetros #
 |  Parámetro  | Descripción |
@@ -468,9 +493,9 @@ Los **repositorios de software** son catálogos de aplicaciones para su uso por 
 |  **Fuentes deb**  | En caso de que quiera añadir el repositorio deb-src además del de los binarios deb. |
 
 # <a name="Visibilidad" />Visibilidad de los elementos #
-||
-|  ------ |
-|{{ :gecoscc:gecoscc-arbol.png?300 Árbol de ejemplo}}|
+
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-arbol.png" width="300" alt=" Árbol de ejemplo">
+
 
 Los elementos se estructuran en forma de **árbol**, donde las unidades organizativas pueden contener a los demás elementos y a su vez a otras unidades. Los elementos se dividen en:
 
@@ -495,12 +520,13 @@ Como regla general si tenemos impresoras, repositorios, almacenamientos o grupos
 # Borrar elementos #
 ||
 |  ------ |
-|{{ :gecoscc:elementos-borrar.png Botón de borrar}}|
+|<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/elementos-borrar.png Botón de borrar}}
+|
 Para **borrar elementos** debe presionar sobre su nombre para acceder al asistente, donde encontrará un botón de borrado. Al presionarlo, la acción será encolada y se aplicará finalmente cuando pulse en el botón «Aplicar cambios».
 
-|  {{:gecoscc:elementos-borrar2.png?280}}  |
-|  ------ |
-|  Cola de elementos a borrar.  |
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/elementos-borrar2.png" width="280" alt="">
+
+Cola de elementos a borrar.  
 
 Verifique los elementos antes de borrar pues una vez eliminados no se pueden recuperar.
 
@@ -536,9 +562,15 @@ Las **políticas disponibles** sirven para controlar puestos, usuarios, grupos, 
 
 Los **puestos de trabajo tienen prioridad sobre los grupos** y unidades organizativas. Una política puede aplicarse a un grupo y también a uno de sus puestos de trabajo, pero si se han configurado con parámetros distintos se aplicarán los del puesto. En el caso de que sean listas de parámetros, se fusionarán ambas.
 
-|  {{ :gecoscc:gecoscc-politicas.png?280 }}  |  {{ :gecoscc:gecoscc-politicas1.png?280 }}  |  {{ :gecoscc:gecoscc-politicas2.png?280 }}  |
-|  ------ | ------ | ------ |
-|  Los elementos cuentan con una pestaña «políticas» donde se enumeran las que están disponibles.  |  Puede navegar por el listado de varias páginas o utilizar el buscador...  |  ... escoger la que desee y rellenar su asistente. Tras ello tendrá que encolarla.  |
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-politicas.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-politicas1.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-politicas2.png" width="280" alt=" ">
+
+Los elementos cuentan con una pestaña «políticas» donde se enumeran las que están disponibles.  
+
+Puede navegar por el listado de varias páginas o utilizar el buscador...  
+
+... escoger la que desee y rellenar su asistente. Tras ello tendrá que encolarla.  
 
 A continuación se detallan las políticas y una descripción con las acciones que realizan. Puede encontrar información adicional sobre cómo usarlas en la página de cada política.
 
@@ -627,15 +659,15 @@ Estas **otras políticas** son utilizadas durante la configuración del puesto d
 
 # <a name="ejecutar"/>Ejecutar cambios #
 
-||
-| ------ |
-|{{ :gecoscc:gecoscc-cola.png?300}}|
+
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-cola.png" width="300" alt="">
+
 
 Todas las políticas cuyos parámetros son rellenados y guardados a través del asistente, se van acumulando a la espera de que se pulse el botón «**Ejecutar cambios**». 
 
-||
-|------ |
-|{{:gecoscc:gecoscc-ejecutarcambios.png?150}}|
+
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-ejecutarcambios.png" width="150" alt="">
+
 
 Al pulsarlo aparecerá una pantalla donde podrá descartar aquellas políticas que en último momento decida que no deben ejecutarse. Una vez haya hecho los cambios pertinentes y tenga la lista definitiva, pulse en «Ejecutar cambios» para encolarlas y serán aplicadas en los puestos de trabajo en los próximos minutos.
 
@@ -643,9 +675,9 @@ A continuación puede preparar otro lote de políticas si lo desea.
 
 # <a name="consultar"/>Consultar estado #
 
-||
-|------ |
-|{{ :gecoscc:gecoscc-eventoscola.png?300}}|
+
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-eventoscola.png" width="300" alt="">
+
 
 Puede consultar el estado de las políticas de cada puesto/grupo/unidad, si se han aplicado, han fallado o están pendientes a través de unos informes gráficos. Lea más sobre esto en la sección de «[Informes](https://github.com/gecos-team/gecos-doc/wiki/Informes)».
 
@@ -667,9 +699,9 @@ Los repositorios que GECOS trae por defecto son:
 | deb | [http://v2.gecos.guadalinex.org/gecos/](http://v2.gecos.guadalinex.org/gecos/) | v2 | main |
 # Asistente #
 
-||
-| ------ |
-|  {{ :gecoscc:politicas:gecoscc-softwaresources.png?600px}}  |
+
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/politicas/gecoscc-softwaresources.png" width="600" alt="px">
+ 
 
 
 # Parámetros #

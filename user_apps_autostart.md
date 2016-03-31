@@ -5,9 +5,9 @@
 La política **Aplicaciones que se ejecutarán al inicio** permite añadir **aplicaciones al inicio** de sesión de los usuarios.
 
 # Asistente #
-||
-| ---- |
-|  {{ :gecoscc:políticas:gecoscc-autostart.png?600px|}}  |
+
+ <img src="/gecos-team/gecos-doc/wiki/images/gecoscc/políticas:gecoscc-autostart.png" width="600" alt="px">
+  
 
 
 # Parámetros #

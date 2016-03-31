@@ -6,8 +6,8 @@ La política **Administración de paquetes** permite instalar o desinstalar **pa
 
 # <a name="asistente"/>Asistente #
 
-|  {{ :gecoscc:politicas:gecoscc-package.png?600px}}  |
-| ------------ | ------------ |
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/politicas/gecoscc-package.png" width="600" alt="px">
+
 
 # <a name="parametros"/>Parámetros #
 <WRAP right round info 30%>

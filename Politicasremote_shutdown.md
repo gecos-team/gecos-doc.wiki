@@ -11,7 +11,8 @@ Para ocasionar un nuevo apagado es necesario aplicarla de nuevo:
   * quitar la política y volver a ponerla.
 # Asistente #
 
-|  {{ :gecoscc:politicas:gecoscc-remote-shutdown.png?600px|}}  |
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/politicas/gecoscc-remote-shutdown.png" width="600" alt="px">
+  
 
 
 # Parámetros #

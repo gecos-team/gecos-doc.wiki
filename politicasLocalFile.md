@@ -6,7 +6,8 @@ La política **Archivos locales** hace **operaciones con ficheros** locales, com
 
 # Asistente #
 
-|  {{ :gecoscc:politicas:gecoscc-localfiles.png?600px|}}  |
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/politicas/gecoscc-localfiles.png" width="600" alt="px">
+  
 
 
 # Parámetros #

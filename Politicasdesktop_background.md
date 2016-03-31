@@ -6,9 +6,9 @@ La política **Fondo de escritorio** permite establecer una imagen como **fondo 
 
 # Asistente #
 
-||
-| ---- |
-|  {{ :gecoscc:politicas:gecoscc-background.png?600px}}  |
+
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/politicas/gecoscc-background.png" width="600" alt="px">
+  
 
 Se trata de la ruta a un fichero local. Si se desea usar un fondo que no se encuentra presente en la máquina, debe usarse la política  **[local_files](https://github.com/gecos-team/gecos-doc/wiki/politicasLocalFile)** para copiarlo a la máquina; pueden aplicarse ambas políticas en la misma sincronización del puesto.
 

@@ -8,16 +8,18 @@ El **manejo del escritorio Lite** es muy sencillo. Aquí aprenderá a usarlo y a
 
 Cuando arranque el ordenador y el sistema se inicie, le preguntará su nombre de usuario y contraseña. Estos datos se usan a modo de **identificación** para que solo la persona que los conozca pueda acceder.
 
-|  {{ :desktops:lxde-gecos-login1.png?280 }}  |  {{ :desktops:lxde-gecos-login2.png?280 }}  |
-| -------- | ---------- | 
-|  Paso 1: Introduzca su nombre de usuario.  |  Paso 2: Introduzca su contraseña.  |
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-login1.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-login2.png" width="280" alt=" ">
+
+Paso 1: Introduzca su nombre de usuario.  
+
+Paso 2: Introduzca su contraseña. 
 
 
 # El escritorio #
 
-||
-| ---------- |
-|{{ :desktops:lxde-gecos-escritorio.png?300}}|
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-escritorio.png" width="300" alt="">
+
 El **escritorio Lite**, basado en LXDE, cuenta con los siguientes elementos:
 
   * El **escritorio** en sí mismo que ocupa la mayor parte de la pantalla.
@@ -27,9 +29,9 @@ El **escritorio Lite**, basado en LXDE, cuenta con los siguientes elementos:
     * **Centro**: la **barra de tareas**, donde se acumulan las aplicaciones abiertas.
     * **Derecha**: algunos **[iconos de aplicaciones](#Applets)** (monitor del sistema, red), el reloj, bloqueo de pantalla y el botón de [salir](#Apagado)].
 
-|  {{ :desktops:lxde-gecos-escritorio2.png?850 }}  |
-| ---------- |
-|  Panel inferior del escritorio, con menú, lanzadores, navegador de escritorios, barra de tareas y //applets//.  |
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-escritorio2.png" width="850" alt=" ">
+
+Panel inferior del escritorio, con menú, lanzadores, navegador de escritorios, barra de tareas y //applets//.  
 
 Todo ello es **altamente configurable**, desde el fondo de escritorio, los temas de las ventanas, los iconos, las características del panel inferior (tamaño, alineación, bordes) como los //applets// que lo componen. Incluso puede añadir otros paneles en otras zonas de la pantalla (arriba, izquierda o derecha).
 
@@ -53,19 +55,29 @@ Los **atajos de teclado** permiten controlar ciertas funciones a través de la p
 
 Los **iconos o lanzadores** permiten abrir aplicaciones rápidamente. Puede crearlos de forma muy sencilla.
 
-|  {{ :desktops:lxde-gecos-lanzador1.png?280 }}  |  {{ :desktops:lxde-gecos-lanzador2.png?280 }}  |  {{ :desktops:lxde-gecos-lanzador3.png?280 }}  |
-|---------- |---------- |---------- |
-|  Paso 1: Haga clic derecho sobre el escritorio. Escoja «Crear nuevo» y «Shortcut».  |  Paso 2: Introduzca un nombre para el lanzador.  |  Paso 3: Indique el comando que se ejecutará al presionar en el lanzador, en este caso ''firefox'' para abrir el navegador. Puede escoger un icono para hacerlo más atractivo visualmente.  |
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-lanzador1.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-lanzador2.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-lanzador3.png" width="280" alt=" ">
+
+Paso 1: Haga clic derecho sobre el escritorio. Escoja «Crear nuevo» y «Shortcut».  
+
+Paso 2: Introduzca un nombre para el lanzador.  
+
+Paso 3: Indique el comando que se ejecutará al presionar en el lanzador, en este caso ''firefox'' para abrir el navegador. Puede escoger un icono para hacerlo más atractivo visualmente. 
 
 Otra manera de agregar lanzadores al escritorio es directamente desde el menú de aplicaciones.
 
-|  {{ :desktops:lxde-gecos-lanzador4.png?280 }}  |  {{ :desktops:lxde-gecos-lanzador5.png?280 }}  |
-|---------- |---------- |
-|  Vaya a la entrada del menú donde se\\ encuentre la aplicación, haga clic derecho\\ y elija «Agregar al escritorio».  |  En ambos casos sus lanzadores aparecerán\\ en el escritorio.  |
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-lanzador4.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-lanzador5.png" width="280" alt=" ">
+
+Vaya a la entrada del menú donde se\\ encuentre la aplicación, haga clic derecho\\ y elija «Agregar al escritorio».  
+
+En ambos casos sus lanzadores aparecerán\\ en el escritorio.  
+
 # Menú #
-||
-|---------- |
-|{{ :desktops:lxde-gecos-menu.png?280}}|
+
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-menu.png" width="280" alt="">
+
 En la parte inferior de la pantalla se encuentra el panel y a la izquierda el **menú principal**. Si pulsa sobre él se desplegará mostrando todas las [aplicaciones y componentes incluidos](https://github.com/gecos-team/gecos-doc/wiki/Escritorio_Lite_GECOS_Aplicaciones). Se encuentra dividido en:
 
   * [Accesorios](https://github.com/gecos-team/gecos-doc/wiki/Escritorio_Lite_GECOS_Aplicaciones#Accesorios)
@@ -81,9 +93,9 @@ En la parte inferior de la pantalla se encuentra el panel y a la izquierda el **
 Navegue por ellos y descubra todas las aplicaciones disponibles.
 
 # <a name="Navegacion"/>Navegación de carpetas #
-||
-|---------- |
-|{{ :desktops:lxde-gecos-archivos2.png?280}}|
+
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-archivos2.png" width="280" alt="">
+
 Con el gestor de archivos **PCManFM** podrá **navegar sus carpetas** y hacer operaciones con sus ficheros. Su directorio personal se encuentra en la ruta ''/home/nombredeusuario'' (siendo ''nombredeusuario'' el nombre que escogió durante la instalación). Dentro de este directorio, que se mostrará al abrir el gestor de archivos, existe una estructura de carpetas que puede servirle para organizar sus ficheros, aunque si no le gusta puede modificarla completamente.
 
   * **Documentos:** para documentos en general, por ejemplo de ofimática.
@@ -94,9 +106,15 @@ Con el gestor de archivos **PCManFM** podrá **navegar sus carpetas** y hacer op
 
 Los contenidos de las carpetas se pueden explorar con distintas **vistas: iconos, miniaturas, compacta o detallada**. Se puede escoger si mostrar ficheros ocultos o no. Y también en qué orden se muestran, ya sea alfabéticamente, por fecha de modificación, tamaño o tipo.
 
-|  {{ :desktops:lxde-gecos-archivos4.png?280 }}  |  {{ :desktops:lxde-gecos-archivos5.png?280 }}  |  {{ :desktops:lxde-gecos-archivos6.png?280 }}  |
-|---------- |---------- |---------- |
-|  Vista de miniaturas.  |  Vista compacta.  |  Vista detallada.  |
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-archivos4.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-archivos5.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-archivos6.png" width="280" alt=" ">
+
+Vista de miniaturas.  
+
+Vista compacta.  
+
+Vista detallada.  
 
 
 # Personalización del escritorio #
@@ -107,9 +125,15 @@ La **personalización del escritorio** cubre tanto el fondo de escritorio como e
 
 Cada versión del sistema incorpora unos **fondos de pantalla** de temática software libre, pero puede poner cualquier imagen que prefiera como fondo.
 
-|  {{ :desktops:lxde-gecos-fondo1.png?280 }}  |  {{ :desktops:lxde-gecos-fondo2.png?280 }}  |  {{ :desktops:lxde-gecos-fondo3.png?280 }}  |
-|---------- |---------- |---------- |
-|  Paso 1: Haga clic derecho sobre el escritorio y escoja «Preferencias del escritorio».  |  Paso 2: Podrá configurar un tapiz para el fondo, de imagen o color liso. También puede modificar el tipo y tamaño de letra de los iconos.  |  Paso 3: Puede escoger uno de los fondos disponibles o cualquier imagen de su disco duro. Cuando haya terminado, cierre la ventana y sus cambios deberán verse.  |
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-fondo1.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-fondo2.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-fondo3.png" width="280" alt=" ">
+
+Paso 1: Haga clic derecho sobre el escritorio y escoja «Preferencias del escritorio».  
+
+Paso 2: Podrá configurar un tapiz para el fondo, de imagen o color liso. También puede modificar el tipo y tamaño de letra de los iconos.  
+
+Paso 3: Puede escoger uno de los fondos disponibles o cualquier imagen de su disco duro. Cuando haya terminado, cierre la ventana y sus cambios deberán verse.  
 
 En el caso de que el fondo no tenga el tamaño adecuado a la pantalla, se podrá estirar para que ocupe todo, centrarlo o repetirlo en modo mosaico. Puede hacer que el fondo de pantalla sea únicamente un color liso escogiendo la opción «Llenar sólo con el color de fondo».
 
@@ -117,48 +141,87 @@ En el caso de que el fondo no tenga el tamaño adecuado a la pantalla, se podrá
 
 Los **temas** de escritorio permiten modificar el diseño de las ventanas, los iconos y otros elementos.
 
-|  {{ :desktops:lxde-gecos-temas1.png?280 }}  |  {{ :desktops:lxde-gecos-temas2.png?280 }}  |  {{ :desktops:lxde-gecos-temas3.png?280 }}  |
-|---------- |---------- |---------- |
-|  Paso 1: En el menú «Preferencias» elija «Personalizar apariencia y comportamiento».  |  Paso 2: Puede escoger el diseño que prefiera de una gran lista de temas disponibles.  |  Paso 3: El esquema de color también es adaptable en la pestaña «Color».  |
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-temas1.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-temas2.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-temas3.png" width="280" alt=" ">
 
-|  {{ :desktops:lxde-gecos-temas4.png?280 }}  |  {{ :desktops:lxde-gecos-temas5.png?280 }}  |  {{ :desktops:lxde-gecos-temas6.png?280 }}  |
-|---------- |---------- |---------- |
-|  Paso 4: En la pestaña «Tema de iconos» elija su diseño.  |  Paso 5: El «Cursor del ratón» puede cambiarse.  |  Paso 6: Las fuentes admiten antialias y optimización.  |
+Paso 1: En el menú «Preferencias» elija «Personalizar apariencia y comportamiento».  
 
-|  {{ :desktops:lxde-gecos-temas7.png?280 }}  |
-|---------- |
-|  Paso 7: Finalmente puede decidir si\\ mostrar imágenes en los botones y\\ menús y algunas opciones de sonido.  |
+Paso 2: Puede escoger el diseño que prefiera de una gran lista de temas disponibles.  
+
+Paso 3: El esquema de color también es adaptable en la pestaña «Color».  
+
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-temas4.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-temas5.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-temas6.png" width="280" alt=" ">
+
+Paso 4: En la pestaña «Tema de iconos» elija su diseño.  
+
+Paso 5: El «Cursor del ratón» puede cambiarse.  
+
+Paso 6: Las fuentes admiten antialias y optimización. 
+
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-temas7.png" width="280" alt=" ">
+
+Paso 7: Finalmente puede decidir si\\ mostrar imágenes en los botones y\\ menús y algunas opciones de sonido.  
 
 # Paneles #
 
 Por defecto, el escritorio trae un **panel** en la zona inferior de la pantalla, pero si lo necesita puede añadir más en otros lugares. Las opciones de configuración y diseño de los paneles son muy amplias.
 
-|  {{ :desktops:lxde-gecos-panel1.png?280 }}  |  {{ :desktops:lxde-gecos-panel2.png?280 }}  |  {{ :desktops:lxde-gecos-panel3.png?280 }}  |
-|---------- |---------- |---------- |
-|  Paso 1: Haciendo clic derecho sobre el panel inferior puede acceder a su configuración, agregar o quitar elementos, configurar la barra de tareas y crear paneles nuevos.  |  Paso 2: Dentro de las opciones de la barra de tareas puede modificar el comportamiento y diseño de ésta.  |  Paso 3: La configuración del panel permite cambiar su geometría, apariencia, //applets// y más. En cuanto a geometría, su posición, tamaño e iconos.  |
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-panel1.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-panel2.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-panel3.png" width="280" alt=" ">
 
-|  {{ :desktops:lxde-gecos-panel4.png?280 }}  |  {{ :desktops:lxde-gecos-panel5.png?280 }}  |  {{ :desktops:lxde-gecos-panel6.png?280 }}  |
-|---------- |---------- |---------- |
-|  Paso 4: El fondo y letra del panel son personalizables.  |  Paso 5: Puede escoger entre un gran número de //applets//.  |  Paso 6: Por último, si es un usuario avanzado, podrá definir el gestor de archivos y el emulador de terminal, entre otros.  |
+Paso 1: Haciendo clic derecho sobre el panel inferior puede acceder a su configuración, agregar o quitar elementos, configurar la barra de tareas y crear paneles nuevos.  
+
+Paso 2: Dentro de las opciones de la barra de tareas puede modificar el comportamiento y diseño de ésta.  
+
+Paso 3: La configuración del panel permite cambiar su geometría, apariencia, //applets// y más. En cuanto a geometría, su posición, tamaño e iconos.  
+
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-panel4.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-panel5.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-panel6.png" width="280" alt=" ">
+
+Paso 4: El fondo y letra del panel son personalizables.  
+
+Paso 5: Puede escoger entre un gran número de //applets//.  
+
+Paso 6: Por último, si es un usuario avanzado, podrá definir el gestor de archivos y el emulador de terminal, entre otros. 
 
 # <a name="Applets "/>Applets #
 
 Existe una gran variedad de **//applets//** que puede agregar a su escritorio. 
 
-|  {{ :desktops:lxde-gecos-applets1.png?280 }}  |  {{ :desktops:lxde-gecos-applets2.png?280 }}  |  {{ :desktops:lxde-gecos-applets3.png?280 }}  |
-|---------- |---------- |---------- |
-|  Paso 1: Haga clic derecho sobre el panel inferior y escoja «Configuración del panel».  |  Paso 2: Vaya a la pestaña «Applets del panel». Ahí podrá ver los //applets// actuales, presione «Añadir» para agregar más, «Quitar» para eliminar alguno o «Editar» para modificar su configuración.  |  Paso 3: Al hacer clic en «Añadir» se desplegará una lista con todos los //applets// disponibles (temperatura, teclado, batería, CPU, recursos, red, volumen, escritorios virtuales, reloj y más).  |
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-applets1.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-applets2.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-applets3.png" width="280" alt=" ">
 
-|  {{ :desktops:lxde-gecos-applets4.png?280 }}  |  {{ :desktops:lxde-gecos-applets5.png?280 }}  |  {{ :desktops:lxde-gecos-applets6.png?280 }}  |
-|---------- |---------- |---------- |
-|  Paso 4: Por ejemplo escogemos el de «Control de volumen» y queda añadido al panel junto al resto.  |  Paso 5: También probamos con un «Monitor de estado de red».  |  Paso 6: Por último añadimos un «Menú de carpetas» navegable.  |
+Paso 1: Haga clic derecho sobre el panel inferior y escoja «Configuración del panel».  
+
+Paso 2: Vaya a la pestaña «Applets del panel». Ahí podrá ver los //applets// actuales, presione «Añadir» para agregar más, «Quitar» para eliminar alguno o «Editar» para modificar su configuración.  
+
+Paso 3: Al hacer clic en «Añadir» se desplegará una lista con todos los //applets// disponibles (temperatura, teclado, batería, CPU, recursos, red, volumen, escritorios virtuales, reloj y más). 
+
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-applets4.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-applets5.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-applets6.png" width="280" alt=" ">
+
+Paso 4: Por ejemplo escogemos el de «Control de volumen» y queda añadido al panel junto al resto.  
+
+Paso 5: También probamos con un «Monitor de estado de red».  
+
+Paso 6: Por último añadimos un «Menú de carpetas» navegable.  
 
 
 # <a name="Apagado"/>Apagado #
 
 Cuando necesite **apagar** su equipo, para hacerlo correctamente debe ir al menú «Salir» y elegir «Apagar».
 
-|  {{ :desktops:lxde-gecos-salir.png?280 }}  |  {{ :desktops:lxde-gecos-salir2.png?280 }}  |
-|---------- |---------- |
-|  Paso 1: Vaya al menú «Salir».  |  Paso 2: Escoja «Apagar». Su equipo se\\ apagará en unos segundos.  |
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-salir.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-salir2.png" width="280" alt=" ">
+
+Paso 1: Vaya al menú «Salir».  
+
+Paso 2: Escoja «Apagar». Su equipo se\\ apagará en unos segundos.  
 

@@ -6,9 +6,9 @@ La política **Salvapantallas** permite **establecer un salvapantallas**, el ret
 
 # Asistente #
 
-||
-| ------ |
-|  {{ :gecoscc:politicas:gecoscc-screensaver.png?600px}}  |
+
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/politicas/gecoscc-screensaver.png" width="600" alt="px">
+  
 
 
 # Parámetros #

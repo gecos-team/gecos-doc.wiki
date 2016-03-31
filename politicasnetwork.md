@@ -6,9 +6,9 @@ La política **Administración de red** permite **configurar las conexiones de r
 
 # Asistente #
 
-||
-| ------ |
-|  {{ :gecoscc-network.png?600px|}}  |
+
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc-network.png" width="600" alt="px">
+  
 
 
 # Parámetros #

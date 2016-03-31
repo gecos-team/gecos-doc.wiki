@@ -6,52 +6,60 @@ Las **aplicaciones y componentes incluidos en Lite** cubren lo más básico: nav
 
 # Accesorios #
 
-||
-| ---- |
-|{{ :desktops:lxde-gecos-accesorios.png?300 Menú «Accesorios»}}|
+
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-accesorios.png" width="300" alt=" Menú «Accesorios»">
+
 
 Desde el menú **accesorios** podrá acceder al navegador de ficheros, un editor básico y la consola de comandos:
   * **Gestor de archivos:** se trata de un programa para **[navegar por sus carpetas](https://github.com/gecos-team/gecos-doc/wiki/Escritorio_Lite_GECOS#Navegacion)**, discos duros y cualquier dispositivo de almacenamiento. Puede mostrar los contenidos con distintas vistas (iconos, miniaturas, compacta, detallada), hacer operaciones con sus archivos como copiar y pegar, etc.
   * **Leafpad:** es un **editor** básico de texto plano.
   * **LXTerminal:** es una **consola** para introducir órdenes y comandos. Puede parecer compleja de usar pero los comandos básicos son sencillos.
 
-|  {{ :desktops:lxde-gecos-archivos.png?280 }}  |  {{ :desktops:lxde-gecos-leafpad.png?280 }}  |  {{ :desktops:lxde-gecos-lxterminal.png?280 }}  |
-| ---- | ---- | ---- |
-|  El **gestor de archivos**, con él podrá trabajar con sus ficheros de manera visual.  |  El editor de texto plano **Leafpad**.  |   La consola **LXTerminal** para ejecutar comandos.  |
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-archivos.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-leafpad.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-lxterminal.png" width="280" alt=" ">
+
+El **gestor de archivos**, con él podrá trabajar con sus ficheros de manera visual.  
+
+El editor de texto plano **Leafpad**.  
+
+La consola **LXTerminal** para ejecutar comandos. 
 
 # Herramientas del sistema #
 
-||
-| ---- |
-|{{ :desktops:lxde-gecos-herramientas.png?300 Menú «Herramientas»}}|
+
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-herramientas.png" width="300" alt=" Menú «Herramientas»">
+
 Con las **herramientas del sistema** podrá controlar los procesos que se ejecutan:
   * **Administrador de tareas:** muestra los **procesos** en ejecución en el sistema, el consumo de procesador y de memoria. Le puede servir para ver si algún proceso se ha quedado bloqueado o está ralentizando el sistema.
   * **Pantalla de entrada nueva:** sirve para volver a entrar en el sistema.
 
   
-|  {{ :desktops:lxde-gecos-tareas.png?280 }}  |
-| ---- |
-|  El **administrador de tareas** mostrando\\ el consumo de recursos.  |
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-tareas.png" width="280" alt=" ">
+
+El **administrador de tareas** mostrando\\ el consumo de recursos.  
+
 # Internet #
-{{ :desktops:lxde-gecos-internet.png?300|Menú «Internet»}}
+
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-internet.png" width="300" alt="Menú «Internet»">
+
 Cuenta con software para navegar por **Internet**:
 
   * **Navegador web:** es la aplicación para **navegar por Internet**. Por defecto es Mozilla Firefox aunque hay otras opciones que puede instalar.
 
 # Oficina #
 
-||
-| ---- |
-{{ :desktops:lxde-gecos-oficina.png?300|Menú «Oficina»}}
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-oficina.png" width="300" alt="Menú «Oficina»">
+
 En el menú **oficina** se encuentra:
 
   * **Registrar módulo DNIe PKCS #11:** módulo para trabajar con el **DNI electrónico**.
 
 # Preferencias #
 
-||
-| ---- |
-{{ :desktops:lxde-gecos-preferencias.png?400|Menú «Preferencias»}}
+
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-preferencias.png" width="400" alt="Menú «Preferencias»">
+
 En las **preferencias** puede escoger entre numerosas opciones de configuración:
 
   * **Ajustes del monitor:** permite cambiar la **resolución** de pantalla y la tasa de refresco.
@@ -66,39 +74,57 @@ En las **preferencias** puede escoger entre numerosas opciones de configuración
   * **Teclado y ratón:** la **aceleración** y **sensibilidad** del ratón son modificables, así como el control del retardo de repetición del teclado. También puede configurar el ratón para zurdos.
   * **Ventana de entrada:** define cuál será la ventana que se muestre al iniciar el sistema, puede escoger entre varias, cambiando su estilo, mensaje de bienvenida, hacer que la entrada sea automática o no y otras opciones.
 
-|  {{ :desktops:lxde-gecos-ajustesdepantalla.png?280 }}  |  {{ :desktops:lxde-gecos-aplicacionespreferidas.png?280 }}  |  {{ :desktops:lxde-gecos-conexiones.png?280 }}  |
-| ---- | ---- |  ---- |
-|  Los **ajustes del monitor**.  |  Selección de las **aplicaciones preferidas**.  |  Pantalla para configurar las **conexiones de red**.  |
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-ajustesdepantalla.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-aplicacionespreferidas.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-conexiones.png" width="280" alt=" ">
 
-|  {{ :desktops:lxde-gecos-sesion.png?280 }}  |  {{ :desktops:lxde-gecos-creardiscos.png?280 }}  |  {{ :desktops:lxde-gecos-openbox.png?280 }}  |
-| ---- | ---- |  ---- |
-|  Las aplicaciones que se ejecutarán al inicio, en la **configuración de la sesión de escritorio**.  |  El **creador de discos de arranque**.  |  Puede cambiar el diseño de las ventanas desde el **gestor de configuración de Openbox**.  |
+Los **ajustes del monitor**.  
 
-|  {{ :desktops:lxde-gecos-impresion.png?280 }}  |  {{ :desktops:lxde-gecos-apariencia.png?280 }}  |  {{ :desktops:lxde-gecos-tecladoyraton.png?280 }}  |
-| ---- | ---- |  ---- |
-|  El menú de **impresión** para configurar impresoras.  |  **Personalizar apariencia y comportamiento**.  |  Diversas opciones para **teclado y ratón**.  |
+Selección de las **aplicaciones preferidas**. 
 
-|  {{ :desktops:lxde-gecos-entrada.png?280 }}  |
-| ---- | 
-|  Configuración de la **ventana de entrada**.  |
+Pantalla para configurar las **conexiones de red**. 
+
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-sesion.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-creardiscos.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-openbox.png" width="280" alt=" ">
+
+Las aplicaciones que se ejecutarán al inicio, en la **configuración de la sesión de escritorio**.  
+
+El **creador de discos de arranque**.  
+
+Puede cambiar el diseño de las ventanas desde el **gestor de configuración de Openbox**.  
+
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-impresion.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-apariencia.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-tecladoyraton.png" width="280" alt=" ">
+
+El menú de **impresión** para configurar impresoras.  
+
+**Personalizar apariencia y comportamiento**.  
+
+Diversas opciones para **teclado y ratón**.  
+
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-entrada.png" width="280" alt=" ">
+
+Configuración de la **ventana de entrada**.  
 
 # Ejecutar #
-||
-| ---- |
-|{{ :desktops:lxde-gecos-ejecutar.png?300 Menú «Ejecutar»}}|
+
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-ejecutar.png" width="300" alt=" Menú «Ejecutar»">
+
 
 Si desea **ejecutar** algún comando puede hacerlo desde la opción habilitada en el menú. Esto hará que se ejecute como si lo escribiera en la consola.
 
-|  {{ :desktops:lxde-gecos-ejecutar2.png?300 }}  |
-| ---- |
-|  Escriba el comando a ejecutar y pulse «Aceptar».  |
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-ejecutar2.png" width="300" alt=" ">
+
+Escriba el comando a ejecutar y pulse «Aceptar». 
 
 
 # Salir #
 
-||
-| ---- |
-{{ :desktops:lxde-gecos-salir2.png?300|Menú «Salir»}}
+
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/lxde-gecos-salir2.png" width="300" alt="Menú «Salir»">
+
 
 En el menú **salir** encontrará las siguientes opciones:
 

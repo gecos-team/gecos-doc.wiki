@@ -5,9 +5,9 @@
 La política **Impresoras disponibles** permite configurar una o varias [impresoras](https://github.com/gecos-team/gecos-doc/wiki/elementos#impresoras) para que se encuentre disponible para el uso en un puesto o conjunto de puestos. Se mostrará un desplegable con las impresoras que haya creado y que se puedan [visibilizar](https://github.com/gecos-team/gecos-doc/wiki/elementos#visibilizar) desde ese lugar del árbol.
 
 # Asistente #
-| |
-| ---|
-|  {{ :gecoscc:políticas:gecoscc-printercanview.png?600px|}}  |
+
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/políticas:gecoscc-printercanview.png" width="600" alt="px">
+ 
 
 
 # Parámetros #

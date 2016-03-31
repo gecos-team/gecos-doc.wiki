@@ -8,7 +8,8 @@ Durante la instalación del puesto ya configuró un servidor de hora (//ntp serv
 
 # Asistente #
 
-|  {{ :gecoscc:politicas:gecoscc-ntp.png?600px|}}  |
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/politicas/gecoscc-ntp.png" width="600" alt="px">
+  
 
 
 # Parámetros #

@@ -6,9 +6,9 @@ La política **Configuración de email** permite configurar en thunderbird tu cu
 
 # Asistente #
 
-||
-| ---- |
-|  {{ :gecoscc:politicas:gecoscc-email-client.png?600px|}}  |
+
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/politicas/gecoscc-email-client.png" width="600" alt="px">
+  
 
 
 # Parámetros #

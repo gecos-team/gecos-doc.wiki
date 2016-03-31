@@ -6,7 +6,8 @@ La política **Grupos locales** permite hacer operaciones con **grupos locales**
 
 # Asistente #
 
-|  {{ :gecoscc:politicas:gecoscc-groups.png?600px|}}  |
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/politicas/gecoscc-groups.png" width="600" alt="px">
+  
 
 
 # Parámetros #

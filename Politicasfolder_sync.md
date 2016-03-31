@@ -5,9 +5,9 @@
 La política **Carpeta para sincronizar** permite **sincronizar** los contenidos locales de un usuario con una unidad en red. 
 
 # Asistente #
-||
-| ---- |
-|  {{ :gecoscc:politicas:gecoscc-foldersync.png?600px|}}  |
+
+ <img src="/gecos-team/gecos-doc/wiki/images/gecoscc/politicas/gecoscc-foldersync.png" width="600" alt="px">
+  
 
 
 # Parámetros #

@@ -5,9 +5,9 @@
 La política **User_Launchers** permite establecer **lanzadores de aplicaciones** en el escritorio.
 
 # Asistente #
-||
-| ---- |
-|  {{ :gecoscc:politicas:gecoscc-userlaunchers.png?600px|}}  |
+
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/politicas/gecoscc-userlaunchers.png" width="600" alt="px">
+ 
 
 
 # Parámetros #

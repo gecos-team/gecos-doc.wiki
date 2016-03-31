@@ -64,9 +64,12 @@ Los **puestos de trabajo tienen prioridad sobre los grupos** y unidades organiza
 </style>
 <table class="tg">
   <tr>
-    <th class="tg-031e">{{ :gecoscc:gecoscc-politicas.png?280 |}}</th>
-    <th class="tg-yw4l">{{ :gecoscc:gecoscc-politicas1.png?280 |}}</th>
-    <th class="tg-yw4l">{{ :gecoscc:gecoscc-politicas2.png?280 |}}</th>
+    <th class="tg-031e"><img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-politicas.png" width="280" alt=" ">
+</th>
+    <th class="tg-yw4l"><img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-politicas1.png" width="280" alt=" ">
+</th>
+    <th class="tg-yw4l"><img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-politicas2.png" width="280" alt=" ">
+</th>
   </tr>
   <tr>
     <td class="tg-031e">Los elementos cuentan con una pestaña «políticas» donde se enumeran las que están disponibles.</td>
@@ -161,17 +164,22 @@ Estas **otras políticas** son utilizadas durante la configuración del puesto d
 | **system_services** | Arranca **servicios** del sistema. |                     |
 
 # <a name="ejecutar"/>Ejecutar cambios #
-{{ :gecoscc:gecoscc-cola.png?300|}}
+
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-cola.png" width="300" alt="">
+
 Todas las políticas cuyos parámetros son rellenados y guardados a través del asistente, se van acumulando a la espera de que se pulse el botón «**Ejecutar cambios**». 
 
-{{:gecoscc:gecoscc-ejecutarcambios.png?150|}}
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-ejecutarcambios.png" width="150" alt="">
+
 
 Al pulsarlo aparecerá una pantalla donde podrá descartar aquellas políticas que en último momento decida que no deben ejecutarse. Una vez haya hecho los cambios pertinentes y tenga la lista definitiva, pulse en «Ejecutar cambios» para encolarlas y serán aplicadas en los puestos de trabajo en los próximos minutos.
 
 A continuación puede preparar otro lote de políticas si lo desea.
 
 # <a name="consultar"/>Consultar estado #
-{{ :gecoscc:gecoscc-eventoscola.png?300|}}
+
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-eventoscola.png" width="300" alt="">
+
 Puede consultar el estado de las políticas de cada puesto/grupo/unidad, si se han aplicado, han fallado o están pendientes a través de unos informes gráficos. Lea más sobre esto en la sección de «[Informes](https://github.com/gecos-team/gecos-doc/wiki/Informes)».
 
 Además, existen logs de la ejecución de las políticas por los puestos de trabajo y otras acciones. Se encuentran en el directorio ''/var/log/chef/'' de cada puesto.

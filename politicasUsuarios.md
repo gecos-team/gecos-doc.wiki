@@ -10,7 +10,8 @@ Como esta política permite al administrador ver o cambiar la contraseña del us
 
 # Asistente #
 
-|  {{ :gecoscc:politicas:gecoscc-localusers.png?600px|}}  |
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/politicas/gecoscc-localusers.png" width="600" alt="px">
+  
 
 
 # Parámetros #

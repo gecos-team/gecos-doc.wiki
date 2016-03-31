@@ -8,9 +8,8 @@ Si se edita la política (sin necesidad de modificar nada) y se aplican los camb
 
 # Asistente #
 
-||
-| ---- |
-|  {{ :gecoscc:politicas:gecoscc-user-alerts.png?600px|}}  |
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/politicas/gecoscc-user-alerts.png" width="600" alt="px">
+  
 
 
 # Parámetros #

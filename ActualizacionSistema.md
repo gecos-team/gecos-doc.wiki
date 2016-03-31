@@ -12,9 +12,15 @@ Para realizar una **actualización sin cambio de versión**  debe utilizar el co
 
 Esta opción solo actualiza los paquetes cuyas dependencias no requieran instalar o desinstalar otros paquetes.
 
-|  <img src="/gecos-team/gecos-doc/wiki/images/gecos-tec/actualizar1.png" width="280">  |  <img src="/gecos-team/gecos-doc/wiki/images/gecos-tec/actualizar2.png" width="280">  |  <img src="/gecos-team/gecos-doc/wiki/images/gecos-tec/actualizar3.png" width="280">  |
-| ------------ |------------ |------------ |
-|  Paso 1: Actualice la lista de paquetes con <code>sudo apt-get update</code>.  |  Paso 2: La lista de paquetes queda actualizada.  |  Paso 3: Actualice los paquetes instalados con <code>sudo apt-get upgrade</code>. Este paso requiere confirmación.  |
+<img src="/gecos-team/gecos-doc/wiki/images/gecos-tec/actualizar1.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/gecos-tec/actualizar2.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/gecos-tec/actualizar3.png" width="280" alt=" ">
+
+Paso 1: Actualice la lista de paquetes con <code>sudo apt-get update</code>.  
+
+Paso 2: La lista de paquetes queda actualizada.  
+
+Paso 3: Actualice los paquetes instalados con <code>sudo apt-get upgrade</code>. Este paso requiere confirmación. 
 
 # Actualización a una versión superior #
 
@@ -22,9 +28,15 @@ Para realizar una **actualización a una versión superior** debe utilizar el co
 
 Esta opción puede instalar o desinstalar paquetes que sean dependencias de otros.
 
-|  <img src="/gecos-team/gecos-doc/wiki/images/gecos-tec/actualizar1.png" width="280">  |  <img src="/gecos-team/gecos-doc/wiki/images/gecos-tec/actualizar2.png" width="280">  |  <img src="/gecos-team/gecos-doc/wiki/images/gecos-tec/actualizar4.png" width="280">  |
-|------------ |------------ |------------ |
-|  Paso 1: Actualice la lista de paquetes con <code>sudo apt-get update</code>.  |  Paso 2: La lista de paquetes queda actualizada.  |  Paso 3: Actualice el sistema completo con <code>sudo apt-get dist-upgrade</code>. Este paso requiere confirmación.  |
+<img src="/gecos-team/gecos-doc/wiki/images/gecos-tec/actualizar1.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/gecos-tec/actualizar2.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/gecos-tec/actualizar4.png" width="280" alt=" ">
+
+Paso 1: Actualice la lista de paquetes con <code>sudo apt-get update</code>.  
+
+Paso 2: La lista de paquetes queda actualizada.  
+
+Paso 3: Actualice el sistema completo con <code>sudo apt-get dist-upgrade</code>. Este paso requiere confirmación. 
 
 # Solución de problemas #
 

@@ -2,9 +2,8 @@
 
 # <a name="Componentes" /> 1. Componentes del Centro de Control #
 
-||
-|----|
-|{{ :gecoscc-sys:grafo_gecos.png?300 Arquitectura de GECOS}}|
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc-sys:grafo_gecos.png" width="300" alt=" Arquitectura de GECOS">
+
 
 El centro de control de GECOS o **G**ECOS **C**ontrol **C**enter (GCC) es un sistema complejo que tiene varios componentes que iremos comentando a continuación.
 
@@ -20,17 +19,14 @@ Aunque toda web tiene un front-end y un back-end, en este sistema la separación
 
 # 1.1.1 Front-end #
 
-||
-|----|
-|{{ :gecoscc:elementos.png?300 Elementos que se pueden añadir}}|
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/elementos.png" width="300" alt=" Elementos que se pueden añadir">
+
 
 Es una aplicación javascript la cual usar el framework [backbone](http://backbonejs.org/) con [marionette](http://marionettejs.com/) desde la cual se nos presenta un árbol paginado de diferentes tipos de nodos. Los nodos que pueden tener hijos son solo las unidades organizativas y dominios (unidades organizativas de primer nivel), el resto de tipos de nodos solo pueden ser nodos hojas.
 
 Además de esta clasificación existen nodos activos y nodos pasivos. Los nodos activos (estaciones de trabajo, usuarios, unidades organizativas y grupos) son susceptibles de añadirles una política, los nodos pasivos (repositorios de software, impresoras y almacenamientos remotos) podrán ser parámetros de algunas de estas políticas.
 
-||
-|----|
-|{{ :gecoscc:gecoscc-crearou3.png?300 Creación de una unidad organizativa}}|
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-crearou3.png" width="300" alt=" Creación de una unidad organizativa">
 
 El fron-end intenta ser lo más autónomo posible, es decir intenta que un usuario administrador pueda añadir, modificar y borrar nodos, añadir y eliminar políticas sin tener que realizar peticiones (salvo peticiones de lectura: GET) al back-end. Con lo que conseguimos poder modificar muchos nodos de una manera muy rápida, ya que todo se va almacenando en el navegador. Cuando el administrador ha terminado debe darle al botón "aplicar cambios" que se encuentra arriba a la derecha y todos los cambios que éste haya realizado se ejecutarán en lotes.
 
@@ -77,7 +73,8 @@ __Búsqueda de todos los nodos que cuelgan de una unidad organizativa__
 
 <code mongodb>
 // 5368a26500251c1c2f0db19c es el Id de la unidad organizativa
-db.nodes.find({path: {"$regex": ".*5368a26500251c1c2f0db19c.*"}})
+db.nodes.find({path: {"$regex": ".*5368a26500251c1c2f0db19c.*"}}
+)
 </code>
 
 
@@ -87,7 +84,8 @@ __Actualización de un nodo__
 // El primer parámetro es un objecto JSON como los anteriores, indica a quien va afectar la actualización
 // El segundo es el nuevo objeto en mongo, o si se indica la opción $set solo
 // cambiará los campos que se indiquen
-db.nodes.update({_id: ObjectId("5368a26500251c1c2f0db19c")}, {"$set": {address: "My address"}})
+db.nodes.update({_id: ObjectId("5368a26500251c1c2f0db19c")}, {"$set": {address: "My address"}}
+)
 </code>
 
 __Borrado del historial de tareas__
@@ -102,9 +100,8 @@ db.jobs.remove({administrator_username: "admin"})
 
 # 1.3 Gestor de colas #
 
-||
-|----|
-|{{ :gecoscc:gecoscc-eventoscola.png?300}}|
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-eventoscola.png" width="300" alt="">
+
 
 El gestor de colas utilizado es [Celery](http://www.celeryproject.org). Celery es un gestor para realizar tareas asíncronas escrito en [Python](https://www.python.org/).
 
@@ -139,9 +136,9 @@ Para conseguir esto debemos asegurarnos de dos puntos fundamentales:
 - Todas las pilas deben tener el mismos software con la misma versión.
 - Los datos deben estar replicados en todas las pilas.
 
-||
-|----|
-|{{ :gecoscc-sys:gecos_diagram1.png?500  Arquitectura HA}}|
+
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc-sys:gecos_diagram1.png" width="500" alt="  Arquitectura HA">
+
 
 Para conseguir esto vamos a utilizar las herramientas [KeepAlived](http://www.keepalived.org), [DRBD](http://www.drbd.org), [HaProxy](http://www.haproxy.org).
 

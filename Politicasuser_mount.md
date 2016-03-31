@@ -7,9 +7,9 @@ La política **Montaje de unidades externas** permite establecer si un usuario p
 En un puesto GECOS vinculado a un Centro de Control, el usuario no puede montar unidades externas hasta no concederle este permiso.
 # Asistente #
 
-||
-|---|
-|  {{ :gecoscc:politicas:gecoscc-usermount.png?600px}}  |
+
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/politicas/gecoscc-usermount.png" width="600" alt="px">
+ 
 
 
 # Parámetros #

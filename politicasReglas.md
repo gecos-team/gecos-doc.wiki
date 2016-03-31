@@ -6,9 +6,8 @@ La política **Reglas de actualizaciones automáticas** configura las **actualiz
 
 # Asistente #
 
-||
-| ----- |
-|  {{ :gecoscc:politicas:gecoscc-autoupdates.png?600px}}  |
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/politicas/gecoscc-autoupdates.png" width="600" alt="px">
+  
 
 
 # Parámetros #

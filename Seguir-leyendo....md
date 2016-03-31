@@ -69,7 +69,11 @@ Para crear los perfiles de software definidos, necesarios para el funcionamiento
 
 * ''$GECOSCC_HOME/bin/pmanage $GECOSCC_HOME/gecoscc.ini create_software_profiles''
 
-# Acceder a GECOS CC # {{ :gecoscc:gecoscc-vacia.png?300|Interfaz de GECOS Centro de Control recién instalado.}} Para acceder a GECOS Centro de Control, abra el navegador y cargue la dirección http://servidor:80/. En la pantalla de bienvenida e identificación que se muestra, rellene el nombre y contraseña del administrador que creó en la sección anterior.
+# Acceder a GECOS CC # 
+
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-vacia.png" width="300" alt="Interfaz de GECOS Centro de Control recién instalado.">
+
+Para acceder a GECOS Centro de Control, abra el navegador y cargue la dirección http://servidor:80/. En la pantalla de bienvenida e identificación que se muestra, rellene el nombre y contraseña del administrador que creó en la sección anterior.
 
 Si lo necesita, ''chef-server'' se encuentra en https://servidor:443/.
 

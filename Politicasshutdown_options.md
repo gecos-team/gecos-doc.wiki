@@ -6,9 +6,9 @@ La política **Opciones de apagado** permite establecer las acciones disponibles
 
 # Asistente #
 
-||
-| --- |
-|  {{ :gecoscc:politicas:gecoscc-shutdown.png?600px}}  |
+
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/politicas/gecoscc-shutdown.png" width="600" alt="px">
+  
 
 
 # Parámetros #

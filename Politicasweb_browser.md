@@ -6,9 +6,9 @@ La política **Navegador Web** permite definir favoritos, página de inicio, plu
 
 # Asistente #
 
-||
-| ---- |
-|  {{ :gecoscc-web_browser.png?600px}}  |
+
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc-web_browser.png" width="600" alt="">
+
 
 
 # Parámetros #

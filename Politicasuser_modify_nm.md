@@ -6,9 +6,8 @@ La política **Conceder permisos de red al usuario** permite **modificar los par
 
 # Asistente #
 
-||
-| ---- |
-|  {{ :gecoscc:politicas:gecoscc-user-modify.png?600px|}}  |
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/politicas/gecoscc-user-modify.png" width="600" alt="px">
+ 
 
 
 # Parámetros #

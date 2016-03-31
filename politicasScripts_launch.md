@@ -8,7 +8,8 @@ El script o comando debe existir en el puesto y ser ejecutable (debe estar en un
 
 # Asistente #
 
-|  {{ :gecoscc:politicas:gecoscc-scriptslauncher.png?600px|}}  |
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/politicas/gecoscc-scriptslauncher.png" width="600" alt="px">
+  
 
 
 # Parámetros #

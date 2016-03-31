@@ -7,7 +7,8 @@ La política **Administración de energía** permite establecer la **frecuencia*
 El escalado de frecuencia en la CPU sólo funciona en procesadores relativamente modernos.
 # Asistente #
 
-|  {{ :gecoscc:politicas:gecoscc-power.png?600px|}}  |
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/politicas/gecoscc-power.png" width="600" alt="px">
+  
 
 
 # Parámetros #

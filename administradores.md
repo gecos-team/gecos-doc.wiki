@@ -11,7 +11,6 @@ En esta pestaña situada en la zona superior derecha podrá gestionar los **admi
 Para **crear un administrador** vaya a la pestaña «Administradores» y siga el asistente.
 
 <style type="text/css">
-td{width:33%;}
 .tg  {border-collapse:collapse;border-spacing:0;}
 .tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
 .tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
@@ -19,9 +18,12 @@ td{width:33%;}
 </style>
 <table class="tg">
   <tr>
-    <th class="tg-yw4l"><img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-admin1.png" width="280"></th>
-    <th class="tg-yw4l"><img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-admin2.png" width="280"></th>
-    <th class="tg-yw4l"><img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-admin3.png" width="280"></th>
+    <th class="tg-yw4l"><img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-admin1.png" width="280" alt="">
+</th>
+    <th class="tg-yw4l"><img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-admin2.png" width="280" alt="">
+</th>
+    <th class="tg-yw4l"><img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-admin3.png" width="280" alt="">
+</th>
   </tr>
   <tr>
     <td class="tg-yw4l">Paso 1: Vaya a la pestaña «Administradores» y pulse en «Añadir administrador».</td>
@@ -42,35 +44,32 @@ Existen dos opciones a marcar:
 
 Esta división en dos tipos está pensada por si se desea dar permiso a ciertos administradores para vincular puestos pero que no puedan aplicar políticas sobre ellos. La labor de aplicación de políticas se dejaría para otro administrador o superadministrador.
 
-<table>
-    <tr>
-        <td><img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-asignarou1.png" width="280"></td>
-        <td><img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-asignarou2.png" width="280"></td>
-        <td><img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-asignarou3.png" width="280"></td>
-    </tr>
-    <tr>
-        <td>Paso 1: Vaya al perfil del administrador en la pestaña «Administradores». Haga clic en «Asignar OU».</td>
-        <td>Paso 2: Seleccione las unidades organizativas que dicho administrador controlará y/o a las que podrá vincular puestos de trabajo.</td>
-        <td>Paso 3: Pulse en «Enviar» y los cambios quedan guardados.</td>
-    </tr>    
-</table>
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-asignarou1.png" width="280" alt="">
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-asignarou2.png" width="280" alt="">
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-asignarou3.png" width="280" alt="">
+
+Paso 1: Vaya al perfil del administrador en la pestaña «Administradores». Haga clic en «Asignar OU».  
+
+Paso 2: Seleccione las unidades organizativas que dicho administrador controlará y/o a las que podrá vincular puestos de trabajo.  
+
+Paso 3: Pulse en «Enviar» y los cambios quedan guardados. 
 
 # Eliminación de administradores #
 
 Para **eliminar un administrador** vaya a la pestaña «Administradores», haga clic en el nombre y luego en «Borrar».
-<table>
-    <tr>
-        <td><img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-admin4.png" width="280"></td>
-        <td><img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-admin5.png" width="280"></td>
-        <td><img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-admin6.png" width="280"></td>
-        <td><img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-admin7.png" width="280"></td>
-    </tr>
-    <tr>
-        <td>Paso 1: Vaya a la pestaña «Administradores» y pulse en el nombre del administrador a borrar.</td>
-        <td>Paso 2: Haga clic en el botón «Borrar».</td>
-        <td>Paso 3: Le pedirá confirmación, acepte.</td>
-        <td>Paso 4: El administrador queda eliminado.</td>
-    </tr>    
-</table>
+
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-admin4.png" width="280" alt="">
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-admin5.png" width="280" alt="">
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-admin6.png" width="280" alt="">
+
+Paso 1: Vaya a la pestaña «Administradores» y pulse en el nombre del administrador a borrar.  
+
+Paso 2: Haga clic en el botón «Borrar».  
+
+Paso 3: Le pedirá confirmación, acepte. 
+
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-admin7.png" width="280" alt="">
+
+Paso 4: El administrador queda eliminado. 
 
 Borrar un administrador **no borra ninguna unidad organizativa** que tuviera asignada ni políticas que hubiera aplicado. Simplemente quedan a la espera de que se le asigne otro administrador.

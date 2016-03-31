@@ -141,9 +141,9 @@ Lo óptimo es cambiar estas cadenas en este archivo, subirlas al Chef Server y l
 
 Hay cuatro políticas especiales: [Impresoras disponibles](https://github.com/gecos-team/gecos-doc/wiki/printer_can_view), [Repositorios disponibles](https://github.com/gecos-team/gecos-doc/wiki/repository_can_view), [Almacenamientos disponibles](https://github.com/gecos-team/gecos-doc/wiki/Politicasstorage_can_view) y  [Perfiles de Software disponibles](https://github.com/gecos-team/gecos-doc/wiki/politicaspackage_profile). 
 
-||
-| ---- |
-| {{ :gecoscc:políticas:gecoscc-printercanview.png?600px}} |
+
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/políticas:gecoscc-printercanview.png" width="600" alt="px">
+ 
 
 En las políticas emisoras se seleccionan nodos del árbol (impresoras, repositorios y almacenamientos), pero después en Chef se guardan los datos de estos, con lo que los literales que se muestran en estas políticas son totalmente diferentes a los que podemos encontrar en el [metadata](https://github.com/gecos-team/gecos-workstation-management-cookbook/blob/master/metadata.rb).
 
@@ -627,10 +627,12 @@ updated_js = {
   title_es: "Actualizado por",
   type: "object",
   properties: {
-    group: {title: "Groups", title_es: "Grupos", type: "array", items: {type:"string"}},
+    group: {title: "Groups", title_es: "Grupos", type: "array", items: {type:"string"}}
+,
     user: {type:"string"},
     computer: {type:"string"},
     ou: {title: "Ous", title_es: "Ous", type: "array", items: {type:"string"}}
+
   }
 }
 

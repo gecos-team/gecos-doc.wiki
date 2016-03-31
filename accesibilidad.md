@@ -7,9 +7,16 @@ En la **versión Integral** las opciones de accesibilidad se encuentran en el ap
 
 La opciones de accesibilidad de **visión** permiten aumentar el tamaño del texto o su contraste.
 
-|  <img src="/gecos-team/gecos-doc/wiki/images/cinnamon-accesibilidad1.png" width="280" alt="">|  <img src="/gecos-team/gecos-doc/wiki/images/cinnamon-accesibilidad2.png" width="280" alt="">| <img src="/gecos-team/gecos-doc/wiki/images/cinnamon-accesibilidad3.png" width="280" alt="">|
-| ----- | ----- | ----- |
-|  Opciones de accesibilidad para **visión**.  |<center>**Alto contraste** activado.</center>|  **Texto grande** activado.  |
+<img src="/gecos-team/gecos-doc/wiki/images/cinnamon-accesibilidad1.png" width="450" alt="">
+<img src="/gecos-team/gecos-doc/wiki/images/cinnamon-accesibilidad1.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/cinnamon-accesibilidad2.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/cinnamon-accesibilidad3.png" width="280" alt=" ">
+
+Opciones de accesibilidad para **visión**.  
+
+**Alto contraste** activado.  
+
+**Texto grande** activado. 
 
 También puede activar el **lector de pantalla** o **sonidos** para las teclas de **bloqueo de mayúsculas** y bloqueo numérico.
 
@@ -20,9 +27,12 @@ Si tiene problemas configurando la tarjeta gráfica, consulte «[Solución de pr
 
 Las opciones de accesibilidad de **audición** permite activar alertas visuales cuando se producen sonidos.
 
-|  <img src="/gecos-team/gecos-doc/wiki/images/cinnamon-accesibilidad4.png" width="280" alt="">|  <img src="/gecos-team/gecos-doc/wiki/images/cinnamon-accesibilidad5.png" width="280" alt="">|
-| ----- | ----- |
-|  Pestaña de accesibilidad de **audición**.  | <center> Activadas las **alertas visuales** para que parpadee la pantalla cuando haya una alerta de sonido. </center> |
+<img src="/gecos-team/gecos-doc/wiki/images/cinnamon-accesibilidad4.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/cinnamon-accesibilidad5.png" width="280" alt=" ">
+
+Pestaña de accesibilidad de **audición**. 
+
+Activadas las **alertas visuales** para\\ que parpadee la pantalla cuando\\ haya una alerta de sonido.  
 
 Las **alertas visuales** consisten en el parpadeo de la ventana o de la pantalla completa.
 
@@ -33,15 +43,24 @@ Si tiene problemas configurando la tarjeta de sonido, consulte «[Solución de p
 
 Las opciones de accesibilidad de **tecleo** permiten mostrar un teclado en pantalla, configurar teclas persistentes, introducir un retardo, ignorar pulsaciones duplicadas y más. 
 
-|  <img src="/gecos-team/gecos-doc/wiki/images/cinnamon-accesibilidad6.png" width="280" alt="">|  <img src="/gecos-team/gecos-doc/wiki/images/cinnamon-accesibilidad7.png" width="280" alt=""> |  <img src="/gecos-team/gecos-doc/wiki/images/cinnamon-accesibilidad8.png" width="280" alt=""> |
-| ----- | ----- | ----- |
-|  Pestaña de accesibilidad de **tecleo**.  |  Activado el **teclado en pantalla**.  |  Activadas las **teclas persistentes**, para poder usar combinaciones de teclas sin tener que presionarlas todas a la vez.  |
+<img src="/gecos-team/gecos-doc/wiki/images/cinnamon-accesibilidad6.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/cinnamon-accesibilidad7.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/cinnamon-accesibilidad8.png" width="280" alt=" ">
+
+Pestaña de accesibilidad de **tecleo**.  
+
+Activado el **teclado en pantalla**.  
+
+Activadas las **teclas persistentes**, para poder usar combinaciones de teclas sin tener que presionarlas todas a la vez.  
 
 En algunas ocasiones hace falta presionar una combinación de teclas, por ejemplo ''Alt'' + ''Tab'' para cambiar entre ventanas. La característica de **teclas persistentes** permite realizar esta función presionando las teclas por separado.
 
-|  <img src="/gecos-team/gecos-doc/wiki/images/cinnamon-accesibilidad9.png" width="280" alt="">|  <img src="/gecos-team/gecos-doc/wiki/images/cinnamon-accesibilidad10.png" width="280" alt="">|
-| ----- | ----- |
-|  Activando las **teclas lentas** se\\ introduce un retardo antes de\\ aceptar una tecla.  |  Con el **rechazo de teclas** se\\ evita la pulsación accidental\\ de la misma tecla repetidamente.  |
+<img src="/gecos-team/gecos-doc/wiki/images/cinnamon-accesibilidad9.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/cinnamon-accesibilidad10.png" width="280" alt=" ">
+
+Activando las **teclas lentas** se\\ introduce un retardo antes de\\ aceptar una tecla.  
+
+Con el **rechazo de teclas** se\\ evita la pulsación accidental\\ de la misma tecla repetidamente.  
 
 Con las opciones de **teclas lentas** y **rechazo de teclas** se puede controlar la velocidad y la repetición de teclas.
 
@@ -49,14 +68,20 @@ Con las opciones de **teclas lentas** y **rechazo de teclas** se puede controlar
 
 Existen **otras** opciones de accesibilidad relacionadas con el ratón principalmente. Por ejemplo controlar el ratón con el teclado.
 
-|  <img src="/gecos-team/gecos-doc/wiki/images/cinnamon-accesibilidad11.png" width="280" alt="">|<img src="/gecos-team/gecos-doc/wiki/images/cinnamon-accesibilidad12.png" width="280" alt="">|
-| ----- | ----- |
-|  Pestaña de accesibilidad para el **ratón**.  |  Activado el **control del ratón** con el\\ teclado numérico.  |
+<img src="/gecos-team/gecos-doc/wiki/images/cinnamon-accesibilidad11.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/cinnamon-accesibilidad12.png" width="280" alt=" ">
+
+Pestaña de accesibilidad para el **ratón**.  
+
+Activado el **control del ratón** con el\\ teclado numérico.  
 
 Para las siguientes opciones de accesibilidad, hacer clic al situarse encima o simular el clic secundario, tendrá que [instalar el paquete](https://github.com/gecos-team/gecos-doc/wiki/Instalacion_Aplicaciones) ''mousetweaks''.
 
-|  <img src="/gecos-team/gecos-doc/wiki/images/cinnamon-accesibilidad14.png" width="280" alt="">|  <img src="/gecos-team/gecos-doc/wiki/images/cinnamon-accesibilidad13.png" width="280" alt="">|
-| ----- | ----- |
-|  Activado el **clic al situarse encima**.  |  Activado el **clic secundario simulado**\\ a través del botón primario.  |
+<img src="/gecos-team/gecos-doc/wiki/images/cinnamon-accesibilidad14.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/cinnamon-accesibilidad13.png" width="280" alt=" ">
+
+Activado el **clic al situarse encima**. 
+
+Activado el **clic secundario simulado**\\ a través del botón primario. 
 
 Si desea buscar alguna aplicación relacionada con accesibilidad, puede [buscarla por su nombre o descripción](https://github.com/gecos-team/gecos-doc/wiki/Instalacion_Aplicaciones) e instalarlas.

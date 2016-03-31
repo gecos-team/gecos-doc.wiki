@@ -12,9 +12,11 @@ Lo más importante y lo que soluciona la mayor parte de los problemas gráficos 
 
 Desde el menú «Preferencias» puede acceder a «Controladores adicionales». Tras una búsqueda automática, el programa le indicará si ha encontrado drivers que puedan servirle a su sistema.
 
-|  {{ :problemas-jockey1.png?280 }}  |  {{ :problemas-jockey2.png?280 }}  |
-| ------ | ------ |
-|  Paso 1: Abra «Controladores adicionales»\\ en el menú «Preferencias».  |  Paso 2: Si hay alguno disponible\\ escoja el adecuado para su tarjeta.  |
+<img src="/gecos-team/gecos-doc/wiki/images/problemas-jockey1.png" width="280" alt=" "> <img src="/gecos-team/gecos-doc/wiki/images/problemas-jockey2.png" width="280" alt=" ">
+  
+Paso 1: Abra «Controladores adicionales»\\ en el menú «Preferencias».
+
+Paso 2: Si hay alguno disponible\\ escoja el adecuado para su tarjeta. 
 
 Si esto tampoco arregla el problema, lo más conveniente es conocer el modelo exacto de su tarjeta gráfica, para ello puede usar el comando <code>lspci</code>. Entre los dispositivos que aparecen listados, mire las entradas que comienzan por «VGA». Con esto podrá buscar una solución específica para su tarjeta.
 
@@ -22,9 +24,9 @@ Si esto tampoco arregla el problema, lo más conveniente es conocer el modelo ex
 
 Para saber si la **aceleración** gráfica está activada, utilice el comando <code>glxinfo</code> (si no está instalado, haga <code>sudo apt-get install mesa-utils</code>). Escriba <code>glxinfo | grep rendering</code> para mostrar la parte relevante, si aparece <code>direct rendering: Yes</code> significa que está activada la aceleración.
 
-|  {{::problemas-glxinfo.png?300}}  |
-| ------ |
-|  Tras instalar <code>mesa-utils</code>, al ejecutar el\\ comando <code>glxinfo</code> indicará si hay aceleración.  |
+<img src="/gecos-team/gecos-doc/wiki/images/:problemas-glxinfo.png" width="300" alt="">
+
+Tras instalar <code>mesa-utils</code>, al ejecutar el\\ comando <code>glxinfo</code> indicará si hay aceleración.
 
 Si no está activada, puede haber un problema con los drivers de la tarjeta gráfica.
 
@@ -32,9 +34,15 @@ Si no está activada, puede haber un problema con los drivers de la tarjeta grá
 
 Puede modificar la **resolución** de pantalla y la tasa de refresco desde el menú «Preferencias» en «Ajustes de monitor».
 
-|  {{ :problemas-monitor1.png?280 }}  |  {{ :problemas-monitor2.png?280 }}  |  {{ :problemas-xrandr.png?280 }}  |
-|  ------ |  ------ |  ------ |
-|  Paso 1: Vaya a «Ajustes de monitor» en el menú «Preferencias».  |  Paso 2: Elija la resolución y la tasa de refresco en el desplegable.  |  Otra opción es usar el comando <code>xrandr</code>.  |
+<img src="/gecos-team/gecos-doc/wiki/images/problemas-monitor1.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/problemas-monitor2.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/problemas-xrandr.png" width="280" alt=" ">
+
+Paso 1: Vaya a «Ajustes de monitor» en el menú «Preferencias».
+
+Paso 2: Elija la resolución y la tasa de refresco en el desplegable.
+
+Otra opción es usar el comando <code>xrandr</code>.
 
 También es posible hacerlo con el comando <code>xrandr</code> desde la consola. Para ello debe indicar el monitor afectado y la nueva resolución, por ejemplo: <code><nowiki>xrandr --output default --mode 1024x768</nowiki></code>.
 # <a name="Problemas de red" />Problemas de red #
@@ -47,9 +55,12 @@ Para conocer el modelo de su tarjeta de red o wifi, puede usar el comando <code>
 
 A veces no existe **driver** en Linux para ciertas tarjetas inalámbricas. En estos casos se puede intentar instalar el driver <code>.inf</code> con la opción «Controladores para redes inalámbricas de Windows» del menú «Preferencias».
 
-|  {{ :problemas-ndis1.png?280 }}  |  {{ :problemas-ndis2.png?280 }}  |
-| ------ |  ------ |
-|  Paso 1: Presione «Instalar controlador nuevo».  |  Paso 2: Escoja el fichero <code>.inf</code> e instálelo.  |
+<img src="/gecos-team/gecos-doc/wiki/images/problemas-ndis1.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/problemas-ndis2.png" width="280" alt=" ">
+
+Paso 1: Presione «Instalar controlador nuevo».
+
+Paso 2: Escoja el fichero <code>.inf</code> e instálelo.
 
 Con este procedimiento la tarjeta ya debería ser reconocida por el sistema.
 # Comando ifconfig #
@@ -60,9 +71,15 @@ Si en su red esto debe hacerse a mano, vaya a «Preferencias» y «Conexiones de
 
 Si en su red se asignan las direcciones IP de manera automática, escoja «Automático (DHCP)».
 
-|  {{ :problemas-red1.png?280 }}  |  {{ :problemas-red2.png?280 }}  |  {{ :problemas-red3.png?280 }}  |
-|  ------ |  ------ | ------ |
-|  Conexiones de red.  |  Conexión configurada en modo manual. Debe rellenar la dirección IP y los DNS.  |  Modo automático por DHCP, no requiere introducir dirección IP o DNS.  |
+<img src="/gecos-team/gecos-doc/wiki/images/problemas-red1.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/problemas-red2.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/problemas-red3.png" width="280" alt=" ">
+
+Conexiones de red.
+
+Conexión configurada en modo manual. Debe rellenar la dirección IP y los DNS.
+
+Modo automático por DHCP, no requiere introducir dirección IP o DNS.  |
 
 Una vez hecho esto con los datos correctos, su equipo debería tener conexión.
 
@@ -82,10 +99,18 @@ Estas operaciones las puede realizar con la interfaz gráfica del «Administrado
 
 Con el **Administrador de tareas o Monitor del sistema** puede controlar los procesos del sistema de forma gráfica.
 
-|  {{ :problemas-rendimiento1.png?280 }}  |  {{ :problemas-rendimiento2.png?280 }}  |  {{ :problemas-rendimiento3.png?280 }}  |
-|  ------ | ------ | ------ |
-|  Paso 1: En el menú de aplicaciones, en «Herramientas del sistema», se encuentra el «Administrador de tareas».  |  Paso 2: Mostrará información sobre las aplicaciones (procesos) abiertos ahora mismo. Haciendo clic derecho puede detener, continuar, finalizar, matar y cambiar la prioridad.  |  Paso 3: Los niveles de prioridad son -10 (la más alta), -5, 0, 5 y 10 (la más baja).  |
-{{ ::cinnamon-monitordelsistema2.png?300|Monitor del sistema}}
+<img src="/gecos-team/gecos-doc/wiki/images/problemas-rendimiento1.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/problemas-rendimiento2.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/problemas-rendimiento3.png" width="280" alt=" ">
+
+Paso 1: En el menú de aplicaciones, en «Herramientas del sistema», se encuentra el «Administrador de tareas».
+
+Paso 2: Mostrará información sobre las aplicaciones (procesos) abiertos ahora mismo. Haciendo clic derecho puede detener, continuar, finalizar, matar y cambiar la prioridad. 
+
+Paso 3: Los niveles de prioridad son -10 (la más alta), -5, 0, 5 y 10 (la más baja).
+
+<img src="/gecos-team/gecos-doc/wiki/images/:cinnamon-monitordelsistema2.png" width="300" alt="Monitor del sistema">
+
 A continuación se explica qué significa cada opción:
 
   * **Detener:** para la ejecución del proceso (reanúdelo con la opción «Continuar»).
@@ -104,9 +129,9 @@ El **comando <code>kill</code>** sirve para enviar señales a procesos, entre el
 
 El ID del proceso puede averiguarlo con el comando <code>top</code> o con <code>ps ax | grep nombredeprograma</code>. Con la orden <code>killall nombredeprograma</code> o <code>killall -9 nombredeprograma</code> no necesitará el ID.
 # Comando top #
-||
-|  ------ |
-|{{ :cinnamon-top.png?300}}|
+
+<img src="/gecos-team/gecos-doc/wiki/images/cinnamon-top.png" width="300" alt="">
+
 El **comando <code>top</code>** muestra los procesos en ejecución, su consumo de procesador y memoria, el usuario que lo lanzó, su ID y otros datos de interés.
 
 Una vez dentro de <code>top</code> si presiona las siguientes teclas podrá realizar algunas funciones:
@@ -127,17 +152,21 @@ Si el volumen es demasiado bajo o alto, o está descompensado el estéreo, puede
 
 En el panel inferior dispone de un control de **volumen** con el que puede subir o bajar el volumen y también silenciarlo completamente. En «Configuración del sonido» puede acceder a más opciones, como el balance del **estéreo**.
 
-|  {{ :problemas-sonido1.png?280 }}  |  {{ :problemas-sonido2.png?280 }}  |  {{ :problemas-sonido3.png?280 }}  |
-| ------ | ------ | ------ |
-|  Control de volumen al 100%. En «Configuración del sonido» hay más opciones.  |  Puede balancear la salida de sonido para ajustar el estéreo.  |  Aquí puede comprobar las distintas salidas a izquierda y derecha.  |
+<img src="/gecos-team/gecos-doc/wiki/images/problemas-sonido1.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/problemas-sonido2.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/problemas-sonido3.png" width="280" alt=" ">
+
+Control de volumen al 100%. En «Configuración del sonido» hay más opciones.
+Puede balancear la salida de sonido para ajustar el estéreo.
+Aquí puede comprobar las distintas salidas a izquierda y derecha.
 
 # Selección de tarjeta #
 
 Si dispone de **varias tarjetas** de sonido, por ejemplo una interna o integrada y una externa USB, puede seleccionar cuál usar en cada momento desde la opción «Dispositivo de salida» del menú de sonido.
 
-|  {{:problemas-sonido4.png?280}}  |
-| ------ |
-|  Selección del «Dispositivo de salida». En\\ este caso sólo hay una opción disponible.  |
+<img src="/gecos-team/gecos-doc/wiki/images/problemas-sonido4.png" width="280" alt="">
+
+Selección del «Dispositivo de salida». En\\ este caso sólo hay una opción disponible.
 
 
 # <a name="Comandos para diagnóstico"/>Comandos para diagnóstico #

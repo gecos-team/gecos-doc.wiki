@@ -16,9 +16,8 @@ Los repositorios que GECOS trae por defecto son:
 | deb | [http://v2.gecos.guadalinex.org/gecos/](http://v2.gecos.guadalinex.org/gecos/) | v2 | main |
 # Asistente #
 
-||
-| ------------ |
-|  {{ :gecoscc:politicas:gecoscc-softwaresources.png?600px|}}  |
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/politicas/gecoscc-softwaresources.png" width="600" alt="px">
+  
 
 
 # Parámetros #

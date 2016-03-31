@@ -6,7 +6,8 @@ La política **Administradores locales** concede o revoca **privilegios de admin
 
 # Asistente #
 
-|  {{ :gecoscc:politicas:local_admin_users.png?600px|}}  |
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/politicas/local_admin_users.png" width="600" alt="px">
+  
 
 
 # Parámetros #

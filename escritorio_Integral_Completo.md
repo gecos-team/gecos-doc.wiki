@@ -7,19 +7,17 @@ El **manejo del escritorio Integral** es sencillo. Aquí aprenderá a usarlo y a
 # Identificación #
 
 Cuando arranque el ordenador y el sistema se inicie, le preguntará su nombre de usuario y contraseña. Estos datos se usan a modo de **identificación** para que solo la persona que los conozca pueda acceder.
-<table>
-    <tr>
-        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-login1.png" width="280" alt=""></td>
-        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-login2.png" width="280" alt=""></td>
-    </tr>
-    <tr>
-        <td>Paso 1: Introduzca su nombre de usuario.</td>
-        <td>Paso 2: Introduzca su contraseña.</td>
-    </tr>    
-</table>
+
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-login1.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-login2.png" width="280" alt=" ">
+
+Paso 1: Introduzca su nombre de usuario.  |  Paso 2: Introduzca su contraseña.  |
 
 # El escritorio #
+
+
 <img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-escritorio.png" width="300" alt="">
+
 El **escritorio Integral**, basado en Cinnamon, cuenta con los siguientes elementos: 
 
   * El **escritorio** en sí mismo que ocupa la mayor parte de la pantalla.
@@ -32,14 +30,10 @@ El **escritorio Integral**, basado en Cinnamon, cuenta con los siguientes elemen
     * **Izquierda**: el **[menú de aplicaciones](#Menú)**, botón de mostrar/ocultar escritorio y algunos lanzadores de aplicaciones (Mozilla Firefox, terminal, gestor de archivos).
     * **Centro**: la **barra de tareas**, donde se acumulan las aplicaciones abiertas.
     * **Derecha**: algunos **[iconos de aplicaciones](#Applets)** (notificaciones, idioma, red, volumen, batería y el reloj).
-<table>
-    <tr>
-        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-escritorio2.png" width="850" alt=""></td>
-    </tr>
-    <tr>
-        <td>Panel inferior del escritorio, con menú, lanzadores, barra de tareas y //applets//.</td>
-    </tr>    
-</table>
+
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-escritorio2.png" width="850" alt=" ">
+
+Panel inferior del escritorio, con menú, lanzadores, barra de tareas y //applets//.  
 
 Todo ello es **altamente configurable**, desde el fondo de escritorio, los temas de las ventanas, los iconos, las características del panel inferior (tamaño, alineación, bordes) como los //applets// que lo componen.
 
@@ -47,9 +41,9 @@ Todo ello es **altamente configurable**, desde el fondo de escritorio, los temas
 
 Los **atajos de teclado** permiten controlar ciertas funciones a través de la pulsación de teclas. Por defecto algunos atajos ya vienen definidos, pero se pueden configurar y añadir otros nuevos. A continuación se detallan algunos de los atajos de teclado que están disponibles y las funciones que realizan.
 
-||
-|--------- |
-|<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-atajos.png" width="60 0" alt="Configuración de atajos">|
+
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-atajos.png" width="300" alt=" Configuración de atajos">
+
 |  Atajo  |  Función  |
 |--------- |--------- |
 |  **Ctrl-C**  | Copiar |
@@ -76,27 +70,23 @@ Para modificar estos atajos o añadir otros nuevos, vaya al menú «Preferencias
 # <a name="Iconos o lanzadores"/>Iconos o lanzadores #
 
 Los **iconos o lanzadores** permiten abrir aplicaciones rápidamente. Puede crearlos de forma muy sencilla.
-<table>
-    <tr>
-        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-lanzador1.png" width="280" alt=""></td>
-        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-lanzador2.png" width="280" alt=""></td>
-        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-lanzador3.png" width="280" alt=""></td>
-    </tr>
-    <tr>
-        <td>Paso 1: Haga clic derecho sobre el escritorio. Escoja «Crear un nuevo lanzador aquí».</td>
-        <td>Paso 2: Rellene los datos para la aplicación que desee vincular al lanzador.</td>
-        <td>Otra opción es ir al menú de aplicaciones, hacer clic derecho y elegir «Añadir al escritorio».</td>
-    </tr>    
-</table>
-<table>
-    <tr>
-        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-lanzador4.png" width="280" alt=""></td>
-    </tr>
-    <tr>
-        <td>En ambos casos los lanzadores quedarán\\ agregados al escritorio.</td>
-    </tr>    
-</table>
+
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-lanzador1.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-lanzador2.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-lanzador3.png" width="280" alt=" ">
+
+Paso 1: Haga clic derecho sobre el escritorio. Escoja «Crear un nuevo lanzador aquí».   
+
+Paso 2: Rellene los datos para la aplicación que desee vincular al lanzador.  
+
+Otra opción es ir al menú de aplicaciones, hacer clic derecho y elegir «Añadir al escritorio». 
+
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-lanzador4.png" width="280" alt=" ">
+
+En ambos casos los lanzadores quedarán\\ agregados al escritorio.  
+
 # <a name="Menú" />Menú #
+
 
 <img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-menu.png" width="300" alt="">
 
@@ -117,7 +107,7 @@ Finalmente en la izquierda hay un **menú flotante** con accesos a Mozilla Firef
 
 # <a name="Navegacion"/>Navegación de carpetas #
 
-<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-archivos.png" width="300" alt="">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-archivos.png" width="280" alt="">
 
 Con el gestor de archivos **Nemo** podrá **navegar sus carpetas** y hacer operaciones con sus ficheros. Su directorio personal se encuentra en la ruta ''/home/nombredeusuario'' (siendo ''nombredeusuario'' el nombre que escogió durante la instalación). Dentro de este directorio, que se mostrará al abrir el gestor de archivos, existe una estructura de carpetas que puede servirle para organizar sus ficheros, aunque si no le gusta puede modificarla completamente.
 
@@ -128,18 +118,17 @@ Con el gestor de archivos **Nemo** podrá **navegar sus carpetas** y hacer opera
   * **Escritorio:** el lugar donde se guardan los iconos y lanzadores.
 
 Los contenidos de las carpetas se pueden explorar con distintas **vistas: iconos, lista o compacta**. Se puede escoger si mostrar ficheros ocultos o no. Y también en qué orden se muestran, ya sea alfabéticamente, por fecha de modificación, tamaño o tipo.
-<table>
-    <tr>
-        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-archivos2.png" width="280" alt=""></td>
-        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-archivos3.png" width="280" alt=""></td>
-        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-archivos4.png" width="280" alt=""></td>
-    </tr>
-    <tr>
-        <td>Vista de iconos.</td>
-        <td>Vista de lista.</td>
-        <td>Vista compacta.</td>
-    </tr>    
-</table>
+
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-archivos2.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-archivos3.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-archivos4.png" width="280" alt=" ">
+
+Vista de iconos.  
+
+Vista de lista.  
+
+Vista compacta. 
+
 
 # Personalización del escritorio #
 
@@ -148,58 +137,47 @@ La **personalización del escritorio** cubre tanto el fondo de escritorio como e
 # Fondos de pantalla #
 
 Cada versión del sistema incorpora unos **fondos de pantalla** de temática software libre, pero puede poner cualquier imagen que prefiera como fondo. 
-<table>
-    <tr>
-        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-fondo1.png" width="280" alt=""></td>
-        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-fondo2.png" width="280" alt=""></td>
-        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-fondo3.png" width="280" alt=""></td>
-    </tr>
-    <tr>
-        <td>Paso 1: Haga clic derecho sobre el escritorio y escoja «Cambiar el fondo del escritorio».</td>
-        <td>Paso 2: Elija una de las imágenes que aparecen o busque un fichero en su disco duro con el botón «Añadir».</td>
-        <td>Paso 3: Cuando lo haya escogido, pulse «Cerrar» y el fondo quedará configurado.</td>
-    </tr>    
-</table>
+
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-fondo1.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-fondo2.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-fondo3.png" width="280" alt=" ">
+
+Paso 1: Haga clic derecho sobre el escritorio y escoja «Cambiar el fondo del escritorio».   
+
+Paso 2: Elija una de las imágenes que aparecen o busque un fichero en su disco duro con el botón «Añadir».  
+
+Paso 3: Cuando lo haya escogido, pulse «Cerrar» y el fondo quedará configurado.  
 
 En el caso de que el fondo no tenga el tamaño adecuado a la pantalla, se podrá estirar para que ocupe todo, centrarlo o repetirlo en modo mosaico. Puede hacer que el fondo de pantalla sea únicamente un color liso escogiendo la opción «Llenar sólo con el color de fondo».
 
 # Temas #
 
 Los **temas** de escritorio permiten modificar el diseño de las ventanas, los iconos y otros elementos. 
-<table>
-    <tr>
-        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-fondo1.png" width="280" alt=""></td>
-        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-temas2.png" width="280" alt=""></td>
-        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-temas3.png" width="280" alt=""></td>
-    </tr>
-    <tr>
-        <td>Paso 1: Vaya al menú «Preferencias», «Configuración del sistema» y luego haga clic en el botón «Temas».</td>
-        <td>Paso 2: Escoja entre uno de los temas instalados.</td>
-        <td>Paso 3: O también puede ver los que están disponibles en la red.</td>
-    </tr>    
-</table>
-<table>
-    <tr>
-        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-temas4.png" width="280" alt=""></td>
-    </tr>
-    <tr>
-        <td>Paso 4: Finalmente en la pestaña «Otras\\ opciones» puede elegir estilo de controles,\\ iconos, bordes, puntero y más.</td>
-    </tr>    
-</table>
+
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-temas.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-temas2.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-temas3.png" width="280" alt=" ">
+
+Paso 1: Vaya al menú «Preferencias», «Configuración del sistema» y luego haga clic en el botón «Temas».  
+
+Paso 2: Escoja entre uno de los temas instalados.  
+
+Paso 3: O también puede ver los que están disponibles en la red. 
+
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-temas4.png" width="280" alt=" ">
+
+Paso 4: Finalmente en la pestaña «Otras\\ opciones» puede elegir estilo de controles,\\ iconos, bordes, puntero y más. 
 
 # Paneles #
 
 Por defecto, el escritorio trae un **panel** en la zona inferior de la pantalla. Puede configurar distintos aspectos de éste.
-<table>
-    <tr>
-        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-panel1.png" width="280" alt=""></td>
-        <td><img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-panel2.png" width="280" alt=""></td>
-    </tr>
-    <tr>
-        <td>Paso 1: Haciendo clic derecho sobre el\\ panel inferior puede acceder a su\\ configuración y agregar o quitar elementos.</td>
-        <td>Paso 2: Configuración del panel, ocultado\\ automático y su tamaño.</td>
-    </tr>    
-</table>
+
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-panel1.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-panel2.png" width="280" alt=" ">
+
+Paso 1: Haciendo clic derecho sobre el\\ panel inferior puede acceder a su\\ configuración y agregar o quitar elementos.  
+
+Paso 2: Configuración del panel, ocultado\\ automático y su tamaño. 
 
 # <a name="Applets"/>Applets #
 
@@ -207,23 +185,38 @@ Existe una gran variedad de //**applets**// o //**desklets**// que puede agregar
 
 Los //**applets**// se encuentran haciendo clic derecho sobre el panel inferior y luego en «Añadir applets al panel».
 
-|  {{ :desktops:cinnamon-gecos-applets.png?280 }}  |  {{ :desktops:cinnamon-gecos-applets2.png?280 }}  |  {{ :desktops:cinnamon-gecos-applets3.png?280 }}  |
-| --------- |--------- |--------- |
-|  Paso 1: Menú de //applets// disponibles.  |  Paso 2: También la posibilidad de descargar más de la red.  |  Paso 3: Cuando quiera eliminar un //applet// solo tiene que hacer clic derecho sobre él y elegir «Quitar este applet».  |
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-applets.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-applets2.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-applets3.png" width="280" alt=" ">
+
+Paso 1: Menú de //applets// disponibles.  
+
+Paso 2: También la posibilidad de descargar más de la red.  
+
+Paso 3: Cuando quiera eliminar un //applet// solo tiene que hacer clic derecho sobre él y elegir «Quitar este applet». 
 
 Los //**desklets**// se encuentran en el manú «Preferencias», «Configuración del sistema» y «Desklets».
 
-|  {{ :desktops:cinnamon-gecos-desklets.png?280 }}  |  {{ :desktops:cinnamon-gecos-desklets2.png?280 }}  |  {{ :desktops:cinnamon-gecos-desklets3.png?280 }}  |
-| --------- |
-|  Paso 1: Escoja uno de los //desklets// disponibles.  |  Paso 2: Opciones del //desklet// de reloj.  |  Paso 3: En la red puede encontrar muchos más.  |
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-desklets.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-desklets2.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-desklets3.png" width="280" alt=" ">
+
+Paso 1: Escoja uno de los //desklets// disponibles.  
+
+Paso 2: Opciones del //desklet// de reloj.  
+
+Paso 3: En la red puede encontrar muchos más. 
 
 # Apagado #
 
 Cuando necesite **apagar** su equipo, para hacerlo correctamente debe ir al menú «Salir» y elegir «Apagar».
 
-|  {{ :desktops:cinnamon-gecos-apagar1.png?280 }}  |  {{ :desktops:cinnamon-gecos-apagar2.png?280 }}  |
-| --------- |--------- |
-|  En el menú principal encontrará un\\ menú flotante a la izquierda\\ con un botón para «Salir».  |  Escoja la opción «Apagar» o deje\\ que se apague automáticamente\\ en los próximos 60 segundos.  |
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-apagar1.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-apagar2.png" width="280" alt=" ">
+
+En el menú principal encontrará un\\ menú flotante a la izquierda\\ con un botón para «Salir».  
+
+Escoja la opción «Apagar» o deje\\ que se apague automáticamente\\ en los próximos 60 segundos. 
 
 # Aplicaciones y componentes incluidos en Integral #
 
@@ -232,22 +225,28 @@ Las **aplicaciones y componentes incluidos en Integral** cubren lo más básico:
 
 Desde el menú **accesorios** podrá acceder al navegador de ficheros, la calculadora, un editor básico, la consola de comandos y un grabador de CD/DVD, entre otros:
 
-||
-|--------- |
-|{{ :desktops:cinnamon-gecos-accesorios.png?300|Menú «Accesorios»}}|
+
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-accesorios.png" width="300" alt="Menú «Accesorios»">
+
   * **Archivos:** se trata de un programa para **[navegar por sus carpetas](https://github.com/gecos-team/gecos-doc/wiki/escritorio_Integral#Navegacion)**, discos duros y cualquier dispositivo de almacenamiento. Puede mostrar los contenidos con distintas vistas (iconos, lista, compacta), hacer operaciones con sus archivos como copiar y pegar, etc.
   * **Capturar pantalla:** para tomar **instantáneas** de la pantalla.
   * **gedit:** un **editor** de texto plano.
   * **Terminal:** es una **consola** para introducir órdenes y comandos. Puede parecer compleja de usar pero los comandos básicos son sencillos.
 
-|  {{ :desktops:cinnamon-gecos-archivos.png?280 }}  |  {{ :desktops:cinnamon-gecos-gedit.png?280 }}  |  {{ :desktops:cinnamon-gecos-terminal.png?280 }}  |
---------- |--------- | --------- |
-|  El **gestor de archivos**, con él podrá trabajar con sus ficheros de manera visual.   |  El editor de texto plano **gedit**.  |  La **terminal** de comandos.  |
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-archivos.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-gedit.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-terminal.png" width="280" alt=" ">
+
+El **gestor de archivos**, con él podrá trabajar con sus ficheros de manera visual.   
+
+El editor de texto plano **gedit**.  
+
+La **terminal** de comandos. 
 
 # Gráficos #
-||
-|--------- |
-|{{ :desktops:cinnamon-gecos-graficos.png?300 Menú «Gráficos»}}|
+
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-graficos.png" width="300" alt=" Menú «Gráficos»">
+
 En el apartado **gráficos** encontrará:
 
   * **Visor de documentos:** útil para ver documentos **PDF** y PostScript entre otros.
@@ -258,14 +257,17 @@ Cuenta con software para navegar por **Internet**:
 
   * **Navegador web:** es la aplicación para **navegar por Internet**. Por defecto es Mozilla Firefox aunque hay otras opciones que puede instalar.
 
-|  {{ :desktops:cinnamon-gecos-internet.png?280 }}  |  {{ :desktops:cinnamon-gecos-firefox.png?280 }}  |
-|--------- |--------- |
-|  Menú «Internet».  |  Navegador web **Mozilla Firefox**.  |
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-internet.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-firefox.png" width="280" alt=" ">
+
+Menú «Internet».  
+
+Navegador web **Mozilla Firefox**. 
 
 # Oficina #
-||
-| --------- |
-|{{ :desktops:cinnamon-gecos-oficina.png?300 Menú «Oficina»}}|
+
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-oficina.png" width="300" alt=" Menú «Oficina»">
+
 En el apartado **oficina** encontrará:
 
   * **Visor de documentos**: útil para ver documentos **PDF** y PostScript entre otros.
@@ -277,9 +279,9 @@ En las **preferencias** puede escoger entre numerosas opciones de configuración
   * **Aplicaciones al inicio:** determina qué programas se **ejecutarán al iniciar** el sistema.
   * **Bluetooth:** configuración de las opciones de Bluetooth.
 
-  | |
-  | --------- |
- |{{ :desktops:cinnamon-gecos-preferencias.png?300 Menú «Preferencias»}}|
+
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-preferencias.png" width="300" alt=" Menú «Preferencias»">
+
 
   * **Color:** configuración de la **gestión de color** para cada dispositivo.
   * **Conexiones de red:** permite añadir, modificar y eliminar todo tipo de conexiones, ya sean cableadas, inalámbricas, banda ancha, VPN o DSL.
@@ -291,27 +293,45 @@ En las **preferencias** puede escoger entre numerosas opciones de configuración
   * **Región e idioma:** permite escoger el **idioma del sistema**, los formatos de fecha, hora, cifras, moneda y medidas, así como la distribución del teclado.
   * **Sonido:** configuración de la salida y entrada de sonido, y de los **efectos**.
 
-|  {{ :desktops:cinnamon-gecos-accesouniversal.png?280 }}  |  {{ :desktops:cinnamon-gecos-inicio.png?280 }}  |  {{ :desktops:cinnamon-gecos-color.png?280 }}  |
-|--------- |--------- |--------- |
-|  Configuración de [accesibilidad](https://github.com/gecos-team/gecos-doc/wiki/accesibilidad) en **acceso universal**.  |  **Aplicaciones al inicio**.  |  Gestión del **color** de los dispositivos.  |
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-accesouniversal.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-inicio.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-color.png" width="280" alt=" ">
 
-|  {{ :desktops:cinnamon-gecos-conexiones.png?280 }}  |  {{ :desktops:cinnamon-gecos-sistema.png?280 }}  |  {{ :desktops:cinnamon-gecos-energia.png?280 }}  |
-|--------- |--------- |--------- |
-|  Configuración de redes en **conexiones de red**.  |  La **configuración del sistema**.  |  Gestión de la **energía**.  |
+Configuración de [accesibilidad](https://github.com/gecos-team/gecos-doc/wiki/accesibilidad) en **acceso universal**.  
 
-|  {{ :desktops:cinnamon-gecos-pantalla.png?280 }}  |  {{ :desktops:cinnamon-gecos-proxy.png?280 }}  |  {{ :desktops:cinnamon-gecos-regiones.png?280 }}  |
-|--------- |--------- |--------- |
-|  Configuración de **pantallas**.  |  Opciones de **red**.  |  La **región e idioma** del sistema.  |
+**Aplicaciones al inicio**.  
 
-|  {{ :desktops:cinnamon-gecos-sonido.png?280 }}  |
-| --------- |
-|  Salida y entrada de **sonido**.  |
+Gestión del **color** de los dispositivos. 
+
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-conexiones.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-sistema.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-energia.png" width="280" alt=" ">
+
+Configuración de redes en **conexiones de red**.  
+
+La **configuración del sistema**.  
+
+Gestión de la **energía**. 
+
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-pantalla.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-proxy.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-regiones.png" width="280" alt=" ">
+
+Configuración de **pantallas**.  
+
+Opciones de **red**.  
+
+La **región e idioma** del sistema.  
+
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-sonido.png" width="280" alt=" ">
+
+Salida y entrada de **sonido**.  
 
 # Administración #
 
-||
-|--------- |
-|{{ :desktops:cinnamon-gecos-administracion.png?300 Menú «Administración»}}|
+
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-administracion.png" width="300" alt=" Menú «Administración»">
+
 En el menú **administración** encontrará herramientas para analizar y configurar su sistema:
 
   * **Creador de discos de arranque:** permite lanzar el sistema desde un **disquete**.
@@ -330,19 +350,31 @@ En el menú **administración** encontrará herramientas para analizar y configu
 
   * **Ventana de entrada:** puede personalizar la **pantalla de bienvenida** desde aquí, el mensaje, estilo, activar la entrada automática y más.
 
-|  {{ :desktops:cinnamon-gecos-creardiscos.png?280 }}  |  {{ :desktops:cinnamon-gecos-actualizaciones.png?280 }}  |  {{ :desktops:cinnamon-gecos-synaptic.png?280 }}  |
-| --------- |--------- |--------- |
-|  El **creador de discos de arranque**.  |  El instalador de **actualizaciones**.  |  El **gestor de paquetes Synaptic**.  |
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-creardiscos.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-actualizaciones.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-synaptic.png" width="280" alt=" ">
 
-|  {{ :desktops:cinnamon-gecos-monitor.png?280 }}  |  {{ :desktops:cinnamon-gecos-usuarios.png?280 }}  |  {{ :desktops:cinnamon-gecos-bienvenida.png?280 }}  |
-|--------- |--------- |--------- |
-|  **Monitor** de recursos.  |  Añada, elimine o modifique **usuarios y grupos**.  |  Configuración de la **ventana de entrada**.  |
+El **creador de discos de arranque**.  
+
+El instalador de **actualizaciones**.  
+
+El **gestor de paquetes Synaptic**. 
+
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-monitor.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-usuarios.png" width="280" alt=" ">
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-bienvenida.png" width="280" alt=" ">
+
+**Monitor** de recursos.  
+
+Añada, elimine o modifique **usuarios y grupos**.  
+
+Configuración de la **ventana de entrada**. 
 
 # Lugares #
 
-||
-|--------- |
-|{{ :desktops:cinnamon-gecos-lugares.png?300 Menú «Lugares»}}|
+
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-lugares.png" width="300" alt=" Menú «Lugares»">
+
 
 En el menú **lugares** hay accesos directos a distintas carpetas frecuentes.
 
@@ -356,14 +388,14 @@ En el menú **lugares** hay accesos directos a distintas carpetas frecuentes.
 
 En esta sección se muestran los **archivos recientes**, aquellos que haya abierto con alguna aplicación. Hay un botón para borrar la lista.
 
-|  {{:desktops:cinnamon-gecos-recientes.png?300 }}  |
-| --------- |
-|  Se muestran los archivos que se han usado\\ recientemente. Se puede limpiar\\ con «Borrar lista».  |
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-gecos-recientes.png" width="300" alt=" ">
+
+Se muestran los archivos que se han usado\\ recientemente. Se puede limpiar\\ con «Borrar lista». 
 
 # Editar el menú #
-||
-|--------- |
-|{{ :desktops:cinnamon-menueditor.png?300 Editor del menú}}|
+
+<img src="/gecos-team/gecos-doc/wiki/images/desktops/cinnamon-menueditor.png" width="300" alt=" Editor del menú">
+
 
 Es posible **editar el menú**, ocultando secciones, reordenándolas o añadiendo nuevas y también agregar más lanzadores de aplicaciones.
 

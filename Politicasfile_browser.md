@@ -6,9 +6,8 @@ La política **file_browser** permite configurar el **navegador de archivos**. P
 
 # Asistente #
 
-||
-|----|
-|  {{ :gecoscc:politicas:gecoscc-filebrowser.png?600px}}  |
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/politicas/gecoscc-filebrowser.png" width="600" alt="px">
+  
 
 
 # Parámetros #

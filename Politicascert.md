@@ -6,7 +6,8 @@ La política **Gestión de Certificados** permite la gestión de certificados di
 
 # Asistente #
 
-|  {{ :gecoscc:politicas:gecoscc-cert.png?600px|}}  |
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/politicas/gecoscc-cert.png" width="600" alt="px">
+  
 
 
 # Parámetros #
