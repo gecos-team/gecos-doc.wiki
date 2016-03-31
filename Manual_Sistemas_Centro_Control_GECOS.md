@@ -137,7 +137,7 @@ Para conseguir esto debemos asegurarnos de dos puntos fundamentales:
 - Los datos deben estar replicados en todas las pilas.
 
 
-<img src="/gecos-team/gecos-doc/wiki/images/gecoscc-sys:gecos_diagram1.png" width="500" alt="  Arquitectura HA">
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc-sys/gecos_diagram1.png" width="500" alt="  Arquitectura HA">
 
 
 Para conseguir esto vamos a utilizar las herramientas [KeepAlived](http://www.keepalived.org), [DRBD](http://www.drbd.org), [HaProxy](http://www.haproxy.org).
