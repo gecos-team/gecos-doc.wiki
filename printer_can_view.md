@@ -6,7 +6,7 @@ La política **Impresoras disponibles** permite configurar una o varias [impreso
 
 # Asistente #
 
-<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/políticas:gecoscc-printercanview.png" width="600" alt="px">
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/politicas/gecoscc-printercanview.png" width="600" alt="px">
  
 
 
