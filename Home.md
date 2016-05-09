@@ -81,7 +81,7 @@ Descargue el disco de instalación del puesto GECOS (en formato ***ISO***) y có
 [Instalación del puesto GECOS] (https://github.com/gecos-team/gecos-doc/wiki/indice) (última versión: 2.3)
 
 
-[Instalación del Centro de Control GECOS] (https://github.com/gecos-team/gecos-doc/wiki/Instalaci%C3%B3n_GECOSCC) (última versión 0.7.1)
+[Instalación del Centro de Control GECOS] (https://github.com/gecos-team/gecos-doc/wiki/Instalaci%C3%B3n_GECOSCC) (última versión 2.1.10)
 
 
 Para empezar a trabajar, arranque el servidor GECOS, inicie los puestos, y responda a las preguntas del asistente de primer arranque para conectar los puestos al servidor. Una vez conectados, toda la administración y control se puede realizar a distancia, desde un navegador web.
