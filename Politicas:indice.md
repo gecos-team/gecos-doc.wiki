@@ -149,7 +149,7 @@ A continuación se detallan las políticas y una descripción con las acciones q
 
 | Política                                                                      | Descripción                                                                                                                                                                 |
 |-------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **[printers](https://github.com/gecos-team/gecos-doc/wiki/printer_can_view)** | Establece para un puesto de trabajo, unidad organizativa o grupo la visibilidad de una **[impresora](https://github.com/gecos-team/gecos-doc/wiki/elementos#impresora)**. | |
+| **[printers](https://github.com/gecos-team/gecos-doc/wiki/Politicas:printer_can_view)** | Establece para un puesto de trabajo, unidad organizativa o grupo la visibilidad de una **[impresora](https://github.com/gecos-team/gecos-doc/wiki/elementos#impresora)**. | |
 
 # <a name="otras"/>Otras #
 
