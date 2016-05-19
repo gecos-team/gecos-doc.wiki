@@ -8,7 +8,7 @@ Con este **manual de GECOS Centro de Control** (GECOS CC) aprenderá a administr
 
 **GECOS** (acrónimo de **G**uadalinex **E**scritorio **CO**rporativo e**S**tándar) es una **infraestructura microinformática corporativa basada en software libre**.
 
-Se compone de un [sistema operativo y un numeroso catálogo de aplicaciones](https://github.com/gecos-team/gecos-doc/wiki/indice) -con licencia libre- para el puesto de trabajo, más un servidor capaz de controlar estos puestos remotamente desde una interfaz web centralizada llamada **GECOS Centro de Control**.
+Se compone de un [sistema operativo y un numeroso catálogo de aplicaciones](https://github.com/gecos-team/gecos-doc/wiki/documentacionGECOSv2) -con licencia libre- para el puesto de trabajo, más un servidor capaz de controlar estos puestos remotamente desde una interfaz web centralizada llamada **GECOS Centro de Control**.
 
 GECOS Centro de Control es un panel de control simplificado y orientado específicamente a la **gestión de un parque microinformático** típico. Aprovechando la potencia del gestor de despliegues Chef, pero eliminando su complejidad, GECOS Centro de Control hace que los procedimientos habituales de un administrador de microinformática sean intuitivos y eficaces.
 
