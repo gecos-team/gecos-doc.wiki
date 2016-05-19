@@ -115,15 +115,15 @@ Puede organizarlos a su vez en unidades organizativas y grupos conformando un á
 
 Las **políticas** son instrucciones y parámetros que se aplican a un puesto de trabajo (u otros elementos o grupos de ellos) para hacer que se comporten de una manera determinada. Están clasificadas en:
 
-  * **[Control de puestos](https://github.com/gecos-team/gecos-doc/wiki/politicasPoliticas#puestos)**: fondos de escritorio, operaciones con ficheros, usuarios y grupos, lanzamiento de scripts, sincronización de fecha y hora, etc.
-  * **[Control de usuarios](https://github.com/gecos-team/gecos-doc/wiki/politicasPoliticas#usuarios)**: modificación de menú, lanzadores, panel, navegador web y más.
-  * **[Control de software](https://github.com/gecos-team/gecos-doc/wiki/politicasPoliticas#software)**: actualizaciones automáticas, instalación y desinstalación de aplicaciones, configuraciones especiales y fuentes de software.
-  * **[Control de redes](https://github.com/gecos-team/gecos-doc/wiki/politicasPoliticas#redes)**: configuración de conexiones.
-  * **[Control de impresoras](https://github.com/gecos-team/gecos-doc/wiki/politicasPoliticas#impresoras)**: configuración de impresión.
-  * **[Visibilidad](https://github.com/gecos-team/gecos-doc/wiki/politicasPoliticas)**: control de la visibilidad de impresoras, repositorios, almacenamientos externos por otros elementos.
-  * **[Otras](https://github.com/gecos-team/gecos-doc/wiki/politicasPoliticas#otras)**: políticas usadas internamente por GECOS.
+  * **[Control de puestos](https://github.com/gecos-team/gecos-doc/wiki/Politicas:indice#puestos)**: fondos de escritorio, operaciones con ficheros, usuarios y grupos, lanzamiento de scripts, sincronización de fecha y hora, etc.
+  * **[Control de usuarios](https://github.com/gecos-team/gecos-doc/wiki/Politicas:indice#usuarios)**: modificación de menú, lanzadores, panel, navegador web y más.
+  * **[Control de software](https://github.com/gecos-team/gecos-doc/wiki/Politicas:indice#software)**: actualizaciones automáticas, instalación y desinstalación de aplicaciones, configuraciones especiales y fuentes de software.
+  * **[Control de redes](https://github.com/gecos-team/gecos-doc/wiki/Politicas:indice#redes)**: configuración de conexiones.
+  * **[Control de impresoras](https://github.com/gecos-team/gecos-doc/wiki/Politicas:indice#impresoras)**: configuración de impresión.
+  * **[Visibilidad](https://github.com/gecos-team/gecos-doc/wiki/Politicas:indice)**: control de la visibilidad de impresoras, repositorios, almacenamientos externos por otros elementos.
+  * **[Otras](https://github.com/gecos-team/gecos-doc/wiki/Politicas:indice#otras)**: políticas usadas internamente por GECOS.
 
-GECOS es software libre. Usted puede desarrollar nuevas políticas o adaptar las existentes. Durante la gestión de su parque informático con GECOS Centro de Control se encontrará con una serie de [conceptos](https://github.com/gecos-team/gecos-doc/wiki/politicasPoliticas#Conceptos) que conviene conocer. ([Seguir leyendo...](https://github.com/gecos-team/gecos-doc/wiki/politicasPoliticas))
+GECOS es software libre. Usted puede desarrollar nuevas políticas o adaptar las existentes. Durante la gestión de su parque informático con GECOS Centro de Control se encontrará con una serie de [conceptos](https://github.com/gecos-team/gecos-doc/wiki/Politicas:indice#Conceptos) que conviene conocer. ([Seguir leyendo...](https://github.com/gecos-team/gecos-doc/wiki/Politicas:indice))
 
 # Eventos y cola #
 
