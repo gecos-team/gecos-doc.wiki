@@ -88,7 +88,7 @@ A continuación se detallan las políticas y una descripción con las acciones q
 
 | Política  | Descripción |
 |-----------|-------------|
-| **[Date/Time_Manager](https://github.com/gecos-team/gecos-doc/wiki/politicasAdministracion)**    | **Sincroniza** la fecha y hora con un servidor de tiempo NTP. |                      |
+| **[Date/Time_Manager](https://github.com/gecos-team/gecos-doc/wiki/Politicas:tz_date)**    | **Sincroniza** la fecha y hora con un servidor de tiempo NTP. |                      |
 | **[Scripts_Launcher](https://github.com/gecos-team/gecos-doc/wiki/politicasScripts_launch)**     | Establece el **lanzamiento de scripts** durante el arranque o apagado del sistema. | |
 | **[local_users](https://github.com/gecos-team/gecos-doc/wiki/politicasUsuarios)**                | Hace operaciones con **usuarios** locales. |                                         |
 | **[local_files](https://github.com/gecos-team/gecos-doc/wiki/politicasLocalFile)**               | Hace operaciones con **ficheros** locales. |                                         |
