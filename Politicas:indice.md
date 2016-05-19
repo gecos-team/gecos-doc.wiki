@@ -133,15 +133,15 @@ A continuación se detallan las políticas y una descripción con las acciones q
 | **[package](https://github.com/gecos-team/gecos-doc/wiki/Politicas:package)**                  |  Instala o desinstala **paquetes** de software. |                                                                                                                                          |
 | **[package_profile](https://github.com/gecos-team/gecos-doc/wiki/Politicas:package_profile)**   | Instala o desinstala **paquetes** de software. |                                                                                                                                           |
 | **[app_config](https://github.com/gecos-team/gecos-doc/wiki/Politicas:app_config)**             | Establece **configuraciones especiales** para determinadas aplicaciones. |                                                                                                                 |
-| **[available_repositories](https://github.com/gecos-team/gecos-doc/wiki/repository_can_view)** | Establece para un puesto de trabajo, unidad organizativa o grupo la visibilidad de un **[repositorio de software](https://github.com/gecos-team/gecos-doc/wiki/elementos#Repositorio)**. | |
+| **[available_repositories](https://github.com/gecos-team/gecos-doc/wiki/Politicas:repository_can_view)** | Establece para un puesto de trabajo, unidad organizativa o grupo la visibilidad de un **[repositorio de software](https://github.com/gecos-team/gecos-doc/wiki/elementos#Repositorio)**. | |
 
 # <a name="redes"/>Control de redes #
 
 | Política                                                                             | Descripción                                        |
 |--------------------------------------------------------------------------------------|----------------------------------------------------|
-| **[network](https://github.com/gecos-team/gecos-doc/wiki/politicasnetwork)**         | Configura las **conexiones de red**. |             |
-| **[forticlientvpn](https://github.com/gecos-team/gecos-doc/wiki/forticlientvpn)**    | Configura una **conexión VPN**. |                  |
-| **[mobile_broadband](https://github.com/gecos-team/gecos-doc/wiki/mobile_broadband)** | Configura una **conexión de banda ancha móvil**. | |
+| **[network](https://github.com/gecos-team/gecos-doc/wiki/Politicas:network)**         | Configura las **conexiones de red**. |             |
+| **[forticlientvpn](https://github.com/gecos-team/gecos-doc/wiki/Politicas:forticlientvpn)**    | Configura una **conexión VPN**. |                  |
+| **[mobile_broadband](https://github.com/gecos-team/gecos-doc/wiki/Politicas:mobile_broadband)** | Configura una **conexión de banda ancha móvil**. | |
 |                                                                                      |                                                    |
 |                                                                                      |                                                    |
 
