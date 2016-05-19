@@ -89,15 +89,15 @@ A continuación se detallan las políticas y una descripción con las acciones q
 | Política  | Descripción |
 |-----------|-------------|
 | **[Date/Time_Manager](https://github.com/gecos-team/gecos-doc/wiki/Politicas:tz_date)**    | **Sincroniza** la fecha y hora con un servidor de tiempo NTP. |                      |
-| **[Scripts_Launcher](https://github.com/gecos-team/gecos-doc/wiki/politicasScripts_launch)**     | Establece el **lanzamiento de scripts** durante el arranque o apagado del sistema. | |
-| **[local_users](https://github.com/gecos-team/gecos-doc/wiki/politicasUsuarios)**                | Hace operaciones con **usuarios** locales. |                                         |
-| **[local_files](https://github.com/gecos-team/gecos-doc/wiki/politicasLocalFile)**               | Hace operaciones con **ficheros** locales. |                                         |
-| **[auto_updates](https://github.com/gecos-team/gecos-doc/wiki/politicasauto_updates)**           | Proporciona **actualizaciones automáticas** en el equipo indicado. |                 |
-| **[local_groups](https://github.com/gecos-team/gecos-doc/wiki/Politicaslocal_groups)**           | Hace operaciones con **grupos** locales. |                                           |
-| **[power_conf](https://github.com/gecos-team/gecos-doc/wiki/Politicaspower_conf)**               | Establece la **frecuencia** de la CPU y el apagado automático. |                     |
-| **[local_admin_users](https://github.com/gecos-team/gecos-doc/wiki/Politicaslocal_admin_users)** | Da **privilegios de administrador** a los usuarios indicados. |                      |
-| **[remote_shutdown](https://github.com/gecos-team/gecos-doc/wiki/Politicasremote_shutdown)**     | Permite el **apagado remoto** al equipo indicado. |                                  |
-| **[cert](https://github.com/gecos-team/gecos-doc/wiki/Politicascert)**                           | Permite la **gestión de certificados digitales** al equipo indicado. |               |
+| **[Scripts_Launcher](https://github.com/gecos-team/gecos-doc/wiki/Politicas:scripts_launcher)**     | Establece el **lanzamiento de scripts** durante el arranque o apagado del sistema. | |
+| **[local_users](https://github.com/gecos-team/gecos-doc/wiki/Politicas:users)**                | Hace operaciones con **usuarios** locales. |                                         |
+| **[local_files](https://github.com/gecos-team/gecos-doc/wiki/Politicas:local_files)**               | Hace operaciones con **ficheros** locales. |                                         |
+| **[auto_updates](https://github.com/gecos-team/gecos-doc/wiki/Politicas:auto_updates)**           | Proporciona **actualizaciones automáticas** en el equipo indicado. |                 |
+| **[local_groups](https://github.com/gecos-team/gecos-doc/wiki/Politicas:local_groups)**           | Hace operaciones con **grupos** locales. |                                           |
+| **[power_conf](https://github.com/gecos-team/gecos-doc/wiki/Politicas:power_conf)**               | Establece la **frecuencia** de la CPU y el apagado automático. |                     |
+| **[local_admin_users](https://github.com/gecos-team/gecos-doc/wiki/Politicas:local_admin_users)** | Da **privilegios de administrador** a los usuarios indicados. |                      |
+| **[remote_shutdown](https://github.com/gecos-team/gecos-doc/wiki/Politicas:remote_shutdown)**     | Permite el **apagado remoto** al equipo indicado. |                                  |
+| **[cert](https://github.com/gecos-team/gecos-doc/wiki/Politicas:cert)**                           | Permite la **gestión de certificados digitales** al equipo indicado. |               |
 
 
 
