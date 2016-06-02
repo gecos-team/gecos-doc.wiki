@@ -1,4 +1,4 @@
-== Lista de comprobación de requisitos para GECOS V2 versión lite ==
+== Lista de comprobación de requisitos para GECOS V3 versión lite ==
 
 
 
