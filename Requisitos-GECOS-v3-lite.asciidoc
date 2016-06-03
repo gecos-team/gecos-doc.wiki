@@ -103,6 +103,7 @@
 ** ¿Está funcionando el agente para administrar remotamente el equipo? 
 ** ¿Se puede controlar la sesión del usuario a distancia?  
 ** ¿Se pueden sincronizar los documentos del usuario con un almacén central? 
+** ¿Se puede hacer una captura de pantalla?
 
 === Aspecto  ===
 ** ¿Está personalizada la pantalla de arranque una vez instalada la distribución?  
