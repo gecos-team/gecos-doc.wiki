@@ -30,7 +30,8 @@
 ** ¿El menú muestra la descripción y el nombre de cada programa ? 
 ** ¿Hay elementos superfluos en el menú? 
 ** ¿Hay alguna aplicación en el menú que no llegue a arrancar correctamente o produzca mensajes de error? 
-** ¿Aparece automáticamente el Asistente de Primer Arranque (First Boot)?
+** ¿Aparece automáticamente el Asistente de Configuración GECOS (GCA)?
+** El usuario puede desactivar el arranque automático del GCA para sucesivos reinicios?
 
 === Aplicaciones === 
 ** Están instaladas las aplicaciones de base? (editor básico, navegador web, terminal) 
