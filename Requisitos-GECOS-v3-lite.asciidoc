@@ -23,7 +23,7 @@
 
 === Escritorio ===
 ** ¿Aparece correctamente el fondo de pantalla? 
-** ¿Aparece el diálogo de Primer Login? 
+** ¿Aparece el diálogo del Asistente de Configuración? 
 ** ¿Se identifica un portátil, mostrando los iconos de gestión de energía? 
 ** ¿Hay una manera clara de apagar el ordenador? 
 ** ¿Hay iconos para las tareas más importantes ? 
