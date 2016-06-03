@@ -39,8 +39,8 @@
 ** ¿Funciona la red...  
 *** Cableada? 
 *** Con WIFI?  
-*** Con modem 3G?  
-** Funciona la seguridad WEP, WPA y 802.x? 
+*** Con modem 3G/4G?  
+** Funciona la seguridad WEP, WPA2 y 802.x? 
 ** ¿Están asignados correctamente los tipos MIME en nautilus y en el navegador de Internet?  
 ** ¿Se pueden reproducir todos los formatos de audio y video ?  
 *** Audio:  
