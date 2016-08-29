@@ -1,4 +1,4 @@
- * [Manual del Centro de Control](https://github.com/gecos-team/gecos-doc/wiki/:gecoscc:indice)  
+ * [Manual del Centro de Control](https://github.com/gecos-team/gecos-doc/wiki/Gecoscc:indice)  
  * [Manual de usuario del puesto](https://github.com/gecos-team/gecos-doc/wiki/manualUsuario) 
     * [Escritorio Integral](https://github.com/gecos-team/gecos-doc/wiki/escritorio_Integral) 
     * [Escritorio Lite](https://github.com/gecos-team/gecos-doc/wiki/escritorio_Lite)
