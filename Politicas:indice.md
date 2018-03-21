@@ -1,3 +1,4 @@
+
 # Políticas #
 
 Las **políticas** son instrucciones y parámetros que se aplican a un puesto de trabajo (u otros elementos o grupos de ellos) para hacer que se comporten de una manera determinada. GECOS Centro de Control incluye políticas de uso frecuente que pueden ampliarse cuando sea necesario y que permiten:
@@ -15,12 +16,6 @@ GECOS es software libre. Usted puede desarrollar nuevas políticas o adaptar las
 
 Además del término **política** definido anteriormente, durante la gestión de su parque informático con GECOS Centro de Control se encontrará con una serie de **conceptos** que conviene conocer. A continuación se explican los más importantes.
 
-<style type="text/css">
-.tg  {border-collapse:collapse;border-spacing:0;}
-.tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
-.tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
-.tg .tg-yw4l{vertical-align:top}
-</style>
 <table class="tg">
   <tr>
     <th class="tg-yw4l">Nodo (Workstation)</th>
@@ -49,19 +44,13 @@ Además del término **política** definido anteriormente, durante la gestión d
 </table>
 
 # Políticas disponibles #
-<WRAP right round info 40%>
-Si está haciendo pruebas y desea aplicar inmediatamente las políticas a un puesto de trabajo, puede hacerlo desde la consola de ese puesto con el comando: ''sudo chef-client''
-</WRAP>
+
+**Si está haciendo pruebas y desea aplicar inmediatamente las políticas a un puesto de trabajo, puede hacerlo desde la consola de ese puesto con el comando: ''sudo chef-client''
+
 Las **políticas disponibles** sirven para controlar puestos, usuarios, grupos, unidades organizativas, impresoras, almacenamientos remotos y configuraciones de software. Cada pocos minutos, los puestos de trabajo preguntan al servidor qué políticas deben ser aplicadas y las ejecutan.
 
 Los **puestos de trabajo tienen prioridad sobre los grupos** y unidades organizativas. Una política puede aplicarse a un grupo y también a uno de sus puestos de trabajo, pero si se han configurado con parámetros distintos se aplicarán los del puesto. En el caso de que sean listas de parámetros, se fusionarán ambas.
 
-<style type="text/css">
-.tg  {border-collapse:collapse;border-spacing:0;}
-.tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
-.tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
-.tg .tg-yw4l{vertical-align:top}
-</style>
 <table class="tg">
   <tr>
     <th class="tg-031e"><img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-politicas.png" width="280" alt=" ">
@@ -80,9 +69,7 @@ Los **puestos de trabajo tienen prioridad sobre los grupos** y unidades organiza
 
 A continuación se detallan las políticas y una descripción con las acciones que realizan. Puede encontrar información adicional sobre cómo usarlas en la página de cada política.
 
-<WRAP center round important 90%>
 **Aplicar una política a un puesto de trabajo hace que se comporte de una manera determinada. Dejar de aplicar esa política, no lo devuelve a su estado anterior.** Por ejemplo, si aplica a un puesto de trabajo una política que instala cierto software, se controlará que sigue instalado cada vez que ejecute su «Lista de ejecución» o Runlist. Si elimina esta política de este puesto de trabajo, el software seguirá instalado, aunque dejará de supervisarse su estado. Si se desea desinstalar el software, tendría que usar una política específica para ello. 
-</WRAP>
 
 # <a name="puestos"/>Control de puestos #
 
@@ -91,7 +78,7 @@ A continuación se detallan las políticas y una descripción con las acciones q
 | **[Date/Time_Manager](https://github.com/gecos-team/gecos-doc/wiki/Politicas:tz_date)**    | **Sincroniza** la fecha y hora con un servidor de tiempo NTP. |                      |
 | **[Scripts_Launcher](https://github.com/gecos-team/gecos-doc/wiki/Politicas:scripts_launcher)**     | Establece el **lanzamiento de scripts** durante el arranque o apagado del sistema. | |
 | **[local_users](https://github.com/gecos-team/gecos-doc/wiki/Politicas:users)**                | Hace operaciones con **usuarios** locales. |                                         |
-| **[local_files](https://github.com/gecos-team/gecos-doc/wiki/Politicas:local_files)**               | Hace operaciones con **ficheros** locales. |                                         |
+| **[local_file](https://github.com/gecos-team/gecos-doc/wiki/Politicas:local_file)**               | Hace operaciones con **ficheros** locales. |                                         |
 | **[auto_updates](https://github.com/gecos-team/gecos-doc/wiki/Politicas:auto_updates)**           | Proporciona **actualizaciones automáticas** en el equipo indicado. |                 |
 | **[local_groups](https://github.com/gecos-team/gecos-doc/wiki/Politicas:local_groups)**           | Hace operaciones con **grupos** locales. |                                           |
 | **[power_conf](https://github.com/gecos-team/gecos-doc/wiki/Politicas:power_conf)**               | Establece la **frecuencia** de la CPU y el apagado automático. |                     |
