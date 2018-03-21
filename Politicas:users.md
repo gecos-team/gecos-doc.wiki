@@ -37,7 +37,7 @@ Pulse **+** e introduzca los siguientes datos:
 
   * Acción: create
   * Usuario: usuariotest
-  * Contraseña: $1$0tc9MAtN$xy8gXurMYIelfLVlq162N.
+  * Contraseña: 1234
   * Nombre Completo: Usuario de prueba 
   * Grupo: usuariotest
 
