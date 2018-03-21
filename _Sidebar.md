@@ -7,4 +7,4 @@
 
 * [Manual de sistemas](https://github.com/gecos-team/gecos-doc/wiki/Gecoscc:sistemas)
 
-* [Manual de desarrollo](https://github.com/gecos-team/gecos-doc/wiki/Manual_Desarrollo)
+* [Manual de desarrollo](https://github.com/gecos-team/gecos-doc/wiki/Gecoscc:desarrollo)
