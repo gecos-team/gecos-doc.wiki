@@ -8,7 +8,7 @@ La instalación inicial de un puesto GECOS agrega automáticamente un gestor de 
 
 # Asistente #
 
-<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/politicas/gecoscc-power.png" width="600" alt="px">
+<img src="/gecos-team/gecos-doc/wiki/images/gecoscc/politicas/gecoscc-boot_lock.png" width="600" alt="px">
   
 
 
@@ -27,16 +27,17 @@ Se deja de vigilar el menú de arranque, por lo que puede cambiarse manualmente 
 
 # Ejemplo #
 
-Fije el **CPU frequency governor** a **powersave**
+Marque la casilla *¿Bloquear el menú de inicio?*, 
 
 Rellene los datos:
 
-  * Hora: 12
-  * Minuto: 00
+  * Usuario de desbloqueo: test
+  * Clave de desbloqueo: 1234
 
 
 Pulse **Guardar**. Encole los cambios.
 
-Vaya al puesto de trabajo y espere a que se actualice. Abra un terminal de comandos y teclee **cpufreq-info**. Compruebe que ahora la política de consumo de energía de la CPU (**current policy**) ha cambiado a **powersave**.
+Vaya al puesto de trabajo y espere a que se actualice. 
 
-Compruebe que a las 12:00 el equipo se apaga automáticamente.
+Reinicie el puesto y antes de que el sistema operativo arranque, pulse ESCAPE para ver las opciones del menú de arranque. Intente cambiarlas y compruebe que no puede sin proporcionar las credenciales que indicó en la política.
+
