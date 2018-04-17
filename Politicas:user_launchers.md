@@ -11,9 +11,9 @@ La política **User_Launchers** permite establecer **lanzadores de aplicaciones*
 
 
 # Parámetros #
-<WRAP right round info 30%>
-Políticas relacionadas: [desktop_control](https://github.com/gecos-team/gecos-doc/wiki/Politicasdesktop_control) y [desktop_menu](https://github.com/gecos-team/gecos-doc/wiki/Politicasdesktop_menu)
-</WRAP>
+
+# Políticas relacionadas #
+ [desktop_control](https://github.com/gecos-team/gecos-doc/wiki/Politicas:desktop_control) y [desktop_menu](https://github.com/gecos-team/gecos-doc/wiki/Politicas:desktop_menu)
 
 |  Parámetro  | Descripción |
 | ---- | ---- |
