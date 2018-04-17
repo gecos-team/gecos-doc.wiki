@@ -2,7 +2,7 @@
 
 # Mimetypes #
 
-La política **Mimetypes** se utiliza para asignar aplicaciones a tipos de fichero, según su tipo _MIME_.
+La política **Mimetypes** se utiliza para asignar aplicaciones a tipos de fichero, según su tipo  [_MIME_](https://es.wikipedia.org/wiki/Multipurpose_Internet_Mail_Extensions).
 
 # Asistente #
 
