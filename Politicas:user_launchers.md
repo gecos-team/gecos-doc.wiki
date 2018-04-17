@@ -12,14 +12,16 @@ La política **User_Launchers** permite establecer **lanzadores de aplicaciones*
 
 # Parámetros #
 
-# Políticas relacionadas #
- [desktop_control](https://github.com/gecos-team/gecos-doc/wiki/Politicas:desktop_control) y [desktop_menu](https://github.com/gecos-team/gecos-doc/wiki/Politicas:desktop_menu)
-
 |  Parámetro  | Descripción |
 | ---- | ---- |
 |  **Acceso directo**  | Nombres de los ficheros de tipo ''.desktop'' (incluyendo dicha extensión) de las aplicaciones a colocar en el escritorio. |
 
 Puede añadir tantos como desee.
+
+# Políticas relacionadas #
+ [desktop_control](https://github.com/gecos-team/gecos-doc/wiki/Politicas:desktop_control) y [desktop_menu](https://github.com/gecos-team/gecos-doc/wiki/Politicas:desktop_menu)
+
+
 # Implicaciones de retirar la política #
 
 Se deja de vigilar que los lanzadores indicados en la política estén en el escritorio pero no se eliminan.
