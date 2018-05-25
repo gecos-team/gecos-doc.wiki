@@ -150,6 +150,52 @@ Estas **otras políticas** son utilizadas durante la configuración del puesto d
 | **sssd**            | Configura el **SSSD**. |                                 |
 | **system_services** | Arranca **servicios** del sistema. |                     |
 
+
+# <a name="expansion_variables"/>Expansión de variables #
+
+En ciertos campos de algunas políticas, se pueden introducir variables que cuyo valor será alterado durante la ejecución de la política. Como ejemplo de esto, imagine que tiene un usuario con los siguientes datos:
+* Nombre: Pepe
+* Apellidos: Perez Gonzalez
+* Nombre de usuario: pperez
+* Email: p.perez.gonzalez@organizacion.com
+
+Ese usuario trabaja en un puesto llamado: pccontabilidad001.
+
+Dado este usuario, usted podría utilizar la variable de expasión %user% y su valor se sustituiría por "pperez". O podría utilizar %email% y su valor se sutituiría por "p.perez.gonzalez@organizacion.com".
+
+Las variables de expasión que existen actualmente son:
+
+
+| Variable            | Descripción                                                | Ejemplo                           |
+|---------------------|------------------------------------------------------------|-----------------------------------|
+| **%user%**          | Nombre de usuario.                                         | pperez                            |
+| **%firstName%**     | Nombre propio del usuario.                                 | Pepe                              |
+| **%lastName%**      | Apellidos del usuario.                                     | Perez Gonzalez                    |
+| **%email%**         | Email del usuario.                                         | p.perez.gonzalez@organizacion.com |
+| **%emailUser%**     | Parte de la dirección de email que corresponde al usuario. | p.perez.gonzalez                  |
+| **%emailDomain%**   | Parte de la dirección de email que corresponde al dominio. | organizacion.com                  |
+| **%station%**       | Nombre del puesto de trabajo.                              | pccontabilidad001                 |
+
+Además, pueden usarse las variables de entorno como variables de expansión. Por motivos de seguridad sólo pueden usarse las siguientes variables de entorno:
+
+
+| Variable            | Ejemplo                                                                |
+|---------------------|------------------------------------------------------------------------|
+| **%TERM%**          | xterm-256color                                                         |
+| **%LS_COLORS%**     | rs=0:di=01                                                             |
+| **%PATH%**          | /usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin |
+| **%LANG%**          | es_ES.UTF-8                                                            |
+| **%HOME%**          | /root                                                                  |
+| **%MAIL%**          | /var/mail/root                                                         |
+| **%LOGNAME%**       | root                                                                   |
+| **%USERNAME%**      | root                                                                   |
+| **%SUDO_USER%**     | root                                                                   |
+| **%SUDO_UID%**      | 0                                                                      |
+| **%SUDO_GID%**      | 0                                                                      |
+| **%SHELL%**         | /bin/bash                                                              |
+
+
+
 # <a name="ejecutar"/>Ejecutar cambios #
 
 <img src="/gecos-team/gecos-doc/wiki/images/gecoscc/gecoscc-cola.png" width="300" alt="">
