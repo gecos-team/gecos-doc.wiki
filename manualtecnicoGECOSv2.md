@@ -60,22 +60,22 @@ A continuación se detalla cómo sería el proceso en otros programas de grabaci
 
 Una vez haya creado el DVD, insértelo en su ordenador, reinicie y espere a que arranque.
 
-<WRAP center round info 90%>
+
 **¿Cómo arrancar desde el DVD?**
 
 Si su ordenador no arranca automáticamente desde el lector de DVD, deberá activar esta opción en la **BIOS**. Para ello, encienda su ordenador y en la primera pantalla en negro que aparece antes de arrancar el sistema operativo, debería indicarle qué tecla debe presionar para acceder a la BIOS. Normalmente es la tecla **Suprimir**, **F2** o **F9** (sino lo indica, consulte el manual de su ordenador). Debe ser rápido, presiónela y accederá a un menú. Una vez dentro de la BIOS, busque la opción **Secuencia de arranque**, **Boot Options** o similar y ponga la unidad de DVD en primer lugar. Guarde los cambios que ha realizado, reinicie e introduzca el DVD en la unidad lectora. En unos instantes debería aparecer un menú con las opciones «**Probar**» e «**Instalar**». Escoja la que prefiera.
-</WRAP>
+
 
 # <a name="opcion_2grabacion_en_una_memoria_usb" />Opción 2: Grabación en una memoria USB #
-<WRAP right round info 40%>
+
 No basta con arrastrar el fichero <code>.iso</code> a la memoria USB, debe hacer una **copia byte a byte** con un programa especial.
-</WRAP>
+
 La otra opción es **grabar en una memoria USB** el fichero ''.iso'' descargado. Su pendrive debe tener suficiente capacidad de almacenamiento y su ordenador debe poder arrancar desde USB, sino no le servirá (vea más abajo cómo saber si su ordenador tiene esta funcionalidad). Necesitará hacer una **copia byte a byte** en el dispositivo.
 
 Tenga cuidado, el **contenido de la memoria USB será borrado** de manera irrecuperable. A la hora de seleccionar el dispositivo en el que hará la grabación, **asegúrese de que ha escogido la memoria USB y no otro**.
-<WRAP right round important 40%>
-Cualquier **dato** que haya en la memoria USB será **eliminado**.
-</WRAP>
+
+**Cualquier **dato** que haya en la memoria USB será **eliminado**.**
+
 Si se encuentra en Windows, puede usar uno de los siguientes programas:
   * [Universal USB Installer](http://www.pendrivelinux.com/universal-usb-installer-easy-as-1-2-3/)
   * [UNetbootin](http://unetbootin.sourceforge.net)
@@ -97,17 +97,17 @@ Paso 3:  La creación de la memoria USB ha acabado. Puede escoger entre reinicia
 
 Una vez haya creado la memoria USB, insértela en su ordenador, reinicie y espere a que arranque.
 
-<WRAP center round info 90%>
+
 **¿Cómo saber si el ordenador es capaz de arrancar por USB?**
 
 Para averiguar si su ordenador tiene la capacidad de arrancar desde USB, deberá entrar en la BIOS (explicado en la sección «[¿Cómo arrancar desde DVD?](#opcion_1grabacion_en_un_dv)»). Si en las opciones de arranque aparece USB, es que su ordenador puede hacerlo. Dele prioridad en la lista al puerto USB y deje la unidad de DVD y disco duro más abajo. Cuando haya acabado de instalar el sistema operativo, si lo desea debería volver a entrar en la BIOS para dejar la secuencia de arranque como estaba.
-</WRAP>
 
-<WRAP center round info 90%>
+
+
 **¿Cómo arrancar por USB?**
 
 Una vez haya activado el arranque por USB en el paso anterior y disponga de la memoria USB creada, insértela en el puerto USB y reinicie el ordenador. En unos instantes debería aparecer un menú con las opciones «**Probar**» e «**Instalar**». Escoja la que prefiera.
-</WRAP>
+
 
 # Instalación de GECOS #
 
@@ -115,13 +115,13 @@ La **instalación de GECOS** es sencilla, un asistente le guiará a través de t
 
 Para iniciar el proceso de instalación, inserte el [DVD o memoria USB](https://github.com/gecos-team/gecos-doc/wiki/opcion_1grabacion_en_un_dvd) que ha creado y reinicie el equipo. En unos instantes aparecerá el asistente, siga los pasos que se le indiquen.
 
-<WRAP center round tip 90%>
+
 Si es un portátil, enchúfelo a la corriente para evitar que se quede sin **batería**.
 
 Debe disponer de **suficiente espacio** en el disco duro.
 
-Si quiere descargar **actualizaciones** en la instalación necesitará acceso a Internet.
-</WRAP>
+Si quieren descargar **actualizaciones** en la instalación necesitará acceso a Internet.
+
 
 Cuando haya acabado la instalación, se reiniciará el equipo y aparecerá una pantalla de bienvenida solicitando que introduzca su nombre de usuario y contraseña. Si seleccionó «inicio automático» durante la instalación, se mostrará el escritorio directamente.
 
@@ -141,9 +141,9 @@ Paso 2: Verificación de que dispone de espacio, corriente e Internet. Puede mar
 
 Paso 3: Escoja entre «Borrar disco e instalar GECOS» (¡cuidado! esto borrará todo lo que haya en el disco duro) o «Más opciones» (lo que sería un particionado personalizado). Explicaremos el particionado personalizado.  
 
-<WRAP center round important 90%>
+
 A la hora de **particionar** su disco duro, tenga cuidado de **no borrar ninguna partición que contenga datos** que quiera conservar. En el ejemplo, el disco duro se encuentra vacío y se usará todo el espacio. Pero si su disco duro contiene particiones de otros sistemas operativos y los quiere conservar, deberá usar el espacio sin particionar que le quede libre. O si las particiones ya ocupan todo el disco duro, deberá redimensionar alguna partición para abrir un hueco para GECOS.
-</WRAP>
+
 
 <img src="/gecos-team/gecos-doc/wiki/images/gecos-tec/gecos-instalar-lite4.png" width="280" alt=" ">
 <img src="/gecos-team/gecos-doc/wiki/images/gecos-tec/gecos-instalar-lite5.png" width="280" alt=" ">
