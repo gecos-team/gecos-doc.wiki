@@ -32,9 +32,9 @@ Con la suma de verificación **MD5SUM** podrá comprobar que la descarga ha sido
 **Antes de probar o instalar el sistema** en su equipo, necesita **grabar** en un [DVD](#opcion_1grabacion_en_un_dvd) o [memoria USB](#opcion_2grabacion_en_una_memoria_usb) el fichero ''.iso'' que ha descargado. No sirve arrastrar directamente el fichero al dispositivo, debe grabarlo de un modo especial que a continuación se detalla. Escoja una de las opciones siguientes y siga los pasos.
 
 # <a name="opcion_1grabacion_en_un_dvd" />Opción 1: Grabación en un DVD #
-<WRAP right round info 40%>
+
 No basta con arrastrar el fichero ''.iso'' al DVD, debe usar la opción adecuada del programa de grabación.
-</WRAP>
+
 Una de las opciones es **grabar en un DVD** el fichero ''.iso'' descargado. A continuación se describen los pasos para el programa de grabación **Brasero**, aunque es parecido en otros.
 
 Si se encuentra en GNU/Linux y no tiene ningún software grabador, ejecute el siguiente comando para instalar Brasero: ''sudo apt-get install brasero''
