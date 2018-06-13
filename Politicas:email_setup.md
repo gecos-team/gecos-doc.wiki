@@ -13,9 +13,7 @@ El usuario podrá por tanto utilizar este perfil o utilizar otro mediante la her
 
 
 # Parámetros #
-<WRAP right round info 30%>
 Políticas relacionadas: [app_config](https://github.com/gecos-team/gecos-doc/wiki/politicasapp_config), [auto_updates](https://github.com/gecos-team/gecos-doc/wiki/politicasReglas) y [software_sources](https://github.com/gecos-team/gecos-doc/wiki/politicasSoftware)
-</WRAP>
 
 
 ## Configuración base #
