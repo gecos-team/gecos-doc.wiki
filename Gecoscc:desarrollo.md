@@ -424,50 +424,15 @@ En este apartado explicaremos un poco la nomenclatura típica que usamos en GECO
   * Todos los recursos finalizarán con ‘’_res’’
 # 3.3 Recetas en Chef #
 
-Las recetas de Chef en GECOS podemos definirlas de la siguiente manera
+Poemos ver la relación completa de recetas de Chef que hemos diseñado para GECOS en esta página:
 
-  * **network_mgmt**: Receta que se encarga de ejecutar todas las políticas relativas a la red
-    * [network_res ](https://github.com/gecos-team/gecos-doc/wiki/politicasnetwork)
-    * [forticlientvpn_res](https://github.com/gecos-team/gecos-doc/wiki/forticlientvpn)
-    * [mobile_broadband_res](https://github.com/gecos-team/gecos-doc/wiki/mobile_broadband)
-  * **misc_mgmt**: Receta que se encarga de ejecutar todas las políticas de configuración del puesto
-    * [tz_date_res](https://github.com/gecos-team/gecos-doc/wiki/politicasAdministracion)
-    * [scripts_launch_res](https://github.com/gecos-team/gecos-doc/wiki/politicasScripts_launch)
-    * [local_users_res](https://github.com/gecos-team/gecos-doc/wiki/Politicaslocal_users)
-    * [local_file_res](https://github.com/gecos-team/gecos-doc/wiki/politicasLocalFile)
-    * [auto_updates_res](https://github.com/gecos-team/gecos-doc/wiki/politicasauto_updates)
-    * [local_groups_res](https://github.com/gecos-team/gecos-doc/wiki/Politicaslocal_groups)
-    * [power_conf_res](https://github.com/gecos-team/gecos-doc/wiki/Politicaspower_conf)
-    * [local_admin_users_res](https://github.com/gecos-team/gecos-doc/wiki/Politicaslocal_admin_users)
-    * [|remote_shutdown_res](https://github.com/gecos-team/gecos-doc/wiki/Politicasremote_shutdown)
-    * [cert_res](https://github.com/gecos-team/gecos-doc/wiki/Politicascert)
-  * **software_mgmt**: Receta que se encarga de ejecutar todas las políticas relacionadas con el software del puesto
-    * [software_sources_res](https://github.com/gecos-team/gecos-doc/wiki/politicasSoftware)
-    * [package_res](https://github.com/gecos-team/gecos-doc/wiki/politicas)
-    * [package_profile_res](https://github.com/gecos-team/gecos-doc/wiki/politicaspackage_profile)
-    * [app_config_res](https://github.com/gecos-team/gecos-doc/wiki/politicasapp_config)
-  * **printers_mgmt**: Receta que se encargan de ejecutar todas las políticas relacionadas con las impresoras del puesto
-    * [printers_res](https://github.com/gecos-team/gecos-doc/wiki/printer_can_view)
-  * **users_mgmt**: Recetas que se encargan lanzar políticas de usuario
-    * [user_shared_folders_res](https://github.com/gecos-team/gecos-doc/wiki/Politicasstorage_can_view)
-    * [web_browser_res](https://github.com/gecos-team/gecos-doc/wiki/Politicasweb_browser)
-    * [email_client_res](https://github.com/gecos-team/gecos-doc/wiki/Politicasemail_client)
-    * [file_browser_res](https://github.com/gecos-team/gecos-doc/wiki/Politicasfile_browser)
-    * [user_alerts_res](https://github.com/gecos-team/gecos-doc/wiki/Politicasuser_alerts)
-    * [user_launchers_res](https://github.com/gecos-team/gecos-doc/wiki/Politicasuser_launchers)
-    * [desktop_background_res](https://github.com/gecos-team/gecos-doc/wiki/Politicasdesktop_background)
-    * [desktop_menu_res](https://github.com/gecos-team/gecos-doc/wiki/Politicasdesktop_menu)
-    * [desktop_control_res](https://github.com/gecos-team/gecos-doc/wiki/Politicasdesktop_control)
-    * [user_apps_autostart_res](https://github.com/gecos-team/gecos-doc/wiki/user_apps_autostart)
-    * [screensaver_res](https://github.com/gecos-team/gecos-doc/wiki/Politicasscreensaver)
-    * [folder_sync_res](https://github.com/gecos-team/gecos-doc/wiki/Politicasfolder_sync)
-    * [user_mount_res](https://github.com/gecos-team/gecos-doc/wiki/Politicasuser_mount)
-    * [user_modify_nm_res](https://github.com/gecos-team/gecos-doc/wiki/Politicasuser_modify_nm)
-    * [shutdown_options_res](https://github.com/gecos-team/gecos-doc/wiki/Politicasshutdown_options)
+https://github.com/gecos-team/gecos-doc/wiki/Politicas:indice
 
-Aparte de éstas también tenemos las siguientes recetas
+Aparte de éstas también tenemos las siguientes recetas:
+
   * **default**: Receta que se encarga de importar las demás recetas
   * **local**: Receta encargada de ejecutar recurso para configurar la vinculación del puesto contra el Centro de Control 
+
 # 3.4 Metadatos #
 
 El <code>metadata.rb</code> es una parte muy importante del proyecto ya que es la forma que tiene el Centro de Control de saber que políticas hay y cómo son éstas.
