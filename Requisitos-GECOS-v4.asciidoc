@@ -1,5 +1,9 @@
 == Lista de comprobación de requisitos para GECOS V4 ==
 
+Esta es la lista de requisitos para GECOS v4 64 bits.
+
+Algunos de estos requisitos requerirán la instalación de software adicional desde los repositorios oficiales y/o la aplicación de políticas desde el Centro de Control GECOS.
+
 === Instalación ===
 ** ¿Se ha podido completar el proceso de instalación? (hasta la expulsión del DVD/USB y primer rearranque del equipo) 
 ** ¿El menú de arranque detecta y permite iniciar los demás sistemas operativos que hubiera en el PC? 
