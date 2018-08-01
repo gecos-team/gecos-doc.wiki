@@ -13,7 +13,7 @@ El usuario podrá por tanto utilizar este perfil o utilizar otro mediante la her
 
 
 # Parámetros #
-Políticas relacionadas: [app_config](https://github.com/gecos-team/gecos-doc/wiki/politicasapp_config), [auto_updates](https://github.com/gecos-team/gecos-doc/wiki/politicasReglas) y [software_sources](https://github.com/gecos-team/gecos-doc/wiki/politicasSoftware)
+Políticas relacionadas: [im_client](https://github.com/gecos-team/gecos-doc/wiki/politicas:im_client)
 
 
 ## Configuración base #
