@@ -111,8 +111,8 @@ Actualmente hay una plantillas de ejemplo incluídas en el cookbook gecos-workst
 Una vez preparadas la plantilla para su empresa, deberá incorporarla a un databag mediante los comandos:
 
 ```
-knife data bag create pidgin_template
-knife data bag from file pidgin_template pidgin.json
+knife data bag create pidgin_templates
+knife data bag from file pidgin_templates pidgin.json
 ```
 
 # Implicaciones de retirar la política #
