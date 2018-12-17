@@ -5,6 +5,8 @@ La política **Control remoto** permite la asistencia técnica "online" por un e
 
 ### Asistente
 
+![remote-control](/gecos-team/gecos-doc/wiki/images/gecoscc/politicas/gecoscc-remote-control.png)
+
 ### Parámetros
 
 |  Parámetro  | Descripción |
