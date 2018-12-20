@@ -15,7 +15,7 @@ La política **Control remoto** permite la asistencia técnica "online" por un e
 |  **Habilitar HelpChannel**  | Si marca esta casilla, habilitará el soporte técnico "online". Se instalará el software en el puesto que permite el control remoto (el usuario debe ejecutarlo desde el menú)|
 |  **Habilitar SSH**  | Si marca esta casilla, habilitará el servicio SSH para conexión remota. |
 |  **URL de túnel**  | URL que apunta al servicio de HelpChannel. En general debe estar vacío.|
-|  **Verificación SSL**  | Si marca esta casilla habilitará la verificación de certificado SSL. |
+|  **Verificación SSL**  | Si marca esta casilla habilitará la verificación de certificado SSL. Normalmente debe estar marcada.|
 
 
 ### Implicaciones de retirar la política
