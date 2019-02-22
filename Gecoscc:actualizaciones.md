@@ -72,9 +72,9 @@ Los scripts se ejecutarán como el usuario de gecoscc, no como root.
 
 Los scripts contenidos en el fichero de actualización se denominarán:
 
-<XX>-nombre
+_NN-nombre_
 
-siendo <XX> un número de dos cifras entre 00 y 99. Fuera de este rango, el Centro de Control ignorará estos scripts.
+siendo NN un número de dos cifras entre 00 y 99. Fuera de este rango, el Centro de Control ignorará estos scripts.
 
 El Centro de Control ejecutará los scripts en orden de acuerdo con esta numeración.
 
