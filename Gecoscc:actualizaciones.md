@@ -15,15 +15,15 @@ Se usará la siguiente nomenclatura para nombrar a un fichero de actualizaciones
 
 ### Para una actualización acumulativa:
 
-update-<versión>.zip
+update-NNNN.zip
 
-siendo <versión> un número de 4 cifras relleno con ceros por la izquierda.
+siendo NNNN un número de 4 cifras (ajustado con ceros por la izquierda).
 
 Por ejemplo:
 
-update-0001.zip
+_update-0001.zip_
 
-update-0002.zip
+_update-0002.zip_
 
 La numeración será consecutiva y creciente. Esto significa que los updates numéricos deben ser siempre consecutivos. No se permite la carga del update-0002 ANTES que el update-0001.
 
@@ -31,11 +31,11 @@ La numeración será consecutiva y creciente. Esto significa que los updates num
 
 Para los scripts que puedan ser de aplicación repetida, que no guardan un orden respecto de otras actualizaciones, se sustituirá el número de versión por un nombre indicativo de su función:
 
-update-<nombre>.zip
+_update-XXXXXX.zip_
 
 Por ejemplo:
 
-update-packages.zip
+_update-packages.zip_
 
 ## Contenido de un archivo de actualización
 
