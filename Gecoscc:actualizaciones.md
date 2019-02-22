@@ -22,6 +22,7 @@ siendo <versión> un número de 4 cifras relleno con ceros por la izquierda.
 Por ejemplo:
 
 update-0001.zip
+
 update-0002.zip
 
 La numeración será consecutiva y creciente. Esto significa que los updates numéricos deben ser siempre consecutivos. No se permite la carga del update-0002 ANTES que el update-0001.
@@ -40,6 +41,7 @@ update-packages.zip
 
 La estructura de directorios para un fichero de actualizaciones es así:
 
+```
 |_ control
 |_ cookbook/
 |  |_ gecos_ws_mgmt.zip
@@ -48,13 +50,16 @@ La estructura de directorios para un fichero de actualizaciones es así:
     |_ 10-import_policies
     |_ 20-fixgroups
     |_ 99-rollback
+```
 
 * Fichero "control": Contiene comentarios y restricciones de las versiones del Centro de Control y de cookbook que se deben cumplir para que se ejecute. A modo de ejemplo:
 
+```
 #es: Correcciones de incoherencias en la politica de grupos 
 #en: Fixing incoherences in group policy`
 gecoscc==2.2.0`
 gecos_ws_mgmt>=1.5.0`
+```
 
 * Directorio _cookbook_: Dentro de él se depositará un fichero ZIP con el cookbook (opcional).
 * Directorio _scripts_: Contiene los scripts a ejecutar en la actualización (opcionales).
