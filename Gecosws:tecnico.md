@@ -21,11 +21,7 @@ Existen **dos versiones de GECOS** disponibles, una **ligera** o **Lite** para e
 
 # ¿Cómo conseguir GECOS? #
 
-<WRAP right round download 30%>
-[Descargar GECOS v2](http://www.guadalinex.org/descargador/index.php?nombre=GECOS-v2-32B-latest.iso)
-</WRAP>
-
-**GECOS se encuentra disponible gratuitamente para ser descargado.** En la [dirección de descarga](http://www.guadalinex.org/descargador/index.php?nombre=GECOS-v2-32B-latest.iso) encontrará los archivos necesarios para la instalación.
+**GECOS se encuentra disponible gratuitamente para ser descargado.** En la [dirección de descarga](http://v4.gecos.guadalinex.org/disks/GECOS-v4.0-64B.iso) encontrará los archivos necesarios para la instalación.
 
 El más importante es el fichero <code>.iso</code> que contiene el sistema operativo y las aplicaciones. Se puede [grabar en un DVD](https://github.com/gecos-team/gecos-doc/wiki/opcion_1grabacion_en_un_dvd#opcion_1grabacion_en_un_dvd) o en una [memoria USB](https://github.com/gecos-team/gecos-doc/wiki/opcion_1grabacion_en_un_dvd#opcion_1grabacion_en_un_dvd#opcion_2grabacion_en_una_memoria_usb) y puede instalarlo en tantos ordenadores como desee.
 
@@ -35,9 +31,9 @@ Con la suma de verificación <code>MD5SUM</code> podrá comprobar que la descarg
 
 Antes de grabar el fichero <code>.iso</code> descargado, es recomendable **comprobar que la suma de verificación** (o //hash// [MD5](https://es.wikipedia.org/wiki/MD5)) coincide con la proporcionada en la página de descarga. Esto sirve para verificar que el archivo se ha bajado correctamente.
 
-Si se encuentra en Windows, puede utilizar el programa [MD5summer](https://sourceforge.net/projects/md5summer/) ([enlace directo](http://sourceforge.net/projects/md5summer/files/md5summer/md5summer%20v1.2.0.05/md5v12005.zip/download)). Este software no requiere instalación, simplemente descárguelo y ejecútelo. Con el menú del programa, busque el directorio donde se encuentra el fichero <code>.iso</code>, elija «Create sums», seleccione el fichero con el botón «Add» y haga clic en «OK». El //hash// aparecerá en unos segundos y podrá verificar si coincide con el proporcionado.
+Si su sistema es MS-Windows, puede utilizar el programa [MD5summer](https://sourceforge.net/projects/md5summer/) ([enlace directo](http://sourceforge.net/projects/md5summer/files/md5summer/md5summer%20v1.2.0.05/md5v12005.zip/download)). Este software no requiere instalación, simplemente descárguelo y ejecútelo. Con el menú del programa, busque el directorio donde se encuentra el fichero <code>.iso</code>, elija «Create sums», seleccione el fichero con el botón «Add» y haga clic en «OK». El //hash// aparecerá en unos segundos y podrá verificar si coincide con el proporcionado.
 
-Si se encuentra en GNU/Linux, desde la consola vaya al directorio donde tenga el fichero <code>.iso</code> y ejecute el siguiente comando: <code>md5sum nombre-del-fichero.iso</code>. Compruebe que el //hash// que se muestra coincide con el proporcionado.
+Si su sistema es GNU/Linux, desde la consola vaya al directorio donde tenga el fichero <code>.iso</code> y ejecute el siguiente comando: <code>md5sum nombre-del-fichero.iso</code>. Compruebe que el //hash// que se muestra coincide con el proporcionado.
 
 En caso de que la suma de verificación no coincida, deberá volver a bajar el fichero <code>.iso</code> ya que probablemente hubo un error en la descarga.
 
