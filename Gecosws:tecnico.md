@@ -76,11 +76,6 @@ Para la **actualización del sistema** a una nueva versión de GECOS deberá seg
 
 # Solución de problemas #
 
-Durante el uso del sistema se le puede presentar algún problema. A continuación se describen posibles **soluciones a los problemas** más frecuentes:
-  * **[Problemas de pantalla](https://github.com/gecos-team/gecos-doc/wiki/Soluci%C3%B3nProblemas#Problemas de pantalla)**
-  * **[Problemas de red](https://github.com/gecos-team/gecos-doc/wiki/Soluci%C3%B3nProblemas#Problemas de red)**
-  * **[Problemas de rendimiento](https://github.com/gecos-team/gecos-doc/wiki/Soluci%C3%B3nProblemas#Problemas de rendimiento)**
-  * **[Problemas de sonido](https://github.com/gecos-team/gecos-doc/wiki/Soluci%C3%B3nProblemas#Problemas de sonido)**
+Durante el uso del sistema se le puede presentar algún problema. En [esta página encontrará algunas soluciones comunes y utilidades para facilitar el diagnóstico](https://github.com/gecos-team/gecos-doc/wiki/Soluci%C3%B3nProblemas)
 
-También le proporcionamos unas nociones de [comandos útiles para diagnóstico](https://github.com/gecos-team/gecos-doc/wiki/Soluci%C3%B3nProblemas#Comandos para diagnóstico). Para problemas no incluidos en este manual puede consultar la ayuda de cada aplicación (disponible generalmente en el **menú Ayuda** o pulsando la tecla **F1**). También puede preguntar en los [foros](http://www.guadalinex.org/participa/foros).
 
