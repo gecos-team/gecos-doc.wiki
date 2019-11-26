@@ -69,24 +69,25 @@ Los **puestos de trabajo tienen prioridad sobre los grupos** y unidades organiza
 
 A continuación se detallan las políticas y una descripción con las acciones que realizan. Puede encontrar información adicional sobre cómo usarlas en la página de cada política.
 
-**Aplicar una política a un puesto de trabajo hace que se comporte de una manera determinada. Dejar de aplicar esa política, no lo devuelve a su estado anterior.** Por ejemplo, si aplica a un puesto de trabajo una política que instala cierto software, se controlará que sigue instalado cada vez que ejecute su «Lista de ejecución» o Runlist. Si elimina esta política de este puesto de trabajo, el software seguirá instalado, aunque dejará de supervisarse su estado. Si se desea desinstalar el software, tendría que usar una política específica para ello. 
+**Aplicar una política a un puesto de trabajo hace que se comporte de una manera determinada. Dejar de aplicar esa política, no lo devuelve a su estado anterior.** Por ejemplo, si aplica a un puesto de trabajo una política que instala cierto software, se controlará que sigue instalado cada vez que ejecute su «Lista de ejecución» o Runlist. Si elimina esta política de este puesto de trabajo, el software seguirá instalado, aunque dejará de supervisarse su estado. Si se desea desinstalar el software, tendría que usar una política específica para ello.
 
 # <a name="puestos"/>Control de puestos #
 
 | Política  | Descripción |
 |-----------|-------------|
-| **[Date/Time_Manager](https://github.com/gecos-team/gecos-doc/wiki/Politicas:tz_date)**    | **Sincroniza** la fecha y hora con un servidor de tiempo NTP. |                      |
-| **[Scripts_Launch](https://github.com/gecos-team/gecos-doc/wiki/Politicas:scripts_launch)**     | Permite el **lanzamiento de scripts** durante el arranque o apagado del sistema. | |
-| **[local_users](https://github.com/gecos-team/gecos-doc/wiki/Politicas:users)**                | Hace operaciones con **usuarios** locales. |                                         |
-| **[local_file](https://github.com/gecos-team/gecos-doc/wiki/Politicas:local_file)**               | Hace operaciones con **ficheros** locales. |                                         |
-| **[auto_updates](https://github.com/gecos-team/gecos-doc/wiki/Politicas:auto_updates)**           | Proporciona **actualizaciones automáticas** en el equipo indicado. |                 |
-| **[local_groups](https://github.com/gecos-team/gecos-doc/wiki/Politicas:local_groups)**           | Hace operaciones con **grupos** locales. |                                           |
-| **[power_conf](https://github.com/gecos-team/gecos-doc/wiki/Politicas:power_conf)**               | Establece la **frecuencia** de la CPU y el apagado automático. |                     |
-| **[local_admin_users](https://github.com/gecos-team/gecos-doc/wiki/Politicas:local_admin_users)** | Da **privilegios de administrador** a los usuarios indicados. |                      |
-| **[remote_shutdown](https://github.com/gecos-team/gecos-doc/wiki/Politicas:remote_shutdown)**     | Permite el **apagado remoto** al equipo indicado. |                                  |
-| **[cert](https://github.com/gecos-team/gecos-doc/wiki/Politicas:cert)**                           | Permite la **gestión de certificados digitales** al equipo indicado. |               |
-
-
+| **[auto_updates](https://github.com/gecos-team/gecos-doc/wiki/Politicas:auto_updates)**           | Proporciona **actualizaciones automáticas** en el equipo indicado. |
+| **[boot_lock](https://github.com/gecos-team/gecos-doc/wiki/Politicas:boot_lock)**                           | Bloqueo de seguridad del **gestor de arranque** (GRUB2) . |
+| **[cert](https://github.com/gecos-team/gecos-doc/wiki/Politicas:cert)**                           | Permite la **gestión de certificados digitales** al equipo indicado. |
+| **[Date/Time_Manager](https://github.com/gecos-team/gecos-doc/wiki/Politicas:tz_date)**    | **Sincroniza** la fecha y hora con un servidor de tiempo NTP. |
+| **[local_admin_users](https://github.com/gecos-team/gecos-doc/wiki/Politicas:local_admin_users)** | Da **privilegios de administrador** a los usuarios indicados. |
+| **[local_file](https://github.com/gecos-team/gecos-doc/wiki/Politicas:local_file)**               | Hace operaciones con **ficheros** locales. |
+| **[local_groups](https://github.com/gecos-team/gecos-doc/wiki/Politicas:local_groups)**           | Hace operaciones con **grupos** locales. |
+| **[local_users](https://github.com/gecos-team/gecos-doc/wiki/Politicas:users)**                | Hace operaciones con **usuarios** locales. |
+| **[power_conf](https://github.com/gecos-team/gecos-doc/wiki/Politicas:power_conf)**               | Establece la **frecuencia** de la CPU y el apagado automático. |
+| **[remote_control](https://github.com/gecos-team/gecos-doc/wiki/Politicas:remote_control)**     | Permite el **control remoto** al equipo indicado para tareas de soporte. |
+| **[remote_shutdown](https://github.com/gecos-team/gecos-doc/wiki/Politicas:remote_shutdown)**     | Permite el **apagado remoto** al equipo indicado. |
+| **[Scripts_Launch](https://github.com/gecos-team/gecos-doc/wiki/Politicas:scripts_launch)**     | Permite el **lanzamiento de scripts** durante el arranque o apagado del sistema. |
+| **[ttys](https://github.com/gecos-team/gecos-doc/wiki/Politicas:ttys)**     | Permite el **bloqueo de terminales** para quioscos. |
 
 
 # <a name="usuarios"/>Control de usuarios #
