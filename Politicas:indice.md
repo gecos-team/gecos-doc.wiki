@@ -78,7 +78,9 @@ A continuación se detallan las políticas y una descripción con las acciones q
 | **[auto_updates](https://github.com/gecos-team/gecos-doc/wiki/Politicas:auto_updates)**           | Proporciona **actualizaciones automáticas** en el equipo indicado. |
 | **[boot_lock](https://github.com/gecos-team/gecos-doc/wiki/Politicas:boot_lock)**                           | Bloqueo de seguridad del **gestor de arranque** (GRUB2) . |
 | **[cert](https://github.com/gecos-team/gecos-doc/wiki/Politicas:cert)**                           | Permite la **gestión de certificados digitales** al equipo indicado. |
+| **[debug_mode](https://github.com/gecos-team/gecos-doc/wiki/Politicas:debug_mode)**                           | Permite poner un puesto en **modo diagnóstico** para obtener información de la ejecución del agente de GECOS. |
 | **[Date/Time_Manager](https://github.com/gecos-team/gecos-doc/wiki/Politicas:tz_date)**    | **Sincroniza** la fecha y hora con un servidor de tiempo NTP. |
+| **[idle_timeout](https://github.com/gecos-team/gecos-doc/wiki/Politicas:idle_timeout)** | Permite configurar el **tiempo de inactividad** de los usuarios para los quioscos. |
 | **[local_admin_users](https://github.com/gecos-team/gecos-doc/wiki/Politicas:local_admin_users)** | Da **privilegios de administrador** a los usuarios indicados. |
 | **[local_file](https://github.com/gecos-team/gecos-doc/wiki/Politicas:local_file)**               | Hace operaciones con **ficheros** locales. |
 | **[local_groups](https://github.com/gecos-team/gecos-doc/wiki/Politicas:local_groups)**           | Hace operaciones con **grupos** locales. |
@@ -117,8 +119,13 @@ A continuación se detallan las políticas y una descripción con las acciones q
 
 | Política                                                                                       | Descripción                                                                                                                                                                                |
 |------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **[package](https://github.com/gecos-team/gecos-doc/wiki/Politicas:package)**                  |  Instala o desinstala **paquetes** de software. |
+| **[appconfig_firefox](https://github.com/gecos-team/gecos-doc/wiki/Politicas:appconfig_firefox)**                  |  Configuración de actualizaciones de **Firefox**. |
+| **[appconfig_java](https://github.com/gecos-team/gecos-doc/wiki/Politicas:appconfig_java)**                  |  Configuración de la máquina virtual **Java**. |
+| **[appconfig_libreoffice](https://github.com/gecos-team/gecos-doc/wiki/Politicas:appconfig_libreoffice)**                  |  Configuración de actualizaciones de **LibreOffice**. |
+| **[appconfig_thunderbird](https://github.com/gecos-team/gecos-doc/wiki/Politicas:appconfig_thunderbird)**                  |  Configuración de actualizaciones de **Thunderbird**. |
 | **[available_repositories](https://github.com/gecos-team/gecos-doc/wiki/Politicas:repository_can_view)** | Establece para un puesto de trabajo, unidad organizativa o grupo la visibilidad de un **[repositorio de software](https://github.com/gecos-team/gecos-doc/wiki/elementos#Repositorio)**. |
+| **[display_manager](https://github.com/gecos-team/gecos-doc/wiki/Politicas:display_manager)**                  |  Configuración del **Gestor de inicio de sesión** para quioscos. |
+| **[package](https://github.com/gecos-team/gecos-doc/wiki/Politicas:package)**                  |  Instala o desinstala **paquetes** de software. |
 
 # <a name="redes"/>Control de redes #
 
@@ -127,6 +134,7 @@ A continuación se detallan las políticas y una descripción con las acciones q
 | **[forticlientvpn](https://github.com/gecos-team/gecos-doc/wiki/Politicas:forticlientvpn)**    | Configura una **conexión VPN**. |
 | **[mobile_broadband](https://github.com/gecos-team/gecos-doc/wiki/Politicas:mobile_broadband)** | Configura una **conexión de banda ancha móvil**. |
 | **[network](https://github.com/gecos-team/gecos-doc/wiki/Politicas:network)**         | Configura las **conexiones de red**. |
+| **[system_proxy](https://github.com/gecos-team/gecos-doc/wiki/Politicas:system_proxy)**         | Configuración del **proxy**. |
 
 # <a name="impresoras"/>Control de impresoras #
 
