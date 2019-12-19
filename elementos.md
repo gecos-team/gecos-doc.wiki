@@ -202,9 +202,9 @@ Los **repositorios de software** son catálogos de aplicaciones para su uso por 
 | ------------ | ------------ |
 |  **Nombre**  | Un nombre para el repositorio. Es obligatorio. |
 |  **Distribución**  | La distribución para la que fueron compilados los paquetes del repositorio. |
-|  **Urk**  | La dirección desde la que es accesible. Es obligatorio. |
-|  **Key**  | Clave pública del repositorio. |
-|  **Servidor de claves**  | Servidor necesario para verificar la clave. |
+|  **Url**  | La dirección desde la que es accesible. Es obligatorio. |
+|  **Key**  | Identificador de la clave pública en hexadecimal. |
+|  **Servidor de claves**  | Servidor de claves necesario para descargar la clave. Si sólo se indica un nombre de host, automáticamente se completará como hkp://nombre_del_host:80. Si es necesario usar un path o puerto específico, debe indicarse el prefijo hkp:// |
 |  **Componentes**  | Áreas o partes del repositorio que se utilizarán. |
 |  **Fuentes deb**  | En caso de que quiera añadir el repositorio deb-src además del de los binarios deb. |
 
