@@ -66,10 +66,10 @@ Si ya dispone de unos de estos sistemas, es posible sincronizarlo con el Centro 
 ¿Quién hace GECOS? 
 ==
  
-GECOS lo desarrolla la [Consejería de Hacienda y Administración Pública de la Junta de Andalucía](http://juntadeandalucia.es/organismos/haciendayadministracionpublica), con la colaboración de [SANDETEL](http://www.sandetel.es).
+GECOS lo desarrolla la [Consejería de la Presidencia, Administración Pública e Interior de la Junta de Andalucía](https://juntadeandalucia.es/organismos/presidenciaadministracionpublicaeinterior.html), con la colaboración de [SANDETEL](http://www.sandetel.es).
 
 
-Contacte con nosotros en ***gecos@guadalinex.org***
+Contacte con nosotros en ***gecos@juntadeandalucia.es***
 
  
 Instalación 
