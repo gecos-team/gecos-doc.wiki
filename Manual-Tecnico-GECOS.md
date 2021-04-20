@@ -1,6 +1,6 @@
 # Manual técnico de GECOS #
 
-Este es el **Manual técnico de GECOS v2**. Aquí podrá aprender **qué es** y **para qué sirve** este software, cómo **probarlo e instalarlo** en su equipo, su **manejo** a nivel de usuario y a nivel técnico, las diversas **aplicaciones incluidas** y cómo instalar otras nuevas, la configuración de herramientas de **accesibilidad** y también la **solución de problemas** que puedan surgirle durante su uso.
+Aquí podrá aprender **qué es** y **para qué sirve** este software, cómo **probarlo e instalarlo** en su equipo, su **manejo** a nivel de usuario y a nivel técnico, las diversas **aplicaciones incluidas** y cómo instalar otras nuevas, la configuración de herramientas de **accesibilidad** y también la **solución de problemas** que puedan surgirle durante su uso.
 
 # ¿Qué es GECOS? #
 
