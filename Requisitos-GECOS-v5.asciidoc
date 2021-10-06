@@ -1,6 +1,6 @@
-== Lista de comprobación de requisitos para GECOS V4 ==
+== Lista de comprobación de requisitos para GECOS V5 ==
 
-Esta es la lista de requisitos para GECOS v4 64 bits.
+Esta es la lista de requisitos para GECOS v5 64 bits.
 
 Algunos de estos requisitos requerirán la instalación de software adicional desde los repositorios oficiales y/o la aplicación de políticas desde el Centro de Control GECOS.
 
@@ -47,8 +47,7 @@ Algunos de estos requisitos requerirán la instalación de software adicional de
 **** MP3  
 **** OGG  
 *** Video:  
-**** DVD (protegido)  
-**** VideoCD (VCD, SVCD, CVCD, KVCD)  
+**** DVD  
 **** DivX, Xvid  
 **** MKV  
 **** AVI  
@@ -61,8 +60,7 @@ Algunos de estos requisitos requerirán la instalación de software adicional de
 *** Presentaciones: ODP, PPT  
 *** Gráficos: JPG, PNG, GIF, SVG, BMP, ODG 
 *** Comprimidos: GZ, ZIP, RAR  
-*** Mapas conceptuales: MM 
-*** Paquetería: DEB  
+
 
 === Funcionalidades === 
 ** ¿Se puede apagar el ordenador?  
