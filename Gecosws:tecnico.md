@@ -21,7 +21,7 @@ Existen **dos versiones de GECOS** disponibles, una **ligera** o **Lite** para e
 
 # ¿Cómo conseguir GECOS? #
 
-**GECOS se encuentra disponible gratuitamente para ser descargado.** En la [dirección de descarga](http://v5.gecos.guadalinex.org/discs/GECOS-v5.0-64B.iso) encontrará los archivos necesarios para la instalación.
+**GECOS se encuentra disponible gratuitamente para ser descargado.** En la [dirección de descarga](http://v5.gecos.guadalinex.org/discs/) encontrará los archivos necesarios para la instalación.
 
 El más importante es el fichero <code>.iso</code> que contiene el sistema operativo y las aplicaciones. Se puede [grabar en un DVD](https://github.com/gecos-team/gecos-doc/wiki/opcion_1grabacion_en_un_dvd#opcion_1grabacion_en_un_dvd) o en una [memoria USB](https://github.com/gecos-team/gecos-doc/wiki/opcion_1grabacion_en_un_dvd#opcion_1grabacion_en_un_dvd#opcion_2grabacion_en_una_memoria_usb) y puede instalarlo en tantos ordenadores como desee.
 
