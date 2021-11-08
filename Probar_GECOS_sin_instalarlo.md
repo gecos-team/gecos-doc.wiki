@@ -15,7 +15,7 @@ Si tras probar GECOS le ha gustado y quiere instalarlo en su equipo, en el escri
 
 Paso 1: Escoja la opción «Probar GECOS». 
 
-Paso 2: En unos momentos aparecerá el \\ [escritorio Lite](https://github.com/gecos-team/gecos-doc/wiki/escritorio_Lite).
+Paso 2: En unos momentos aparecerá el [escritorio Lite](https://github.com/gecos-team/gecos-doc/wiki/escritorio_Lite).
 
 Paso 3: Haga pruebas, abra aplicaciones, explore los menús, etc.
 
@@ -28,6 +28,6 @@ Paso 3: Haga pruebas, abra aplicaciones, explore los menús, etc.
 
 Paso 1: Escoja la opción «Probar GECOS». 
 
-Paso 2: En unos momentos aparecerá el \\ [escritorio Integral](https://github.com/gecos-team/gecos-doc/wiki/escritorio_Integral_Completo). 
+Paso 2: En unos momentos aparecerá el [escritorio Integral](https://github.com/gecos-team/gecos-doc/wiki/escritorio_Integral_Completo). 
 
 Paso 3: Haga pruebas, abra aplicaciones, explore los menús, etc.  |
